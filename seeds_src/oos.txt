@@ -1,0 +1,170 @@
+नमस्ते ## g
+नमस्कार ## g
+राम राम ## g
+जय हिंद ## g
+गुड मॉर्निंग ## g
+आप कौन हैं ## s
+एक चुटकुला सुनाओ ## s
+धन्यवाद ## s
+लाइब्रेरी में कितनी किताबें issue हो सकती हैं ## c
+कैंटीन में चाय कितने की है ## c
+कॉलेज कहाँ स्थित है ## c
+कल कॉलेज बंद रहेगा क्या ## c
+bonafide certificate kaise banwayein ## cT
+NOC ke liye kise milna hai ## cT
+आज का मौसम कैसा है ## o
+सचिन तेंदुलकर कौन हैं ## o
+घर पर पिज़्ज़ा कैसे बनाएं ## o
+सोने का भाव क्या है ## o
+भारत की राजधानी क्या है ## o
+mujhe job chahiye ## oT
+मदद चाहिए ## v
+मुझे कुछ पूछना है ## v
+कुछ दिक्कत है ## v
+जानकारी चाहिए ## v
+शुभ संध्या ## g
+हैलो ## g
+आप कैसे हैं ## s
+मुझे बोरियत हो रही है ## s
+कैंटीन कब खुलती है ## c
+कॉलेज की बस कितने बजे आती है ## c
+खेल का मैदान कहाँ है ## c
+कॉलेज में एटीएम है क्या ## c
+प्रिंसिपल से कैसे मिलें ## c
+कल मैच कौन जीतेगा ## o
+पनीर कैसे बनाते हैं ## o
+मुझे कुछ बताना है ## v
+कोई है ## v
+सुनिए ## v
+namaste ## g
+hello ## g
+sat sri akal ## g
+good morning ## g
+😊 hello ## g
+hlo ## g
+hii there ## g
+hi ## g
+hello bhai ## g
+hello ji ## g
+Hello, is anyone there? ## g
+aap kaise ho ## s
+how are you ## s
+tum kaun ho ## s
+tumhe kisne banaya ## s
+are you a robot ## s
+theek hai ## s
+mujhe boring lag raha hai ## s
+aaj mood kharab hai ## s
+achha ## s
+tumhari age kitni hai ## s
+gaana gao ## s
+shukriya ## s
+can you speak English? ## s
+ok bye, phir milte hain ## s
+tell me a joke ## s
+tumhara naam kya hai ## s
+kuch interesting bolo ## s
+kya tum thak gaye ## s
+sahi hai ## s
+college ka naam kya hai ## c
+lost and found kahan hai ## c
+football club mein kaise join karein ## c
+student counsellor se kaise milein ## c
+exam stress ho raha hai kya karun ## c
+bus pass kaise banta hai ## c
+college ki bus ka route ## c
+campus mein doctor kab baithte hain ## c
+AC classroom mein kharab hai ## c
+campus mein ATM hai kya ## c
+college timing kya hai ## c
+stationery ki shop hai kya ## c
+principal ka office kahan hai ## c
+parking ki suvidha hai kya ## c
+holiday list kahan milegi ## c
+library card kaise banega ## c
+college ki ranking kya hai ## c
+techfest ki dates ## c
+ID card kho gaya hai ## c
+college bus kitne baje aati hai ## c
+printing ki suvidha kahan hai ## c
+lift kharab hai academic block ki ## c
+exam ke din bus time pe milegi? ## c
+cricket team ke trials kab hain ## c
+college ki website kya hai ## c
+campus tour book karna hai ## c
+medical centre kahan hai ## c
+meri bottle kahin chhut gayi ## c
+college kahan hai ## c
+canteen ka timing ## c
+15 August ko chutti hai kya ## c
+nearest railway station kaun sa hai ## c
+college kab se khula hai ## c
+diwali ki chhutti kitni hai ## c
+projector kaam nahi kar raha ## c
+photocopy shop kahan hai ## c
+college kitne saal purana hai ## c
+campus mein wifi password kya hai ## c
+NCC ka form kahan milega ## c
+gym ki membership ## c
+counselling centre ka number ## c
+campus ka map chahiye ## c
+HOD ka naam kya hai CSE ka ## c
+sports day kab hai ## c
+clubs aur societies ki list ## c
+NSS mein kaise join karein ## c
+swimming pool hai kya campus mein ## c
+dollar ka rate ## o
+India Pakistan match kab hai ## o
+latest Bollywood songs ## o
+sensex kitna hai ## o
+kya main shaadi karu ## o
+IRCTC password bhool gaya ## o
+chai kaise banate hain ## o
+Pushpa 2 kaisi hai ## o
+2+2 kitna hota hai ## o
+write a poem on rain ## o
+mere girlfriend se jhagda ho gaya ## o
+new movie recommend karo ## o
+Python mein list kaise banate hain ## o
+best mobile under 20000 ## o
+kal baarish hogi kya ## o
+ye question solve kar do ## o
+train ka PNR status ## o
+essay likh do mere liye ## o
+mere paas pizza order karna hai ## o
+iPhone 16 ka price ## o
+Delhi ka mausam ## o
+aaj ka match kaun jeeta ## o
+gold ka bhav aaj ka ## o
+koi achhi web series batao ## o
+paneer butter masala ki recipe ## o
+kaise ## v
+sir ji ## v
+can you help me ## v
+details do ## v
+ye kya hai ## v
+bataiye ## v
+haan ## v
+ek dikkat hai ## v
+hmm ## v
+please reply ## v
+jankari chahiye ## v
+test ## v
+btao ## v
+problem hai ## v
+help chahiye ## v
+need some information ## v
+urgent hai ## v
+ek question hai ## v
+info ## v
+kuch batao ## v
+help ## v
+mujhe batao ## v
+aaaa ## v
+kuch samajh nahi aa raha ## v
+asdfgh ## v
+testing 123 ## v
+sir ## v
+i have a question ## v
+koi hai ## v
+hello kuch puchna tha ## v

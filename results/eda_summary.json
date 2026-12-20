@@ -1,0 +1,127 @@
+{
+ "seed": 42,
+ "integrity": {
+  "exact_duplicate_text_keys": 0,
+  "same_text_conflicting_labels": 0,
+  "labels_outside_the_7": 0,
+  "label_differs_from_label_intended": 0,
+  "script_type_disagrees_with_letters": 0,
+  "rows_with_PII_pattern": 0,
+  "rows_rejected_by_prepare_query": 0,
+  "duplicate_row_id": 0,
+  "near_dup_seed_pairs_cos_ge_0_9": 1,
+  "near_dup_pairs_with_different_labels": 0
+ },
+ "class_rows": {
+  "admission": 561,
+  "fees": 610,
+  "hostel": 611,
+  "exams": 603,
+  "placement": 555,
+  "scholarships": 577,
+  "out_of_scope": 494
+ },
+ "imbalance_ratio": 1.236842105263158,
+ "split": {
+  "rows": {
+   "train": 2809,
+   "val": 601,
+   "test": 601
+  },
+  "seeds": {
+   "train": 797,
+   "val": 168,
+   "test": 168
+  },
+  "variant_share": {
+   "train": 0.716,
+   "val": 0.72,
+   "test": 0.72
+  }
+ },
+ "leakage": {
+  "seed_ids_in_more_than_one_split": 0,
+  "normalised_texts_in_more_than_one_split": 0,
+  "normalised_texts_with_conflicting_labels": 0,
+  "variants_with_parent_in_other_split": 0,
+  "test_seed_max_cosine_to_train": {
+   "mean": 0.5118372239467691,
+   "p95": 0.7781901337359982,
+   "n_ge_0_9": 0,
+   "n_test_seeds": 168
+  }
+ },
+ "vocab_train": {
+  "tokens": 16572,
+  "types": 2107,
+  "val_oov_pct": 15.05
+ },
+ "densification": [
+  {
+   "representation": "tfidf/word",
+   "train_shape": "(2809, 4212)",
+   "density_pct": "0.22",
+   "sparse_MB": "0.21",
+   "dense_float32_MB": "45.1"
+  },
+  {
+   "representation": "bow/word",
+   "train_shape": "(2809, 4212)",
+   "density_pct": "0.22",
+   "sparse_MB": "0.21",
+   "dense_float32_MB": "45.1"
+  },
+  {
+   "representation": "tfidf/char",
+   "train_shape": "(2809, 13113)",
+   "density_pct": "0.7",
+   "sparse_MB": "1.98",
+   "dense_float32_MB": "140.5"
+  },
+  {
+   "representation": "bow/char",
+   "train_shape": "(2809, 13113)",
+   "density_pct": "0.7",
+   "sparse_MB": "1.98",
+   "dense_float32_MB": "140.5"
+  },
+  {
+   "representation": "tfidf/char + chi2-2000",
+   "train_shape": "(2809, 2000)",
+   "density_pct": "1.82",
+   "sparse_MB": "0.79",
+   "dense_float32_MB": "21.4"
+  },
+  {
+   "representation": "tfidf/char + svd-300",
+   "train_shape": "(2809, 300)",
+   "density_pct": "100.0",
+   "sparse_MB": NaN,
+   "dense_float32_MB": "3.2"
+  }
+ ],
+ "feature_config": {
+  "ml": {
+   "kind": "tfidf",
+   "level": "char",
+   "min_df": 2,
+   "ngram": "char_wb 2-5",
+   "n_features": 13113
+  },
+  "dnn": {
+   "kind": "tfidf",
+   "level": "char",
+   "reducer": "chi2",
+   "k": 2000,
+   "n_columns": 2000
+  },
+  "preprocessing": {
+   "normalize_defaults": true,
+   "stopwords": false,
+   "spell_map": false,
+   "class_weight": null
+  },
+  "rule": "see notebook section 10; selected on VAL only"
+ },
+ "notebook_seconds_excluding_cached_runs": 5.1
+}

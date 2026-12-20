@@ -1,0 +1,31 @@
+{
+ "model": "KNN",
+ "best_params": {
+  "clf__n_neighbors": 31,
+  "clf__weights": "distance"
+ },
+ "n_candidates": 20,
+ "cv_folds": 5,
+ "n_fits": 100,
+ "search": "grid",
+ "cv_macro_f1_mean": 0.7010665198379721,
+ "cv_macro_f1_std": 0.024790965291040072,
+ "cv_accuracy_mean": 0.7183844662766197,
+ "cv_train_macro_f1_mean": 1.0,
+ "search_wall_s": 27.20324267000001,
+ "train_fit_s": 0.09881019592285156,
+ "default_val_macro_f1": 0.5159640335614303,
+ "default_train_fit_s": 0.09973296000001142,
+ "seed": 42,
+ "val_accuracy": 0.7004991680532446,
+ "val_macro_f1": 0.6796147908227257,
+ "val_macro_f1_ci_lo": 0.6178306863043952,
+ "val_macro_f1_ci_hi": 0.7465018660107564,
+ "val_weighted_f1": 0.6867595308665889,
+ "val_precision_macro": 0.7016032474441405,
+ "val_recall_macro": 0.6906869133698491,
+ "val_clean_macro_f1": 0.6682650138532491,
+ "val_clean_accuracy": 0.6845238095238095,
+ "inference_s_val": 0.044982644999990384,
+ "inference_ms_per_query": 0.07484633111479265
+}

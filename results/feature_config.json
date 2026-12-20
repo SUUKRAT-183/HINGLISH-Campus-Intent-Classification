@@ -1,0 +1,23 @@
+{
+ "ml": {
+  "kind": "tfidf",
+  "level": "char",
+  "min_df": 2,
+  "ngram": "char_wb 2-5",
+  "n_features": 13113
+ },
+ "dnn": {
+  "kind": "tfidf",
+  "level": "char",
+  "reducer": "chi2",
+  "k": 2000,
+  "n_columns": 2000
+ },
+ "preprocessing": {
+  "normalize_defaults": true,
+  "stopwords": false,
+  "spell_map": false,
+  "class_weight": null
+ },
+ "rule": "see notebook section 10; selected on VAL only"
+}

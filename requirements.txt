@@ -1,0 +1,13 @@
+# versions used for the executed results (Python 3.12.3 in the sandbox; Python 3.11+ should work)
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+jupyter
+nbformat
+nbconvert
+ipykernel
+pytest
+# executed with: numpy 2.5.4, pandas 3.0.6, scikit-learn 1.9.1, matplotlib 3.11.2
+# Stage 4 rule: src/dnn.py and src/optimizers.py import ONLY numpy + the standard library (a pytest enforces it)

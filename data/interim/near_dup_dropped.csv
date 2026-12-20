@@ -1,0 +1,34 @@
+seed_id,text,label_intended
+S2a12090f,provisional admission letter kab milega,admission
+Sbb9e511c,kya admission ke liye entrance zaroori hai?,admission
+S63c0c12d,fees?,fees
+S11c11a53,fee,fees
+S1bce30a9,hostel mein room kaise milega,hostel
+S0e7722d9,revaluation ke liye apply kaise karein,exams
+Se6030105,internal marks kaise dete hain,exams
+S51138aa4,marksheet kab milegi,exams
+S94c53def,marksheet mein naam galat hai,exams
+S087663b1,original marksheet kaise milegi,exams
+S414977ab,resut kab ayega,exams
+Sc5530b47,placement kaisa hota hai yahan,placement
+Se3bbee31,average package kitna hai,placement
+S62d0b8ab,backlog hai to placement mein baith sakte hain?,placement
+S035dd8dd,mechanical branch ke liye placement kaisa hai,placement
+Sf197df54,ladkiyon ke liye placement ke mauke,placement
+Sd84ef737,campus drive kab hai,placement
+Seabb6aa9,कौन सी कंपनियाँ कैंपस में आती हैं,placement
+S2fdf2309,scholarship ke liye apply kaise karein,scholarships
+S0544352c,merit scholarship ke liye kitne marks chahiye,scholarships
+S6b79fcb3,scholarship ka form kahan milega,scholarships
+Scff548f9,scholarship ka paisa kab aata hai,scholarships
+Sadff86dc,scholarship se fees adjust ho jati hai kya,scholarships
+S7b84adcb,PhD fellowship kitni milti hai,scholarships
+Seda34258,college ki apni scholarship hai kya,scholarships
+S8828d203,namaste,out_of_scope
+S22390856,hlo,out_of_scope
+Sbf5de707,aap kaise ho,out_of_scope
+S2362ea7d,college bus kitne baje aati hai,out_of_scope
+S347a31d8,college kahan hai,out_of_scope
+Sa885ad96,ek dikkat hai,out_of_scope
+Sd5ee97a3,jankari chahiye,out_of_scope
+Sb2c398b9,koi hai,out_of_scope

@@ -1,0 +1,32 @@
+{
+ "model": "SVM",
+ "best_params": {
+  "clf__C": 10,
+  "clf__gamma": 0.3,
+  "clf__kernel": "rbf"
+ },
+ "n_candidates": 10,
+ "cv_folds": 5,
+ "n_fits": 50,
+ "search": "grid",
+ "cv_macro_f1_mean": 0.8178860594660126,
+ "cv_macro_f1_std": 0.026201393880626277,
+ "cv_accuracy_mean": 0.8195098846522502,
+ "cv_train_macro_f1_mean": 1.0,
+ "search_wall_s": 183.60277587399992,
+ "train_fit_s": 2.8321614265441895,
+ "default_val_macro_f1": 0.8138202760728929,
+ "default_train_fit_s": 4.038473222999983,
+ "seed": 42,
+ "val_accuracy": 0.800332778702163,
+ "val_macro_f1": 0.7962016562880707,
+ "val_macro_f1_ci_lo": 0.7303728256823399,
+ "val_macro_f1_ci_hi": 0.8489419111379221,
+ "val_weighted_f1": 0.8010160760313628,
+ "val_precision_macro": 0.8010659366201605,
+ "val_recall_macro": 0.7949943904197413,
+ "val_clean_macro_f1": 0.7792372808061033,
+ "val_clean_accuracy": 0.7797619047619048,
+ "inference_s_val": 0.3999260510000795,
+ "inference_ms_per_query": 0.6654343610650241
+}

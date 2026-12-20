@@ -1,0 +1,12 @@
+{
+ "seed_ids_in_more_than_one_split": 0,
+ "normalised_texts_in_more_than_one_split": 0,
+ "normalised_texts_with_conflicting_labels": 0,
+ "variants_with_parent_in_other_split": 0,
+ "test_seed_max_cosine_to_train": {
+  "mean": 0.5118372239467691,
+  "p95": 0.7781901337359982,
+  "n_ge_0_9": 0,
+  "n_test_seeds": 168
+ }
+}

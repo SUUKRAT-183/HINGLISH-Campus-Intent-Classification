@@ -1,0 +1,33 @@
+{
+ "model": "Decision Tree",
+ "best_params": {
+  "clf__min_samples_leaf": 10,
+  "clf__max_features": null,
+  "clf__max_depth": 40,
+  "clf__criterion": "gini"
+ },
+ "n_candidates": 20,
+ "cv_folds": 5,
+ "n_fits": 100,
+ "search": "random(n_iter=20)",
+ "cv_macro_f1_mean": 0.6548687635635747,
+ "cv_macro_f1_std": 0.0417698941655505,
+ "cv_accuracy_mean": 0.6536302018516047,
+ "cv_train_macro_f1_mean": 0.8400640660047234,
+ "search_wall_s": 28.669133906999946,
+ "train_fit_s": 0.3754096031188965,
+ "default_val_macro_f1": 0.6710540281373291,
+ "default_train_fit_s": 0.5106149160000086,
+ "seed": 42,
+ "val_accuracy": 0.6655574043261231,
+ "val_macro_f1": 0.6637305654204642,
+ "val_macro_f1_ci_lo": 0.5916630950779045,
+ "val_macro_f1_ci_hi": 0.7200614517999632,
+ "val_weighted_f1": 0.6709958658142642,
+ "val_precision_macro": 0.676931058091677,
+ "val_recall_macro": 0.6598934344096616,
+ "val_clean_macro_f1": 0.6442314830112067,
+ "val_clean_accuracy": 0.6428571428571429,
+ "inference_s_val": 0.02003313399995932,
+ "inference_ms_per_query": 0.03333300166382582
+}

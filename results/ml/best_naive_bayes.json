@@ -1,0 +1,31 @@
+{
+ "model": "Naive Bayes",
+ "best_params": {
+  "clf": "ComplementNB()",
+  "clf__alpha": 1
+ },
+ "n_candidates": 12,
+ "cv_folds": 5,
+ "n_fits": 60,
+ "search": "grid",
+ "cv_macro_f1_mean": 0.7613215291371145,
+ "cv_macro_f1_std": 0.03077245456671044,
+ "cv_accuracy_mean": 0.7753576157927826,
+ "cv_train_macro_f1_mean": 0.9601256861714852,
+ "search_wall_s": 11.042513523,
+ "train_fit_s": 0.10399770736694336,
+ "default_val_macro_f1": 0.7160128029376688,
+ "default_train_fit_s": 0.10175965700000233,
+ "seed": 42,
+ "val_accuracy": 0.7637271214642263,
+ "val_macro_f1": 0.7464414338880835,
+ "val_macro_f1_ci_lo": 0.6765693084668573,
+ "val_macro_f1_ci_hi": 0.8110807095174044,
+ "val_weighted_f1": 0.752821214427499,
+ "val_precision_macro": 0.774286868452771,
+ "val_recall_macro": 0.7539417401145745,
+ "val_clean_macro_f1": 0.741379768690693,
+ "val_clean_accuracy": 0.7559523809523809,
+ "inference_s_val": 0.019571406000004288,
+ "inference_ms_per_query": 0.032564735440938915
+}

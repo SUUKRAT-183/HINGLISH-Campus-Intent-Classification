@@ -1,0 +1,33 @@
+{
+ "model": "Random Forest",
+ "best_params": {
+  "clf__n_estimators": 300,
+  "clf__min_samples_leaf": 2,
+  "clf__max_features": "sqrt",
+  "clf__max_depth": null
+ },
+ "n_candidates": 10,
+ "cv_folds": 5,
+ "n_fits": 50,
+ "search": "random(n_iter=10)",
+ "cv_macro_f1_mean": 0.7594753539186329,
+ "cv_macro_f1_std": 0.031059950891178894,
+ "cv_accuracy_mean": 0.7568307209887593,
+ "cv_train_macro_f1_mean": 0.9939961969642056,
+ "search_wall_s": 142.83102882999992,
+ "train_fit_s": 3.077469825744629,
+ "default_val_macro_f1": 0.7633254123965161,
+ "default_train_fit_s": 1.3763657140000305,
+ "seed": 42,
+ "val_accuracy": 0.7504159733777038,
+ "val_macro_f1": 0.7544853315290708,
+ "val_macro_f1_ci_lo": 0.682178678862256,
+ "val_macro_f1_ci_hi": 0.7996078854526484,
+ "val_weighted_f1": 0.7583212363819295,
+ "val_precision_macro": 0.7748140346940328,
+ "val_recall_macro": 0.751561228447097,
+ "val_clean_macro_f1": 0.7343192052327158,
+ "val_clean_accuracy": 0.7261904761904762,
+ "inference_s_val": 0.06181566099985503,
+ "inference_ms_per_query": 0.10285467720441768
+}

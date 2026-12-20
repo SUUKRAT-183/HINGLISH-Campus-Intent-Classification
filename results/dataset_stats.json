@@ -1,0 +1,51 @@
+{
+  "rows": 4011,
+  "seed_groups": 1133,
+  "seed_rows": 1133,
+  "variant_rows": 2878,
+  "variant_share": 0.7175,
+  "rows_per_seed": 3.54,
+  "unreviewed_seed_rows": 1133,
+  "by_label_rows": {
+    "hostel": 611,
+    "fees": 610,
+    "exams": 603,
+    "scholarships": 577,
+    "admission": 561,
+    "placement": 555,
+    "out_of_scope": 494
+  },
+  "by_label_seeds": {
+    "admission": 165,
+    "fees": 165,
+    "hostel": 165,
+    "exams": 163,
+    "out_of_scope": 161,
+    "scholarships": 158,
+    "placement": 156
+  },
+  "by_script_type_rows": {
+    "romanized": 3424,
+    "devanagari": 584,
+    "mixed_script": 3
+  },
+  "by_script_type_seeds": {
+    "romanized": 876,
+    "devanagari": 254,
+    "mixed_script": 3
+  },
+  "by_generation_method": {
+    "spellvar_auto": 2294,
+    "llm_drafted_seed": 1133,
+    "translit_auto": 584
+  },
+  "by_seed_source": {
+    "SRC07": 4011
+  },
+  "tricky_seeds": 118,
+  "flagged_seeds": {
+    "none": 1120,
+    "multi_intent": 11,
+    "ambiguous": 2
+  }
+}
