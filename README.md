@@ -71,3 +71,27 @@ Task 8 (L1, L2, inverted dropout, early stopping, combined; all implemented from
     python reg_report.py                                           # tables, grouped paired bootstrap, figures 15-18 from the saved results (about 3 s)
     cd ../notebooks && python ../src/py2nb.py 04_tuning_regularization.py 04_tuning_regularization.ipynb && jupyter nbconvert --to notebook --execute --inplace 04_tuning_regularization.ipynb   # Part A + Part B, about 15 s
 Outputs: results/regularization/ (reg_runs.csv 54 runs, reg_hist.csv per-epoch curves, reg_selected.json, val_preds.csv, reg_summary.csv, reg_paired.csv, reg_bootstrap.csv, reg_findings.json), figures 15-18. Result in one line: against the Stage 4 Adam baseline (val macro-F1 0.749, val loss 1.169, which overfits from epoch 5), L2, L1 and early stopping cut validation loss to 0.65-0.73 and raise macro-F1 by only +0.02 to +0.035 (borderline: the grouped bootstrap CI excludes zero only for L2 and the combined setting, and only just); dropout did not help; none of the variants is distinguishable from Stage 4 Momentum / the tuned DNN / the SVM. Validation only; the test split is untouched until Stage 6.
+
+## Stage 6 (Task 9 final test evaluation, robustness study, error analysis)
+    cd src && python -u stage6_eval.py          # ~2.5 min on 1 CPU; loads canonical data/processed/splits.csv and scores test ONCE
+    python stage6_plots.py                      # generates figures 19-26 from saved CSVs/JSONs
+    cd ../notebooks && python ../src/py2nb.py 05_final_eval_robustness.py 05_final_eval_robustness.ipynb && jupyter nbconvert --to notebook --execute --inplace 05_final_eval_robustness.ipynb
+Outputs: `results/stage6/` (`final_results.csv`, `dnn_test_seeds.csv`, `ovr_roc_auc_per_class.csv`, `confusion_matrices.json`, `roc_curves.json`, `paired_bootstrap_vs_svm.csv`, `chi2_script_diagnostic.json`, `robustness_*.csv`, `oos_*.csv`, `external_eval_*.csv`, `error_analysis_categorized.csv`) and figures 19-26.
+Note on splits: `src/splits.py` loads `data/processed/splits.csv` directly so train/val/test partitions stay identical (`2809 / 601 / 601`) across scikit-learn versions.
+
+## Stage 7 (edge-case tests, report, final package)
+    python -m pytest tests -q                   # 191 tests incl. banned-import AST scan, tuner scan, Task 8 checks, and edge cases
+Read `docs/report.md` (includes the Design-choice impact analysis, synthetic-data disclosure, and limitations) and `docs/requirements_matrix.md`.
+
+## End-to-end run order summary
+1. Data (optional rebuild): `src/build_seeds.py` -> `merge_sources.py` -> `near_dups.py prune` -> `finalize_seeds.py` -> `make_annotation_sheets.py review` -> `translit.py generate --n-spellvar 3` -> `build_dataset.py` -> `validate_dataset.py`.
+2. `notebooks/01_preprocessing_eda_features.ipynb` (Tasks 2-3).
+3. `src/ml_search.py` + `notebooks/02_ml_models.ipynb` (Task 4).
+4. `src/dnn_experiments.py` + `notebooks/03_dnn_scratch.ipynb` (Tasks 5-6).
+5. `src/dnn_tuning.py` + `src/tuning_report.py` + `src/reg_experiments.py` + `src/reg_report.py` + `notebooks/04_tuning_regularization.ipynb` (Tasks 7-8).
+6. `src/stage6_eval.py` + `src/stage6_plots.py` + `notebooks/05_final_eval_robustness.ipynb` (Task 9 + robustness).
+7. `python -m pytest tests -q` + `docs/report.md`.
+
+## Streamlit interactive demo
+    streamlit run app.py
+Opens a local browser interface (`http://localhost:8501`) with a live Hinglish/Devanagari/English query classifier (all 6 ML models + `DNN-Best` + `DNN-Adam-Reg`, confidence threshold fallback, batch CSV tester), saved benchmark tables, robustness diagnostics (incl. the `Chi2-2000` Devanagari sparsity finding), figures `01–26`, error analysis filter, and rendered project docs.

@@ -96,7 +96,7 @@
    "representation": "tfidf/char + svd-300",
    "train_shape": "(2809, 300)",
    "density_pct": "100.0",
-   "sparse_MB": NaN,
+   "sparse_MB": "nan",
    "dense_float32_MB": "3.2"
   }
  ],
@@ -123,5 +123,5 @@
   },
   "rule": "see notebook section 10; selected on VAL only"
  },
- "notebook_seconds_excluding_cached_runs": 5.1
+ "notebook_seconds_excluding_cached_runs": 10.0
 }

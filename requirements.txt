@@ -11,5 +11,6 @@ ipykernel
 pytest
 requests          # only for src/scrape_faq.py
 beautifulsoup4    # only for src/scrape_faq.py
+streamlit>=1.35   # only for app.py interactive demo
 # executed with: numpy 2.5.4, pandas 3.0.6, scikit-learn 1.9.1, matplotlib 3.11.2
 # Stage 4 rule: src/dnn.py and src/optimizers.py import ONLY numpy + the standard library (a pytest enforces it)

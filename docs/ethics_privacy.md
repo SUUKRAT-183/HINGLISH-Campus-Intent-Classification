@@ -1,8 +1,8 @@
 # Privacy and ethics
 
-- The dataset contains no real student data. All seeds were drafted by an LLM (Claude) from a written specification (source SRC07, generation_method `llm_drafted_seed`) and then reviewed by the project author. Variants were produced by src/translit.py from these seeds (SRC06, all `is_synthetic=True`).
-- No personal data was collected. No names, phone numbers, emails, roll numbers or accounts are in the data; src/merge_sources.py screens for these patterns and the validator fails on them.
-- No web scraping was done. check_robots.py is shipped as the data-collection tooling and was not needed for this dataset (SRC04 unused). The Google Form (SRC03) was dropped and no form data exists.
-- If classmate queries are added later they go in as SRC01/SRC02 with consent, no identifiers, and are reported separately.
-- Because the data is synthetic and single-source, results say how models handle this style of query, not how real students write. That is stated in the report limitations.
-- The chatbot is a routing aid only. Wrong routing should fall back to a human helpdesk; out_of_scope is the default for unclear input.
+- **Main dataset (SRC07 + SRC06):** Contains no real student data. All 1,133 seed queries were drafted by an LLM (Claude) from a written specification (`SRC07`, `generation_method=llm_drafted_seed`). The 2,878 variants (`71.8%` of the 4,011 rows) were generated automatically by `src/translit.py` (`SRC06`, all `is_synthetic=True`). Human label review, Cohen's kappa, and variant spot-checking were skipped by project decision; labels are unverified drafting labels.
+- **Google Form (SRC03):** Dropped from the plan; no form data was collected or merged.
+- **External FAQ scrape (SRC08):** Added later only as a separate external evaluation set (`data/processed/external_eval.csv`, 140 labelled rows out of 271 raw questions; 1 duplicate seed excluded during Stage 6 leaving 139 rows). Collected with `src/scrape_faq.py` obeying `robots.txt`, a 3-second delay, and regex filtering that dropped emails and phone numbers (`data/raw/scraped/scrape_log.csv`). Never used in training, validation, or main test splits. Labels are automated keyword guesses (English-only, no `out_of_scope`).
+- **PII screening:** No names, phone numbers, emails, roll numbers, or accounts are present in the processed dataset; `src/merge_sources.py` screens for PII patterns and `src/validate_dataset.py` fails on matches.
+- **If real queries are added later:** Put consented classmate queries in `SRC01`/`SRC02` with no identifiers, review labels with two annotators, and re-run from `data/processed/dataset.csv`.
+- **Limitations and safe use:** Results measure behaviour on synthetic single-source queries, not real student chat logs. Any campus chatbot using this classifier should be a routing aid only, sending low-confidence or `out_of_scope` queries to a human helpdesk.
