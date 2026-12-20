@@ -37,3 +37,13 @@ Note: labels are LLM drafting labels with no human verification.
     cd src && python ml_search.py "Logistic Regression" "SVM" "KNN" "Decision Tree" "Random Forest" "Naive Bayes"   # one model per call if slow (SVM about 3 min, RF about 2.5 min on 1 CPU)
     cd ../notebooks && python ../src/py2nb.py 02_ml_models.py 02_ml_models.ipynb && jupyter nbconvert --to notebook --execute --inplace 02_ml_models.ipynb
 Outputs: results/ml/ (best_*.json, cv_*.csv, valpred_*.csv), results/ml_summary.csv, figures 07-08. The test split is not used in Stage 3.
+
+## Stage 4 (scratch DNN + optimisers, Tasks 5-6)
+    python -m pytest tests -q                      # 99 tests incl. banned-import scan and gradient checks
+    cd src
+    for m in "Batch GD" "Mini-Batch GD" "Momentum" "RMSProp" "Adam"; do python dnn_experiments.py sweep "$m"; done
+    python dnn_experiments.py sweep "SGD"          # about 3 min (batch size 1); resumable per learning rate
+    for m in "Batch GD" "Mini-Batch GD" "Momentum" "RMSProp" "Adam" "SGD"; do python dnn_experiments.py main "$m"; done
+    python dnn_experiments.py bgd_ext              # about 4 min (4,400 full-batch updates x 3 lrs); resumable
+    cd ../notebooks && python ../src/py2nb.py 03_dnn_scratch.py 03_dnn_scratch.ipynb && jupyter nbconvert --to notebook --execute --inplace 03_dnn_scratch.ipynb
+`src/dnn.py` and `src/optimizers.py` import only numpy and the standard library; the notebook embeds them verbatim (`# %% [include]`). Outputs: results/dnn/, figures 09-11. The test split is not used.
