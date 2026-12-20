@@ -1,0 +1,18 @@
+{
+  "config": {
+    "layers": 1,
+    "neurons": 128,
+    "lr": 0.1,
+    "batch_size": 32,
+    "epochs": 100,
+    "activation": "relu",
+    "init": "random",
+    "optimizer": "Mini-Batch GD",
+    "momentum": null
+  },
+  "selected_from_trial": 10,
+  "val_macro_f1_mean_3seeds": 0.7893520946598489,
+  "val_macro_f1_std_3seeds": 0.0043721677734659915,
+  "rule": "highest mean final-epoch val macro-F1 over seeds 42/43/44 among the top-k search trials",
+  "uses_test_split": false
+}

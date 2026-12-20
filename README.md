@@ -47,3 +47,20 @@ Outputs: results/ml/ (best_*.json, cv_*.csv, valpred_*.csv), results/ml_summary.
     python dnn_experiments.py bgd_ext              # about 4 min (4,400 full-batch updates x 3 lrs); resumable
     cd ../notebooks && python ../src/py2nb.py 03_dnn_scratch.py 03_dnn_scratch.ipynb && jupyter nbconvert --to notebook --execute --inplace 03_dnn_scratch.ipynb
 `src/dnn.py` and `src/optimizers.py` import only numpy and the standard library; the notebook embeds them verbatim (`# %% [include]`). Outputs: results/dnn/, figures 09-11. The test split is not used.
+
+## Real-data FAQ scraping (Task 1 collection code, external evaluation set only)
+    python src/scrape_faq.py --urls data/raw/scrape_urls.txt     # from the project root; needs requests + beautifulsoup4; 3 s delay, robots.txt obeyed
+    python src/check_external.py                                  # class spread, flags, 30 sample rows to eyeball
+Outputs: data/raw/scraped/faq_questions_raw.csv (all kept questions, URL, access date, page sha256), data/raw/scraped/scrape_log.csv (per-URL robots decision/status), data/processed/external_eval.csv (questions with an unambiguous keyword label, 140 rows), source SRC08 in data/raw/source_log.csv.
+These rows are an EXTERNAL evaluation set: never part of train/val/test, labels are keyword-rule guesses (not human), English only, no out_of_scope rows, and one row duplicates a dataset seed. Re-running the scraper overwrites these three files.
+
+## Stage 5 (hyper-parameter tuning, Task 7; Task 8 partly run)
+    python -m pytest tests -q                                      # 121 tests incl. tests/test_tuning.py
+    cd src
+    python dnn_tuning.py search --n 40 --budget-s 230              # own random search; resumable, repeat until "search complete" (about 6.7 min)
+    python dnn_tuning.py confirm --k 5                             # top 5 re-run on seeds 42/43/44, writes best_config.json
+    python dnn_tuning.py ofat --budget-s 230                       # one-factor-at-a-time around the winner; resumable (about 14 min training in total)
+    python tuning_report.py                                        # tables + figures 12-14 from the saved results
+    cd ../notebooks && python ../src/py2nb.py 04_tuning_regularization.py 04_tuning_regularization.ipynb && jupyter nbconvert --to notebook --execute --inplace 04_tuning_regularization.ipynb
+Outputs: results/tuning/ (every trial: configuration, seed, train/val loss and macro-F1, updates, timings), figures 12-14. The tuner is our own code (no sklearn search class; tests enforce it) and uses train + validation only; the test split is not used.
+Task 8 (L1/L2/dropout/early stopping): `src/reg_experiments.py` and a PARTIAL sweep in results/regularization/ exist but are not analysed or documented yet (see docs/HANDOFF.md).
