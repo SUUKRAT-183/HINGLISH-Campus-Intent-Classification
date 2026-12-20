@@ -1,0 +1,30 @@
+{
+  "rule": "lowest mean final val loss over seeds 42/43/44 within each family; exact ties -> fewest mean updates",
+  "selected": {
+    "l2": {
+      "setting": "l2=0.001",
+      "mean_val_loss": 0.6947101751963297,
+      "mean_val_macro_f1": 0.7721117108870338,
+      "n_settings_tied_on_val_loss": 1
+    },
+    "l1": {
+      "setting": "l1=0.001",
+      "mean_val_loss": 0.7298136353492737,
+      "mean_val_macro_f1": 0.777207849330979,
+      "n_settings_tied_on_val_loss": 1
+    },
+    "dropout": {
+      "setting": "p=0.1",
+      "mean_val_loss": 1.1651506423950195,
+      "mean_val_macro_f1": 0.7535714863847507,
+      "n_settings_tied_on_val_loss": 1
+    },
+    "early_stopping": {
+      "setting": "patience=3",
+      "mean_val_loss": 0.6506614486376444,
+      "mean_val_macro_f1": 0.7827362037831648,
+      "n_settings_tied_on_val_loss": 3
+    }
+  },
+  "uses_test_split": false
+}
