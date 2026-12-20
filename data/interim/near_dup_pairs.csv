@@ -1,0 +1,114 @@
+seed_a,text_a,label_a,seed_b,text_b,label_b,jaccard,ratio,same_label,cross_script
+S505986fc,admission ke liye last date kya hai,admission,S63f1b42f,hostel ke liye last date kya hai,hostel,0.75,0.81,False,False
+S349b7f56,lateral entry ke liye apply kaise karein,admission,Sd9c7d292,hostel ke liye apply kaise karein,hostel,0.62,0.82,False,False
+S349b7f56,lateral entry ke liye apply kaise karein,admission,S0e7722d9,revaluation ke liye apply kaise karein,exams,0.62,0.79,False,False
+S349b7f56,lateral entry ke liye apply kaise karein,admission,S2fdf2309,scholarship ke liye apply kaise karein,scholarships,0.62,0.77,False,False
+Saa73c18d,M.Tech admission ke liye GATE zaroori hai kya,admission,Sbb9e511c,kya admission ke liye entrance zaroori hai?,admission,0.6,0.76,True,False
+S2a12090f,provisional admission letter kab milega,admission,S7eaa2fff,एडमिशन लेटर कब मिलेगा,admission,0.8,0.82,True,True
+S20cc28cd,Aadhaar card zaroori hai admission form ke liye?,admission,S430b7c13,क्या एडमिशन के लिए आधार कार्ड जरूरी है,admission,0.78,0.52,True,True
+S71fd2e24,"form mein galti ho gayi, correct kaise karu",admission,Scdfb6f55,"एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें",admission,0.6,0.72,True,True
+S742a9192,interview hota hai kya admission ke liye,admission,S69008bac,scholarship ke liye interview hota hai,scholarships,0.62,0.46,False,False
+S654c704a,admission ke baare mein puchna tha,admission,S835ac827,paper ke baare mein puchna tha,exams,0.71,0.81,False,False
+Sd52d7855,admission portal login nahi ho raha,admission,S8d371681,scholarship portal login nahi ho raha,scholarships,0.71,0.78,False,False
+Sbb9e511c,kya admission ke liye entrance zaroori hai?,admission,S430b7c13,क्या एडमिशन के लिए आधार कार्ड जरूरी है,admission,0.67,0.82,True,True
+S30436792,BTech ki fees kitni hai,fees,S7895b5d6,फीस कितनी है बीटेक की,fees,0.67,0.6,True,True
+Scfbaff38,exam fee kitni lagegi,fees,Sc1ab4fd1,counselling fee kitni lagegi,fees,0.6,0.75,True,False
+S9e8a69d7,cash mein fees jama kar sakte hain?,fees,S3cce88ce,फीस किस्तों में जमा कर सकते हैं क्या,fees,0.67,0.69,True,True
+S060a1c51,bus fee kitni hai,fees,S26155cd3,registration fee kitni hai,fees,0.6,0.71,True,False
+S63c0c12d,fees?,fees,S11c11a53,fee,fees,1.0,1.0,True,False
+S63c0c12d,fees?,fees,Sde404782,फीस,fees,1.0,1.0,True,True
+S11c11a53,fee,fees,Sde404782,फीस,fees,1.0,1.0,True,True
+S44bbf654,kitna paisa lagega,fees,S0645f245,hostel ka paisa kitna lagega,fees,0.6,0.65,True,False
+Sb1776334,accounts section kahan hai,fees,S1d661957,scholarship section kahan hai,scholarships,0.6,0.73,False,False
+S64e828c7,फीस माफी के लिए क्या करना होगा,fees,S2a7a2647,condonation ke liye kya karna hoga,exams,0.62,0.7,False,True
+S1bce30a9,hostel mein room kaise milega,hostel,S3cf1fa45,हॉस्टल में कमरा कैसे मिलेगा,hostel,0.67,0.88,True,True
+S6ea053ea,hostel mein wifi hai kya,hostel,S158bf23e,CCTV hai kya hostel mein,hostel,0.67,0.46,True,False
+S6ea053ea,hostel mein wifi hai kya,hostel,S2488218f,hostel wifi password kya hai,hostel,0.67,0.65,True,False
+Scd57a9d1,hostel mein visitors allowed hain?,hostel,Sb8dca872,hostel mein pets allowed hain?,hostel,0.67,0.87,True,False
+S562d83f9,मेस में खाना कैसा मिलता है,hostel,Sc3215b89,हॉस्टल में खाना कैसा मिलता है,hostel,0.71,0.88,True,False
+S562d83f9,मेस में खाना कैसा मिलता है,hostel,S6f6014d4,मेस में जैन खाना मिलता है क्या,hostel,0.62,0.77,True,False
+S369c0fdc,hostel mein TV room hai kya,hostel,Sbdca1c26,hostel mein guest room hai?,hostel,0.57,0.83,True,False
+Se14d31d9,gate band kab hota hai hostel ka,hostel,S46f9d834,girls hostel ka gate kitne baje band hota hai,hostel,0.6,0.31,True,False
+Se14d31d9,gate band kab hota hai hostel ka,hostel,S416112c3,लड़कों के हॉस्टल का गेट कब बंद होता है,hostel,0.78,0.38,True,True
+S0a8a8dee,ragging complaint kahan karein hostel mein,hostel,S526eef95,हॉस्टल में रैगिंग की शिकायत कहाँ करें,hostel,0.86,0.69,True,True
+S4c56df11,room size kitna hota hai,hostel,S8359bb89,2+2 kitna hota hai,out_of_scope,0.6,0.74,False,False
+S45cbe632,hostel ke rules kya hain,hostel,Sd2fea299,हॉस्टल के नियम क्या हैं,hostel,0.67,0.78,True,True
+S45cbe632,hostel ke rules kya hain,hostel,See76c2c9,promotion ke rules kya hain,exams,0.67,0.78,False,False
+Sd9c7d292,hostel ke liye apply kaise karein,hostel,S0e7722d9,revaluation ke liye apply kaise karein,exams,0.71,0.79,False,False
+Sd9c7d292,hostel ke liye apply kaise karein,hostel,Sc3f5a904,degree certificate ke liye apply kaise karein,exams,0.62,0.74,False,False
+Sd9c7d292,hostel ke liye apply kaise karein,hostel,S2fdf2309,scholarship ke liye apply kaise karein,scholarships,0.71,0.85,False,False
+S7ea7aec1,hostel room kitne bed ka hai,hostel,Sa557de69,हॉस्टल का कमरा कितने बेड का होता है,hostel,0.62,0.77,True,True
+S51db88a1,hostel ke baare mein batao,hostel,S0893efa7,placement ke baare mein batao,placement,0.67,0.76,False,False
+S51db88a1,hostel ke baare mein batao,hostel,S359dba35,scholarship ke baare mein batao,scholarships,0.67,0.81,False,False
+S4951edd6,कमरा बदलने के लिए क्या करना होगा,hostel,S2a7a2647,condonation ke liye kya karna hoga,exams,0.62,0.71,False,True
+S8b74f734,वार्डन से कैसे मिलें,hostel,S95551da8,प्रिंसिपल से कैसे मिलें,out_of_scope,0.6,0.71,False,False
+S5966e37f,result kab aayega,exams,Sacfe280a,रिवैल्यूएशन का रिजल्ट कब आएगा,exams,0.6,0.69,True,True
+S5966e37f,result kab aayega,exams,S414977ab,resut kab ayega,exams,0.5,0.97,True,False
+S0e7722d9,revaluation ke liye apply kaise karein,exams,Sc3f5a904,degree certificate ke liye apply kaise karein,exams,0.62,0.75,True,False
+S0e7722d9,revaluation ke liye apply kaise karein,exams,S6b88457d,रीवैल्यूएशन के लिए आवेदन कैसे करें,exams,0.71,0.88,True,True
+S0e7722d9,revaluation ke liye apply kaise karein,exams,S2fdf2309,scholarship ke liye apply kaise karein,scholarships,0.71,0.76,False,False
+S8db23848,supplementary exam kab hota hai,exams,Sa9451765,examm kab hai,exams,0.6,0.56,True,False
+S5b2be82a,exam pattern kya hai,exams,S33a372ec,exam rules kya hain,exams,0.6,0.74,True,False
+Se6030105,internal marks kaise dete hain,exams,Sde9c9c3b,इंटरनल मार्क्स कैसे दिए जाते हैं,exams,0.57,0.92,True,True
+S49c8562f,mid sem exam kab hai,exams,Sa9451765,examm kab hai,exams,0.6,0.65,True,False
+S49c8562f,mid sem exam kab hai,exams,S35fd1dd6,मिड सेमेस्टर परीक्षा कब है,exams,0.67,0.81,True,True
+S1cd9cc07,exam centre kahan hai,exams,S749f3920,medical centre kahan hai,out_of_scope,0.6,0.84,False,False
+S72d31e98,exam ke liye minimum attendance kitni chahiye,exams,Sd1f66220,scholarship ke liye minimum attendance chahiye?,scholarships,0.62,0.79,False,False
+S51138aa4,marksheet kab milegi,exams,S1fc43c96,मार्कशीट कैसे मिलेगी,exams,0.5,0.9,True,True
+S94c53def,marksheet mein naam galat hai,exams,S46ed1f6c,मार्कशीट में नाम गलत छपा है,exams,0.83,0.88,True,True
+S087663b1,original marksheet kaise milegi,exams,S1fc43c96,मार्कशीट कैसे मिलेगी,exams,0.75,0.83,True,True
+Sc3f5a904,degree certificate ke liye apply kaise karein,exams,S2fdf2309,scholarship ke liye apply kaise karein,scholarships,0.62,0.7,False,False
+Se946780e,exam ki taiyari kaise karein,exams,Sb8f199e1,इंटरव्यू की तैयारी कैसे करें,placement,0.67,0.82,False,True
+Sf1359670,परीक्षा की तारीख,exams,Sf4fdd525,प्रैक्टिकल परीक्षा की तारीख बताइए,exams,0.6,0.65,True,False
+S6b88457d,रीवैल्यूएशन के लिए आवेदन कैसे करें,exams,S3b1da88d,स्कॉलरशिप के लिए आवेदन कैसे करें,scholarships,0.71,0.77,False,False
+Sc5530b47,placement kaisa hota hai yahan,placement,S8e0cbfdb,प्लेसमेंट कैसा होता है यहाँ,placement,1.0,1.0,True,True
+Sd8cacca8,kaun si companies aati hain campus mein,placement,S8ea765d3,कैंपस प्लेसमेंट में कौन सी कंपनियाँ आती हैं,placement,0.88,0.6,True,True
+Sd8cacca8,kaun si companies aati hain campus mein,placement,Seabb6aa9,कौन सी कंपनियाँ कैंपस में आती हैं,placement,1.0,0.76,True,True
+S8ea765d3,कैंपस प्लेसमेंट में कौन सी कंपनियाँ आती हैं,placement,Seabb6aa9,कौन सी कंपनियाँ कैंपस में आती हैं,placement,0.88,0.6,True,False
+Se3bbee31,average package kitna hai,placement,Sbebcd045,औसत पैकेज कितना है,placement,0.6,0.83,True,True
+S3f9d7656,placement percentage kya hai,placement,S1acd0136,placement eligibility kya hai,placement,0.6,0.7,True,False
+S3f9d7656,placement percentage kya hai,placement,S974a3ed2,placement guaranteed hai kya,placement,0.6,0.64,True,False
+Sf0061448,placement ke liye register kaise karein,placement,S2b910214,प्लेसमेंट के लिए पंजीकरण कैसे करें,placement,0.71,0.8,True,True
+S1acd0136,placement eligibility kya hai,placement,S974a3ed2,placement guaranteed hai kya,placement,0.6,0.56,True,False
+S62d0b8ab,backlog hai to placement mein baith sakte hain?,placement,Seca35723,बैकलॉग होने पर क्या प्लेसमेंट में बैठ सकते हैं,placement,0.6,0.88,True,True
+S035dd8dd,mechanical branch ke liye placement kaisa hai,placement,S32b28819,मैकेनिकल ब्रांच का प्लेसमेंट कैसा रहता है,placement,0.56,0.86,True,True
+Sf197df54,ladkiyon ke liye placement ke mauke,placement,S4c86e5fb,लड़कियों के लिए प्लेसमेंट के अवसर,placement,0.67,0.89,True,True
+S648ffe7e,internship milti hai kya college se,placement,Scc8534df,इंटर्नशिप कॉलेज से मिलती है क्या,placement,1.0,0.69,True,True
+Sa0d24648,offer letter kab milta hai selection ke baad,placement,Sda83a1c1,offer letter ke baad joining kab hoti hai,placement,0.6,0.47,True,False
+Sa0d24648,offer letter kab milta hai selection ke baad,placement,Sc51ae1f1,ऑफर लेटर कब मिलता है,placement,0.62,0.74,True,True
+Sda83a1c1,offer letter ke baad joining kab hoti hai,placement,Sc996353b,नौकरी लगने के बाद ज्वाइनिंग कब होती है,placement,0.6,0.8,True,True
+Sd84ef737,campus drive kab hai,placement,S8b86ef3b,next campus drive kab hogi,placement,0.5,0.83,True,False
+Sd84ef737,campus drive kab hai,placement,Sd92ed1da,अगली कैंपस ड्राइव कब है,placement,0.8,0.87,True,True
+S2f70e626,CTC kya hota hai,placement,S9fa96be6,पीपीओ क्या होता है,placement,0.6,0.72,True,True
+S2f70e626,CTC kya hota hai,placement,Sc4efad36,सीटीसी का मतलब क्या होता है,placement,0.67,0.76,True,True
+S0893efa7,placement ke baare mein batao,placement,S359dba35,scholarship ke baare mein batao,scholarships,0.67,0.73,False,False
+Sb17ae3fa,scholarship kaise milti hai,scholarships,Sad9806a7,छात्रवृत्ति कैसे मिलती है,scholarships,0.6,0.75,True,True
+S2fdf2309,scholarship ke liye apply kaise karein,scholarships,S3b1da88d,स्कॉलरशिप के लिए आवेदन कैसे करें,scholarships,0.71,0.88,True,True
+S0544352c,merit scholarship ke liye kitne marks chahiye,scholarships,Sc9e3daad,renewal ke liye kitne marks chahiye,scholarships,0.62,0.75,True,False
+S0544352c,merit scholarship ke liye kitne marks chahiye,scholarships,S24d02030,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,scholarships,0.75,0.95,True,True
+S99bd3f71,post matric scholarship ka form,scholarships,S3c21b7e0,scholarshp ka form,scholarships,0.6,0.76,True,False
+S6b79fcb3,scholarship ka form kahan milega,scholarships,S3c21b7e0,scholarshp ka form,scholarships,0.6,0.75,True,False
+S6b79fcb3,scholarship ka form kahan milega,scholarships,Se0bc9586,स्कॉलरशिप का फॉर्म कहाँ भरें,scholarships,0.67,0.84,True,True
+S6b79fcb3,scholarship ka form kahan milega,scholarships,Sbdafa6fe,NCC ka form kahan milega,out_of_scope,0.67,0.79,False,False
+Scff548f9,scholarship ka paisa kab aata hai,scholarships,S62049778,स्कॉलरशिप का पैसा कब आएगा,scholarships,0.57,0.88,True,True
+S93e718d6,scholarship application status,scholarships,Sa5561aad,skolarship status,scholarships,0.67,0.75,True,False
+S85d4ab25,छात्रवृत्ति का पैसा कब आएगा,scholarships,S62049778,स्कॉलरशिप का पैसा कब आएगा,scholarships,0.67,0.75,True,False
+Sadff86dc,scholarship se fees adjust ho jati hai kya,scholarships,Sc681b752,स्कॉलरशिप से फीस माफ हो जाती है क्या,scholarships,0.6,0.86,True,True
+S1f5a6fe5,defence ke bacchon ke liye scholarship,scholarships,S05740b5a,widow ke bacchon ke liye scholarship,scholarships,0.67,0.86,True,False
+S2cbc3b9e,divyang students ke liye scholarship,scholarships,Sd8477652,orphan students ke liye scholarship,scholarships,0.67,0.87,True,False
+S7b84adcb,PhD fellowship kitni milti hai,scholarships,S5ec219bb,पीएचडी की फेलोशिप कितनी मिलती है,scholarships,0.83,0.95,True,True
+Scff6af9e,foreign students ke liye scholarship hai?,scholarships,Sd8477652,orphan students ke liye scholarship,scholarships,0.57,0.85,True,False
+Seda34258,college ki apni scholarship hai kya,scholarships,Sf2634ac7,कॉलेज की अपनी स्कॉलरशिप है क्या,scholarships,0.71,0.96,True,True
+Sa1dd15ab,scholarship test kab hota hai,scholarships,Se03457c3,scholarship verification kab hota hai,scholarships,0.67,0.79,True,False
+S3c21b7e0,scholarshp ka form,scholarships,Se0bc9586,स्कॉलरशिप का फॉर्म कहाँ भरें,scholarships,0.6,0.75,True,True
+S9f544cba,नमस्ते,out_of_scope,S8828d203,namaste,out_of_scope,1.0,1.0,True,True
+Sae67ac5e,कॉलेज कहाँ स्थित है,out_of_scope,S347a31d8,college kahan hai,out_of_scope,0.75,0.85,True,True
+S994dca16,मुझे कुछ पूछना है,out_of_scope,S28ad312b,मुझे कुछ बताना है,out_of_scope,0.6,0.77,True,False
+Sea295cd5,कुछ दिक्कत है,out_of_scope,Sa885ad96,ek dikkat hai,out_of_scope,0.5,0.86,True,True
+S076e7ef3,जानकारी चाहिए,out_of_scope,Sd5ee97a3,jankari chahiye,out_of_scope,1.0,1.0,True,True
+Sb547ed01,आप कैसे हैं,out_of_scope,Sbf5de707,aap kaise ho,out_of_scope,0.5,0.88,True,True
+S48b18c91,कॉलेज की बस कितने बजे आती है,out_of_scope,S2362ea7d,college bus kitne baje aati hai,out_of_scope,0.62,0.92,True,True
+Sf95bd991,कोई है,out_of_scope,Sb2c398b9,koi hai,out_of_scope,1.0,1.0,True,True
+Sd07b0c80,hello,out_of_scope,S22390856,hlo,out_of_scope,1.0,1.0,True,False
+S566c94b2,college timing kya hai,out_of_scope,Sc07bf574,college ki ranking kya hai,out_of_scope,0.5,0.83,True,False
+Sc07bf574,college ki ranking kya hai,out_of_scope,S87aa4250,college ki website kya hai,out_of_scope,0.67,0.77,True,False
