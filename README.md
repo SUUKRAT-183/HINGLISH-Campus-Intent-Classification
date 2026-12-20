@@ -47,3 +47,12 @@ Outputs: results/ml/ (best_*.json, cv_*.csv, valpred_*.csv), results/ml_summary.
     python dnn_experiments.py bgd_ext              # about 4 min (4,400 full-batch updates x 3 lrs); resumable
     cd ../notebooks && python ../src/py2nb.py 03_dnn_scratch.py 03_dnn_scratch.ipynb && jupyter nbconvert --to notebook --execute --inplace 03_dnn_scratch.ipynb
 `src/dnn.py` and `src/optimizers.py` import only numpy and the standard library; the notebook embeds them verbatim (`# %% [include]`). Outputs: results/dnn/, figures 09-11. The test split is not used.
+
+## Real-data collection (web scraping) - SRC08
+`src/scrape_faq.py` scrapes question text from public FAQ pages (robots.txt obeyed, 3 s delay, PII dropped, every URL logged).
+1. Put page URLs in `data/raw/scrape_urls.txt`, after checking each site's terms.
+2. `python src/scrape_faq.py --terms-note "<where you checked the terms>"`
+Outputs: `data/raw/scraped/faq_questions_raw.csv` (raw data + source info), `data/raw/scraped/scrape_log.csv`,
+`data/processed/external_eval.csv` (keyword-labelled subset). These rows are an EXTERNAL EVALUATION SET: never mixed into
+train/validation/test. Their labels are keyword-rule guesses, not human labels.
+
