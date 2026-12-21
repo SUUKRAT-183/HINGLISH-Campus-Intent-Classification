@@ -27,6 +27,6 @@ All mandatory assignment requirements (Tasks 1–9, Robustness a–e + external 
 - `DNN-Adam-Reg (supp.)`: clean F1 `0.808 ± 0.002`, pert F1 `0.827 ± 0.005`, pert AUC `0.976` (2.38 s vs 8.59 s Adam baseline)
 
 ## Optional items left for the user (not required to rerun code)
-- Human label review (`data/annotation/seeds_reviewed.csv`), 2nd-annotator Cohen's kappa (`kappa_*_sheet_A/B.csv`), and variant spot-check (`translit_spotcheck.csv`) remain skipped by project decision and are disclosed in `docs/report.md`.
-- Optional frontend demo (explicitly deferred unless time remains).
-- Commit/push changes from local machine if tracking in git.
+- Priority review in `data/annotation/seeds_reviewed.csv` is **`166 / 1,133` complete** (`166 / 166` priority queue reviewed by Annotator `A`, `5` label edits vs `label_intended`, `3` deviating from written Rule 1; `967` non-priority seeds unreviewed). `data/processed/dataset.csv` stays on the frozen pre-review snapshot so Stages 2–6 logs remain reproducible (`src/build_dataset.py` now propagates seed edits to child variants when rebuilt).
+- Second-annotator Cohen's kappa (`kappa_*_sheet_B.csv`) and variant spot-check (`translit_spotcheck.csv`) remain skipped by project decision and are disclosed in `docs/report.md`.
+- Note: if you later want the 5 edits applied to `dataset.csv` (after resolving the 3 Rule-1 `hostel`/`fees` rows), run `python src/build_dataset.py` and re-run Stages 2–6.

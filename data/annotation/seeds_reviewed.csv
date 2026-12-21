@@ -21,9 +21,9 @@ merit list kab aayegi,admission,romanized,code_mixed,S97cb5dec,SRC07,,2026-12-20
 मेरिट लिस्ट में नाम नहीं आया तो क्या करें,admission,devanagari,code_mixed,S392ea4ce,SRC07,,2026-12-20,False,R33df0c15,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 waiting list se admission mil sakta hai?,admission,romanized,code_mixed,S0bec8657,SRC07,,2026-12-20,False,Rd3674e64,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 PhD admission kab open hoga,admission,romanized,code_mixed,S29102dc2,SRC07,,2026-12-20,False,R2c9c0b6a,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-branch change ho sakti hai first year ke baad?,admission,romanized,code_mixed,Sca60ce58,SRC07,,2026-12-20,False,Rf8b64910,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+branch change ho sakti hai first year ke baad?,admission,romanized,code_mixed,Sca60ce58,SRC07,A,2026-12-21,False,Rf8b64910,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 OBC category ke liye reservation kitna hai,admission,romanized,code_mixed,Sa3e17c6a,SRC07,,2026-12-20,False,R330cfb0f,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-admission cancel karna hai kaise karein,admission,romanized,code_mixed,S163f49b0,SRC07,,2026-12-20,False,Rb7a9a0e2,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+admission cancel karna hai kaise karein,admission,romanized,code_mixed,S163f49b0,SRC07,A,2026-12-21,False,Rb7a9a0e2,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 Can I get admission with a one year gap?,admission,romanized,english,Sac0a0e15,SRC07,,2026-12-20,False,R8d4397dc,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 original documents verification kab hoga,admission,romanized,code_mixed,Sc0b95162,SRC07,,2026-12-20,False,R8aa4933a,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 एडमिशन के लिए ऑनलाइन फॉर्म कैसे भरें,admission,devanagari,code_mixed,Sa1aa2025,SRC07,,2026-12-20,False,Rc8d724a3,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
@@ -34,22 +34,22 @@ application status kaise check karun,admission,romanized,code_mixed,Sb140d51c,SR
 मेरा एडमिशन कन्फर्म हुआ या नहीं,admission,devanagari,code_mixed,Sa60b125e,SRC07,,2026-12-20,False,R1f30e026,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 admission helpline number kya hai,admission,romanized,code_mixed,S33088f9a,SRC07,,2026-12-20,False,Rd0523013,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 total intake kitna hai civil branch mein,admission,romanized,code_mixed,S8e5cde28,SRC07,,2026-12-20,False,Rc9966973,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-Do you accept direct admission under management quota?,admission,romanized,english,Sebb343dd,SRC07,,2026-12-20,False,Rfb36f86c,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+Do you accept direct admission under management quota?,admission,romanized,english,Sebb343dd,SRC07,A,2026-12-21,False,Rfb36f86c,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 foreign students ke liye admission process,admission,romanized,code_mixed,S1bf648cd,SRC07,,2026-12-20,False,R8bad60ef,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 spot round kab hoga,admission,romanized,code_mixed,S86171f26,SRC07,,2026-12-20,False,R68477057,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 admission ke liye photo size kya hona chahiye,admission,romanized,code_mixed,Sbfab83db,SRC07,,2026-12-20,False,R966de5c4,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-admission info,admission,romanized,english,Scf5a5611,SRC07,,2026-12-20,False,R87b11032,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
+admission info,admission,romanized,english,Scf5a5611,SRC07,A,2026-12-21,False,R87b11032,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 BTech CSE seats,admission,romanized,english,Sfce673d9,SRC07,,2026-12-20,False,R9b04a0ee,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-last date,admission,romanized,english,S4e3db34d,SRC07,,2026-12-20,False,Ra96e2b28,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-admission fees aur last date dono bata do,admission,romanized,code_mixed,Sc6f6db4d,SRC07,,2026-12-20,False,R72c85dfe,llm_drafted_seed,,not_applicable,,admission,multi_intent,,heuristic,,LLM,SRC07
-एडमिशन और हॉस्टल दोनों के बारे में बताइए,admission,devanagari,code_mixed,S141e9c88,SRC07,,2026-12-20,False,R5dc76509,llm_drafted_seed,,not_applicable,,admission,multi_intent,,heuristic,,LLM,SRC07
+last date,out_of_scope,romanized,english,S4e3db34d,SRC07,A,2026-12-21,False,Ra96e2b28,llm_drafted_seed,,not_applicable,,admission,,vague,heuristic,,LLM,SRC07
+admission fees aur last date dono bata do,admission,romanized,code_mixed,Sc6f6db4d,SRC07,A,2026-12-21,False,R72c85dfe,llm_drafted_seed,,not_applicable,,admission,multi_intent,,heuristic,,LLM,SRC07
+एडमिशन और हॉस्टल दोनों के बारे में बताइए,admission,devanagari,code_mixed,S141e9c88,SRC07,A,2026-12-21,False,R5dc76509,llm_drafted_seed,,not_applicable,,admission,multi_intent,,heuristic,,LLM,SRC07
 कॉलेज में प्रवेश परीक्षा कब होती है,admission,devanagari,code_mixed,S636d2357,SRC07,,2026-12-20,False,Rbf1cdddb,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 मुझे बीबीए में दाखिला लेना है,admission,devanagari,code_mixed,S0f756046,SRC07,,2026-12-20,False,Rd598a2d0,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 internal sliding ka kya matlab hai admission mein,admission,romanized,code_mixed,S4eb9762b,SRC07,,2026-12-20,False,R960fb219,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 diploma holders ke liye seats alag hain kya,admission,romanized,code_mixed,Sadf67d6d,SRC07,,2026-12-20,False,R2666299d,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 Are there any seats left in ECE?,admission,romanized,english,Sc646083d,SRC07,,2026-12-20,False,R56c36a62,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 Aadhaar card zaroori hai admission form ke liye?,admission,romanized,code_mixed,S20cc28cd,SRC07,,2026-12-20,False,R5ccef9d6,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-admission ke liye medical certificate lagta hai kya,admission,romanized,code_mixed,S263ecd45,SRC07,,2026-12-20,False,R746ad7b6,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
+admission ke liye medical certificate lagta hai kya,admission,romanized,code_mixed,S263ecd45,SRC07,A,2026-12-21,False,R746ad7b6,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 JEE nahi diya to bhi admission mil sakta hai kya,admission,romanized,code_mixed,Sd3c735ff,SRC07,,2026-12-20,False,Rd4d27cf0,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 cuet ka score valid hai ya nahi,admission,romanized,code_mixed,S6a932ebb,SRC07,,2026-12-20,False,R02f0b80a,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 mujhe LLB mein admission lena hai,admission,romanized,code_mixed,S725e1e26,SRC07,,2026-12-20,False,Rfd4dc7b8,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
@@ -68,14 +68,14 @@ EWS quota ka certificate lagega kya,admission,romanized,code_mixed,S559834be,SRC
 रजिस्ट्रेशन कैसे करें,admission,devanagari,code_mixed,Sfd74b6db,SRC07,,2026-12-20,False,Ra3ba97ea,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 registrtion link kaha hai,admission,romanized,code_mixed,S92835898,SRC07,,2026-12-20,False,R57fca5be,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 admision kab tak open rahega,admission,romanized,code_mixed,S9da7fdff,SRC07,,2026-12-20,False,R370292fc,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-cutoff list,admission,romanized,english,S05cab121,SRC07,,2026-12-20,False,R9bbcf254,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
+cutoff list,admission,romanized,english,S05cab121,SRC07,A,2026-12-21,False,R9bbcf254,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 BTech mai kitni branches hai,admission,romanized,code_mixed,S6584339e,SRC07,,2026-12-20,False,R2a2819f0,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 "hum dusre state se hain, domicile ka kya hoga",admission,romanized,code_mixed,S0d54772a,SRC07,,2026-12-20,False,R7b502e54,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-Can I transfer from another university to here?,admission,romanized,english,S54b9c415,SRC07,,2026-12-20,False,Rd52fe656,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+Can I transfer from another university to here?,admission,romanized,english,S54b9c415,SRC07,A,2026-12-21,False,Rd52fe656,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 transfer admission ke rules batao,admission,romanized,code_mixed,S8fe3677d,SRC07,,2026-12-20,False,Rae2831d9,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 what is the process after counselling seat allotment?,admission,romanized,english,S8e2c4a0b,SRC07,,2026-12-20,False,R6cb215be,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 seat allotment letter download kaise kare,admission,romanized,code_mixed,S7c536496,SRC07,,2026-12-20,False,R41ac31c4,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-admission ke baad class kab start hogi,admission,romanized,code_mixed,Sb7a323be,SRC07,,2026-12-20,False,R13ac13f5,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+admission ke baad class kab start hogi,admission,romanized,code_mixed,Sb7a323be,SRC07,A,2026-12-21,False,R13ac13f5,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 How many rounds of counselling are there?,admission,romanized,english,Se17c5c02,SRC07,,2026-12-20,False,R6e1c6cd9,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 upgrade seat ka option hai kya,admission,romanized,code_mixed,Sd6dc3009,SRC07,,2026-12-20,False,Rbbee0de7,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 admission ke liye character certificate chahiye,admission,romanized,code_mixed,S8570eef4,SRC07,,2026-12-20,False,Rea975202,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
@@ -99,8 +99,8 @@ document verification mein kya kya le jana hai,admission,romanized,code_mixed,Sb
 I got rank 45000 can I get CSE?,admission,romanized,english,S960e811b,SRC07,,2026-12-20,False,R740252f7,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 admission ke liye bank account chahiye?,admission,romanized,code_mixed,Se19fc58f,SRC07,,2026-12-20,False,Re364914e,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 agar main late join karu to admission rahega?,admission,romanized,code_mixed,Sf8207b1f,SRC07,,2026-12-20,False,Rac57cb18,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-Is hostel mandatory for first year admission?,admission,romanized,english,S153cf777,SRC07,,2026-12-20,False,Ra1bc8293,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
-admission ke saath scholarship bhi mil sakti hai?,admission,romanized,code_mixed,S563a4081,SRC07,,2026-12-20,False,R3bda0f79,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+Is hostel mandatory for first year admission?,hostel,romanized,english,S153cf777,SRC07,A,2026-12-21,False,Ra1bc8293,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+admission ke saath scholarship bhi mil sakti hai?,admission,romanized,code_mixed,S563a4081,SRC07,A,2026-12-21,False,R3bda0f79,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 Can international students apply online?,admission,romanized,english,Sba31108a,SRC07,,2026-12-20,False,Rcdf96b6c,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 कौन सा कोर्स बेस्ट रहेगा मेरे लिए,admission,devanagari,code_mixed,S6bd0ed31,SRC07,,2026-12-20,False,R12b5ac6b,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 BTech aur BCA mein se kya choose karu,admission,romanized,code_mixed,S88df89a1,SRC07,,2026-12-20,False,Rdda267f8,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
@@ -109,8 +109,8 @@ How to take admission in PhD programme,admission,romanized,english,S33a47798,SRC
 क्या पार्ट टाइम कोर्स है,admission,devanagari,code_mixed,S31c3df17,SRC07,,2026-12-20,False,R9ed0ffdb,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 distance education mein admission chalu hai?,admission,romanized,code_mixed,S42b26644,SRC07,,2026-12-20,False,R1ca5f836,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 admission session 2027-28 ka prospectus kahan milega,admission,romanized,code_mixed,S38cbbc6b,SRC07,,2026-12-20,False,Rde2d4235,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-admision ke liye NOC lagti hai kya,admission,romanized,code_mixed,S9df991e9,SRC07,,2026-12-20,False,Rdaa3285a,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-parents ka income proof zaroori hai admission mein?,admission,romanized,code_mixed,See619e71,SRC07,,2026-12-20,False,Rf4dda2c7,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+admision ke liye NOC lagti hai kya,admission,romanized,code_mixed,S9df991e9,SRC07,A,2026-12-21,False,Rdaa3285a,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
+parents ka income proof zaroori hai admission mein?,admission,romanized,code_mixed,See619e71,SRC07,A,2026-12-21,False,Rf4dda2c7,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 नए सत्र के लिए आवेदन शुरू हुए या नहीं,admission,devanagari,hindi,S68227a2a,SRC07,,2026-12-20,False,Rfd0e8f73,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 courses ki list bhej do,admission,romanized,code_mixed,S0a7c0a08,SRC07,,2026-12-20,False,Rb778e0e2,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 sports quota se admission kaise milega,admission,romanized,code_mixed,S6630eda0,SRC07,,2026-12-20,False,R6af57b93,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
@@ -128,11 +128,11 @@ How early should I reach for document verification?,admission,romanized,english,
 students from Nepal kaise apply karein,admission,romanized,code_mixed,S7c7bf7ea,SRC07,,2026-12-20,False,Rb282e2be,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 क्या एडमिशन के लिए इंटरव्यू देना होगा,admission,devanagari,code_mixed,S739abb74,SRC07,,2026-12-20,False,Rc671ad59,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 Which course has the highest demand here?,admission,romanized,english,Sdcc59a9c,SRC07,,2026-12-20,False,R99a9bc08,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-admission ke time bike le ja sakte hain?,admission,romanized,code_mixed,S128e9ca4,SRC07,,2026-12-20,False,R8a07627f,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+admission ke time bike le ja sakte hain?,admission,romanized,code_mixed,S128e9ca4,SRC07,A,2026-12-21,False,R8a07627f,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 documents ki photocopy kitni lagegi,admission,romanized,code_mixed,Sf7bf4e36,SRC07,,2026-12-20,False,R96bdd2ec,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 fresh admission ya re-admission?,admission,romanized,code_mixed,S83fc40a4,SRC07,,2026-12-20,False,R3046b849,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 "re-admission kaise hoga, ek saal drop kiya tha",admission,romanized,code_mixed,S65acf6c1,SRC07,,2026-12-20,False,R6a172d5c,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-withdraw admission before classes start,admission,romanized,english,Scb5995e7,SRC07,,2026-12-20,False,Re6b0433a,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+withdraw admission before classes start,admission,romanized,english,Scb5995e7,SRC07,A,2026-12-21,False,Re6b0433a,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 admission ke liye kaun si eligibility hai agar main compartment mein hoon,admission,romanized,code_mixed,S4197dd56,SRC07,,2026-12-20,False,R1befb81e,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 MBA admission process kya hai in short,admission,romanized,code_mixed,S1357b2b5,SRC07,,2026-12-20,False,R593265f6,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,admission,devanagari,hindi,S1a54d189,SRC07,,2026-12-20,False,R7b0d32ca,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
@@ -154,7 +154,7 @@ seat matrix pdf,admission,romanized,english,Sbfed545b,SRC07,,2026-12-20,False,Rc
 एडमिशन के लिए कौन से कागज़ात लगेंगे,admission,devanagari,code_mixed,S66d9f4a3,SRC07,,2026-12-20,False,R27251782,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 कंप्यूटर साइंस की कितनी सीटें हैं,admission,devanagari,hindi,Sb887a0e6,SRC07,,2026-12-20,False,R37ec4be7,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 दूसरे राज्य के छात्र कैसे आवेदन करें,admission,devanagari,hindi,Sa4afc4ac,SRC07,,2026-12-20,False,R51f4a525,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
-क्या एडमिशन के बाद ब्रांच बदल सकते हैं,admission,devanagari,code_mixed,Sfaaafe1a,SRC07,,2026-12-20,False,R1ea78f99,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
+क्या एडमिशन के बाद ब्रांच बदल सकते हैं,admission,devanagari,code_mixed,Sfaaafe1a,SRC07,A,2026-12-21,False,R1ea78f99,llm_drafted_seed,,not_applicable,,admission,,,heuristic,y,LLM,SRC07
 "मैंने बारहवीं कला विषयों से की है, क्या बीबीए में दाखिला मिलेगा",admission,devanagari,code_mixed,S13ea1923,SRC07,,2026-12-20,False,R5726afb9,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 "एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें",admission,devanagari,code_mixed,Scdfb6f55,SRC07,,2026-12-20,False,R47131cca,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
 लेटरल एंट्री से सीधे दूसरे साल में प्रवेश,admission,devanagari,code_mixed,Sf033a12c,SRC07,,2026-12-20,False,R7d2d5fb4,llm_drafted_seed,,not_applicable,,admission,,,heuristic,,LLM,SRC07
@@ -174,12 +174,12 @@ fee receipt kaise download karein,fees,romanized,code_mixed,S0d6982c1,SRC07,,202
 fees payment fail ho gaya par paise kat gaye,fees,romanized,code_mixed,S578649e5,SRC07,,2026-12-20,False,Rae637527,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 Refund policy kya hai?,fees,romanized,code_mixed,S63ba7e76,SRC07,,2026-12-20,False,R4a40751c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 mera refund kab tak aayega,fees,romanized,code_mixed,Sdaf9f41a,SRC07,,2026-12-20,False,R181255ee,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-hostel ki fees alag se deni hoti hai kya,fees,romanized,code_mixed,Sc7a714ce,SRC07,,2026-12-20,False,Rec37e64e,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-mess charges kitne hain mahine ke,fees,romanized,code_mixed,S4f4e5641,SRC07,,2026-12-20,False,R33758ae2,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-हॉस्टल का किराया कितना है,fees,devanagari,code_mixed,Sa223dc77,SRC07,,2026-12-20,False,R77e1df6a,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-exam fee kitni lagegi,fees,romanized,code_mixed,Scfbaff38,SRC07,,2026-12-20,False,Rf8f73b21,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-backlog exam ka form fee kitna hai,fees,romanized,code_mixed,S64e35bfe,SRC07,,2026-12-20,False,R05f56411,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-Is there any fee waiver for girls?,fees,romanized,english,Se6907c3f,SRC07,,2026-12-20,False,Rf5f2084c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+hostel ki fees alag se deni hoti hai kya,hostel,romanized,code_mixed,Sc7a714ce,SRC07,A,2026-12-21,False,Rec37e64e,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+mess charges kitne hain mahine ke,hostel,romanized,code_mixed,S4f4e5641,SRC07,A,2026-12-21,False,R33758ae2,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+हॉस्टल का किराया कितना है,hostel,devanagari,code_mixed,Sa223dc77,SRC07,A,2026-12-21,False,R77e1df6a,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+exam fee kitni lagegi,fees,romanized,code_mixed,Scfbaff38,SRC07,A,2026-12-21,False,Rf8f73b21,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+backlog exam ka form fee kitna hai,fees,romanized,code_mixed,S64e35bfe,SRC07,A,2026-12-21,False,R05f56411,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+Is there any fee waiver for girls?,fees,romanized,english,Se6907c3f,SRC07,A,2026-12-21,False,Rf5f2084c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 fee concession milti hai kya,fees,romanized,code_mixed,Sb759ff66,SRC07,,2026-12-20,False,R5abdb7f7,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 caution money refund ke liye kya karna hoga,fees,romanized,code_mixed,Sd75aeb62,SRC07,,2026-12-20,False,R7f74f894,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 total 4 saal ka kharcha kitna aayega,fees,romanized,code_mixed,S909d21b4,SRC07,,2026-12-20,False,R5dfaa639,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
@@ -194,32 +194,32 @@ Is GST charged on tuition fees?,fees,romanized,english,S97effc13,SRC07,,2026-12-
 fees badh gayi kya is saal,fees,romanized,code_mixed,Sa40eb325,SRC07,,2026-12-20,False,R1ccf000f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fee hike hua hai kya,fees,romanized,code_mixed,S9a024628,SRC07,,2026-12-20,False,R139b4a79,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 second semester ki fees kab jama hogi,fees,romanized,code_mixed,S6f8e6ea1,SRC07,,2026-12-20,False,R3983b567,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-fees due hai to kya exam de sakta hu?,fees,romanized,code_mixed,S8ae26754,SRC07,,2026-12-20,False,R58a8c0ef,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fees due hai to kya exam de sakta hu?,fees,romanized,code_mixed,S8ae26754,SRC07,A,2026-12-21,False,R58a8c0ef,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 fee pending hone par kya hoga,fees,romanized,code_mixed,S51034e82,SRC07,,2026-12-20,False,Rdf46f7c2,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-fines kitne ka hai library ka,fees,romanized,code_mixed,S74475da5,SRC07,,2026-12-20,False,R9dfbb32b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-ID card duplicate banwane ka charge,fees,romanized,code_mixed,S646733dc,SRC07,,2026-12-20,False,Re893f9fb,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-bus fee kitni hai,fees,romanized,code_mixed,S060a1c51,SRC07,,2026-12-20,False,R16d92a02,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-transport charges per semester,fees,romanized,english,S5f981e0c,SRC07,,2026-12-20,False,R287b6b5f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fines kitne ka hai library ka,fees,romanized,code_mixed,S74475da5,SRC07,A,2026-12-21,False,R9dfbb32b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+ID card duplicate banwane ka charge,fees,romanized,code_mixed,S646733dc,SRC07,A,2026-12-21,False,Re893f9fb,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+bus fee kitni hai,fees,romanized,code_mixed,S060a1c51,SRC07,A,2026-12-21,False,R16d92a02,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+transport charges per semester,fees,romanized,english,S5f981e0c,SRC07,A,2026-12-21,False,R287b6b5f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 lab fees alag hoti hai kya,fees,romanized,code_mixed,S40600094,SRC07,,2026-12-20,False,R86a4297e,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 Are books included in the fees?,fees,romanized,english,S73c06d26,SRC07,,2026-12-20,False,R0eb22d27,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-fees refund if I cancel admission,fees,romanized,english,Se02b2d90,SRC07,,2026-12-20,False,R77fbddf3,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-admission cancel karne par kitna paisa wapas milega,fees,romanized,code_mixed,Sd3dd1b55,SRC07,,2026-12-20,False,Rfd485e7b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-एडमिशन कैंसिल करने पर रिफंड मिलेगा क्या,fees,devanagari,code_mixed,S6a131226,SRC07,,2026-12-20,False,R9f180939,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fees refund if I cancel admission,fees,romanized,english,Se02b2d90,SRC07,A,2026-12-21,False,R77fbddf3,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+admission cancel karne par kitna paisa wapas milega,fees,romanized,code_mixed,Sd3dd1b55,SRC07,A,2026-12-21,False,Rfd485e7b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+एडमिशन कैंसिल करने पर रिफंड मिलेगा क्या,fees,devanagari,code_mixed,S6a131226,SRC07,A,2026-12-21,False,R9f180939,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 paise wapas chahiye,fees,romanized,hindi,S936b56c4,SRC07,,2026-12-20,False,Ra4fd50b7,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 my payment is showing pending,fees,romanized,english,Sbcfb3aec,SRC07,,2026-12-20,False,Rfdbe9532,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fees ka reciept nahi mila,fees,romanized,code_mixed,S2b595df6,SRC07,,2026-12-20,False,R8ce5f475,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-fee waiver form kahan milega,fees,romanized,code_mixed,S33b0048c,SRC07,,2026-12-20,False,R178e82cf,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-tuition fee waiver kaise milta hai,fees,romanized,code_mixed,Sc1f18683,SRC07,,2026-12-20,False,R8d7cb771,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-fee exemption for single girl child?,fees,romanized,english,S6fc8b270,SRC07,,2026-12-20,False,Rab49fecc,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fee waiver form kahan milega,fees,romanized,code_mixed,S33b0048c,SRC07,A,2026-12-21,False,R178e82cf,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+tuition fee waiver kaise milta hai,fees,romanized,code_mixed,Sc1f18683,SRC07,A,2026-12-21,False,R8d7cb771,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fee exemption for single girl child?,fees,romanized,english,S6fc8b270,SRC07,A,2026-12-21,False,Rab49fecc,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 भाई-बहन दोनों पढ़ रहे हैं तो कुछ छूट मिलेगी?,fees,devanagari,hindi,Se2e65710,SRC07,,2026-12-20,False,Ra99702ac,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 sibling discount hai kya,fees,romanized,hindi,S7fbc64df,SRC07,,2026-12-20,False,R72b9c86d,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 NRI students ki fees kitni hai,fees,romanized,code_mixed,S1ee7b9df,SRC07,,2026-12-20,False,R1c494cd5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 foreign student fee in dollars?,fees,romanized,english,Sd1519f20,SRC07,,2026-12-20,False,R2c35cb40,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 PhD ki fees batao,fees,romanized,code_mixed,S38ba4173,SRC07,,2026-12-20,False,R3f9ee597,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 MBA total fees,fees,romanized,english,Sa4b2f618,SRC07,,2026-12-20,False,R03b72bb5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-fees kitni,fees,romanized,code_mixed,Sea46a0c4,SRC07,,2026-12-20,False,Re68f1018,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-pay fees,fees,romanized,english,S60b9d484,SRC07,,2026-12-20,False,Rf318ae60,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-फीस,fees,devanagari,english,Sde404782,SRC07,,2026-12-20,False,R5f4ae4a3,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
+fees kitni,fees,romanized,code_mixed,Sea46a0c4,SRC07,A,2026-12-21,False,Re68f1018,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
+pay fees,fees,romanized,english,S60b9d484,SRC07,A,2026-12-21,False,Rf318ae60,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
+फीस,fees,devanagari,english,Sde404782,SRC07,A,2026-12-21,False,R5f4ae4a3,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fee details bhejo,fees,romanized,english,S3b2354cc,SRC07,,2026-12-20,False,R0a32d345,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 kitna paisa lagega,fees,romanized,hindi,S44bbf654,SRC07,,2026-12-20,False,Ra5cde2fb,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 कितना पैसा देना होगा,fees,devanagari,hindi,S08e7a33e,SRC07,,2026-12-20,False,R56878b1b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
@@ -227,20 +227,20 @@ last date for fee payment without fine,fees,romanized,english,S32435c8f,SRC07,,2
 fine ke saath last date kab hai,fees,romanized,code_mixed,S96b1d842,SRC07,,2026-12-20,False,R9dbe2923,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fees bharne ki date badh gayi?,fees,romanized,code_mixed,Sb791ddf4,SRC07,,2026-12-20,False,Rce2f53b9,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 installment ki last date,fees,romanized,code_mixed,Se86e13f5,SRC07,,2026-12-20,False,R8505030b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-EMI option hai fees ke liye?,fees,romanized,code_mixed,S8ad2e31f,SRC07,,2026-12-20,False,R3e45c563,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-education loan se fees bhar sakte hain?,fees,romanized,code_mixed,Sb6928b73,SRC07,,2026-12-20,False,R3915c554,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-loan wale students ki fees kaise jama hoti hai,fees,romanized,code_mixed,S585255f3,SRC07,,2026-12-20,False,Rf05631bb,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-fees mein se hostel ka paisa alag kaise dekhu,fees,romanized,code_mixed,S5aa9ca53,SRC07,,2026-12-20,False,R54129f09,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-Hostel and tuition fee break up,fees,romanized,english,Sa91a25d4,SRC07,,2026-12-20,False,R7a1e129e,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-mujhe hostel ki fees ki receipt chahiye,fees,romanized,code_mixed,S363ef0f5,SRC07,,2026-12-20,False,Rff134d79,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-mess ka advance kitna dena hota hai,fees,romanized,code_mixed,S2afd72b6,SRC07,,2026-12-20,False,R55487cc4,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-laundry charges alag se lagte hain kya,fees,romanized,code_mixed,Sfca5dd03,SRC07,,2026-12-20,False,R1459e49c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-electricity charge hostel mein extra hai kya,fees,romanized,code_mixed,S401979cd,SRC07,,2026-12-20,False,Rbe0b0177,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-हॉस्टल में बिजली का बिल अलग से देना पड़ेगा क्या,fees,devanagari,code_mixed,Sbbeba6f8,SRC07,,2026-12-20,False,R53392ce5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+EMI option hai fees ke liye?,fees,romanized,code_mixed,S8ad2e31f,SRC07,A,2026-12-21,False,R3e45c563,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+education loan se fees bhar sakte hain?,fees,romanized,code_mixed,Sb6928b73,SRC07,A,2026-12-21,False,R3915c554,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+loan wale students ki fees kaise jama hoti hai,fees,romanized,code_mixed,S585255f3,SRC07,A,2026-12-21,False,Rf05631bb,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fees mein se hostel ka paisa alag kaise dekhu,fees,romanized,code_mixed,S5aa9ca53,SRC07,A,2026-12-21,False,R54129f09,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+Hostel and tuition fee break up,fees,romanized,english,Sa91a25d4,SRC07,A,2026-12-21,False,R7a1e129e,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+mujhe hostel ki fees ki receipt chahiye,fees,romanized,code_mixed,S363ef0f5,SRC07,A,2026-12-21,False,Rff134d79,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+mess ka advance kitna dena hota hai,fees,romanized,code_mixed,S2afd72b6,SRC07,A,2026-12-21,False,R55487cc4,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+laundry charges alag se lagte hain kya,fees,romanized,code_mixed,Sfca5dd03,SRC07,A,2026-12-21,False,R1459e49c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+electricity charge hostel mein extra hai kya,fees,romanized,code_mixed,S401979cd,SRC07,A,2026-12-21,False,Rbe0b0177,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+हॉस्टल में बिजली का बिल अलग से देना पड़ेगा क्या,fees,devanagari,code_mixed,Sbbeba6f8,SRC07,A,2026-12-21,False,R53392ce5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 fees subsidised hai kya sarkari college ki tarah,fees,romanized,code_mixed,S3c38233b,SRC07,,2026-12-20,False,R11192be1,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 college ki fees itni zyada kyun hai,fees,romanized,code_mixed,S4e683e2b,SRC07,,2026-12-20,False,Rffb3474c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fees thodi kam karwa sakte hain?,fees,romanized,code_mixed,S53d07b0d,SRC07,,2026-12-20,False,R7ea739bf,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-"please reduce the fee, I cannot afford",fees,romanized,english,Sa51e6511,SRC07,,2026-12-20,False,R70bce19f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+"please reduce the fee, I cannot afford",fees,romanized,english,Sa51e6511,SRC07,A,2026-12-21,False,R70bce19f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 "mere papa ek hi baar mein nahi de sakte, kya karu",fees,romanized,code_mixed,S0a633d6e,SRC07,,2026-12-20,False,Rabde3bed,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fee payment ka deadline miss ho gaya,fees,romanized,code_mixed,S179542d6,SRC07,,2026-12-20,False,R39529aa5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fees jama karne ke baad kya karna hota hai,fees,romanized,code_mixed,S9ace6fb2,SRC07,,2026-12-20,False,R10f2f389,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
@@ -254,24 +254,24 @@ fees bhar di par portal pe dikh nahi rahi,fees,romanized,code_mixed,S75ee7345,SR
 "paid fees twice, how to get the excess back?",fees,romanized,english,Sce5c6286,SRC07,,2026-12-20,False,R620d8f2f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 do baar payment ho gaya refund chahiye,fees,romanized,code_mixed,Sd9a4a517,SRC07,,2026-12-20,False,R3b34051b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 excess payment wapas kaise milega,fees,romanized,code_mixed,S5ec7d458,SRC07,,2026-12-20,False,R191a9547,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-bonafide certificate ka charge kitna hai,fees,romanized,code_mixed,S73588962,SRC07,,2026-12-20,False,R9fbf3af5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-transcript banwane ki fees,fees,romanized,code_mixed,S4a678873,SRC07,,2026-12-20,False,Rc253aa5b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-degree certificate fee,fees,romanized,english,Sec279d3f,SRC07,,2026-12-20,False,Ra9e1103f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-re-evaluation fee kitni hai,fees,romanized,code_mixed,Sfe6e731d,SRC07,,2026-12-20,False,Rbd493abf,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-revaluation ke liye paise kitne dene honge,fees,romanized,code_mixed,Sbb7b8c66,SRC07,,2026-12-20,False,R41dd1ad8,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-supplementary paper ka fee,fees,romanized,code_mixed,Sceba1fba,SRC07,,2026-12-20,False,R22bdac9a,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-provisional certificate ke paise,fees,romanized,code_mixed,Safcf0583,SRC07,,2026-12-20,False,R65b7d01c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-duplicate marksheet fee,fees,romanized,english,Sb6dc241d,SRC07,,2026-12-20,False,R2fb308be,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-convocation fee,fees,romanized,english,Sd18f4b98,SRC07,,2026-12-20,False,R98cc0d01,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
+bonafide certificate ka charge kitna hai,fees,romanized,code_mixed,S73588962,SRC07,A,2026-12-21,False,R9fbf3af5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+transcript banwane ki fees,fees,romanized,code_mixed,S4a678873,SRC07,A,2026-12-21,False,Rc253aa5b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+degree certificate fee,fees,romanized,english,Sec279d3f,SRC07,A,2026-12-21,False,Ra9e1103f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+re-evaluation fee kitni hai,fees,romanized,code_mixed,Sfe6e731d,SRC07,A,2026-12-21,False,Rbd493abf,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+revaluation ke liye paise kitne dene honge,fees,romanized,code_mixed,Sbb7b8c66,SRC07,A,2026-12-21,False,R41dd1ad8,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+supplementary paper ka fee,fees,romanized,code_mixed,Sceba1fba,SRC07,A,2026-12-21,False,R22bdac9a,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+provisional certificate ke paise,fees,romanized,code_mixed,Safcf0583,SRC07,A,2026-12-21,False,R65b7d01c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+duplicate marksheet fee,fees,romanized,english,Sb6dc241d,SRC07,A,2026-12-21,False,R2fb308be,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+convocation fee,fees,romanized,english,Sd18f4b98,SRC07,A,2026-12-21,False,R98cc0d01,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 dikshant samaroh ka shulk kitna hai,fees,romanized,hindi,S05176b55,SRC07,,2026-12-20,False,Ra1759c89,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-placement training ke paise lagte hain kya,fees,romanized,code_mixed,S885ae750,SRC07,,2026-12-20,False,R011cc706,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-internship certificate ki fees,fees,romanized,code_mixed,Sc1f4f263,SRC07,,2026-12-20,False,R47495837,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+placement training ke paise lagte hain kya,fees,romanized,code_mixed,S885ae750,SRC07,A,2026-12-21,False,R011cc706,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+internship certificate ki fees,fees,romanized,code_mixed,Sc1f4f263,SRC07,A,2026-12-21,False,R47495837,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 extra classes ka charge hai?,fees,romanized,code_mixed,Sd2084638,SRC07,,2026-12-20,False,Ra933fe89,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 शुल्क संरचना क्या है,fees,devanagari,hindi,S544b0b0b,SRC07,,2026-12-20,False,Rf252c941,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 शुल्क कब तक जमा करना है,fees,devanagari,hindi,S1f9bbe9d,SRC07,,2026-12-20,False,Rf9dbc7e3,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 शुल्क में छूट कैसे मिलेगी,fees,devanagari,hindi,S8bd0f6d5,SRC07,,2026-12-20,False,Rd61cd00c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-परीक्षा शुल्क कितना है,fees,devanagari,hindi,Sf780ce51,SRC07,,2026-12-20,False,R71ed557b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-हॉस्टल की फीस और मेस का खर्चा,fees,devanagari,code_mixed,Sd831cb03,SRC07,,2026-12-20,False,Ra8378ae5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+परीक्षा शुल्क कितना है,fees,devanagari,hindi,Sf780ce51,SRC07,A,2026-12-21,False,R71ed557b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+हॉस्टल की फीस और मेस का खर्चा,fees,devanagari,code_mixed,Sd831cb03,SRC07,A,2026-12-21,False,Ra8378ae5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 How can I pay the college fee from abroad?,fees,romanized,english,S40619c60,SRC07,,2026-12-20,False,Rb53aa352,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fee payment international card se ho jayega?,fees,romanized,code_mixed,S8838ea83,SRC07,,2026-12-20,False,R8d907547,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 cheque bounce hua to kya charge lagega,fees,romanized,code_mixed,S993d34bd,SRC07,,2026-12-20,False,R2a97fb75,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
@@ -284,47 +284,47 @@ fee har saal badhti hai?,fees,romanized,code_mixed,S38fa38ba,SRC07,,2026-12-20,F
 Are there any hidden charges?,fees,romanized,english,S50442c0b,SRC07,,2026-12-20,False,Rd6623c41,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 koi hidden charges hain kya,fees,romanized,code_mixed,S4b352d7d,SRC07,,2026-12-20,False,R1807047c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 registration fee kitni hai,fees,romanized,code_mixed,S26155cd3,SRC07,,2026-12-20,False,Rf2df4c81,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-form fill karne ki fee kitni hai,fees,romanized,code_mixed,S219ff160,SRC07,,2026-12-20,False,R90feac03,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-application fee refundable hai?,fees,romanized,code_mixed,S61bb7fe9,SRC07,,2026-12-20,False,R239feac6,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-application fee kitna hai MBA ka,fees,romanized,code_mixed,S2ad35ca5,SRC07,,2026-12-20,False,R39e6a216,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-counselling fee kitni lagegi,fees,romanized,code_mixed,Sc1ab4fd1,SRC07,,2026-12-20,False,Rbf69cfb0,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+form fill karne ki fee kitni hai,fees,romanized,code_mixed,S219ff160,SRC07,A,2026-12-21,False,R90feac03,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+application fee refundable hai?,fees,romanized,code_mixed,S61bb7fe9,SRC07,A,2026-12-21,False,R239feac6,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+application fee kitna hai MBA ka,fees,romanized,code_mixed,S2ad35ca5,SRC07,A,2026-12-21,False,R39e6a216,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+counselling fee kitni lagegi,fees,romanized,code_mixed,Sc1ab4fd1,SRC07,A,2026-12-21,False,Rbf69cfb0,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 fees ka breakup chahiye,fees,romanized,code_mixed,S37bf304d,SRC07,,2026-12-20,False,R41d7733a,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-fees ke liye parents ka loan sanction letter lagega?,fees,romanized,code_mixed,S44ece876,SRC07,,2026-12-20,False,R20a41807,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fees ke liye parents ka loan sanction letter lagega?,fees,romanized,code_mixed,S44ece876,SRC07,A,2026-12-21,False,R20a41807,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 fees kam karwani hai kisse milu,fees,romanized,code_mixed,Scb36475b,SRC07,,2026-12-20,False,R94924acb,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 accounts office ka time kya hai,fees,romanized,code_mixed,Sfac7a19c,SRC07,,2026-12-20,False,Re858e1e5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-accounts section kahan hai,fees,romanized,code_mixed,Sb1776334,SRC07,,2026-12-20,False,R03fe79c8,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+accounts section kahan hai,fees,romanized,code_mixed,Sb1776334,SRC07,A,2026-12-21,False,R03fe79c8,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 fee counter band hai kya aaj,fees,romanized,code_mixed,S315d5994,SRC07,,2026-12-20,False,Rf2ce7c62,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 fees sir ko kaise bataye,fees,romanized,code_mixed,S407cfeea,SRC07,,2026-12-20,False,Rdc998f09,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 kitni fees hogi agar main part time karu,fees,romanized,code_mixed,S1b4dce7c,SRC07,,2026-12-20,False,R2b8d3001,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 cost of the course,fees,romanized,english,Sce3ca8b4,SRC07,,2026-12-20,False,Read70228,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 कोर्स की कीमत कितनी है,fees,devanagari,code_mixed,S3f298973,SRC07,,2026-12-20,False,R6bea9559,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 semester fee increase notice,fees,romanized,english,S48de5a7b,SRC07,,2026-12-20,False,R51e15c3c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-fees pay karne ke baad admit card milega?,fees,romanized,code_mixed,S3ab816c1,SRC07,,2026-12-20,False,R29b36ba5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fees pay karne ke baad admit card milega?,fees,romanized,code_mixed,S3ab816c1,SRC07,A,2026-12-21,False,R29b36ba5,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 क्या फीस जमा किए बिना क्लास जा सकते हैं,fees,devanagari,code_mixed,S332a5839,SRC07,,2026-12-20,False,Ra4086f39,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-fees and scholarship kaise adjust hoti hai,fees,romanized,code_mixed,S3ca244c4,SRC07,,2026-12-20,False,R16e857c2,llm_drafted_seed,,not_applicable,,fees,multi_intent,,heuristic,,LLM,SRC07
-fees aur hostel dono ka total batao,fees,romanized,code_mixed,S19f6d50c,SRC07,,2026-12-20,False,R3b413ceb,llm_drafted_seed,,not_applicable,,fees,multi_intent,,heuristic,,LLM,SRC07
-hostel ka paisa kitna lagega,fees,romanized,code_mixed,S0645f245,SRC07,,2026-12-20,False,R9bfd83d0,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-hostel fees,fees,romanized,english,S6e58affc,SRC07,,2026-12-20,False,Ra3364996,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-hostel ka electricity bill kaun deta hai,fees,romanized,code_mixed,S613c2990,SRC07,,2026-12-20,False,R7c1f9062,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-hostel ke liye caution deposit,fees,romanized,code_mixed,S37ed2d0a,SRC07,,2026-12-20,False,R41085087,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-hostel aur mess dono ka rate,fees,romanized,code_mixed,Sede45c41,SRC07,,2026-12-20,False,Rdd08da1e,llm_drafted_seed,,not_applicable,,fees,multi_intent,,heuristic,,LLM,SRC07
-students ko placement ke liye fees dene padte hain kya,fees,romanized,code_mixed,S3dba78fb,SRC07,,2026-12-20,False,R09dfe27a,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-placement training ke paise,fees,romanized,code_mixed,S689b8e73,SRC07,,2026-12-20,False,R95834754,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+fees and scholarship kaise adjust hoti hai,fees,romanized,code_mixed,S3ca244c4,SRC07,A,2026-12-21,False,R16e857c2,llm_drafted_seed,,not_applicable,,fees,multi_intent,,heuristic,,LLM,SRC07
+fees aur hostel dono ka total batao,fees,romanized,code_mixed,S19f6d50c,SRC07,A,2026-12-21,False,R3b413ceb,llm_drafted_seed,,not_applicable,,fees,multi_intent,,heuristic,,LLM,SRC07
+hostel ka paisa kitna lagega,fees,romanized,code_mixed,S0645f245,SRC07,A,2026-12-21,False,R9bfd83d0,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+hostel fees,fees,romanized,english,S6e58affc,SRC07,A,2026-12-21,False,Ra3364996,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+hostel ka electricity bill kaun deta hai,fees,romanized,code_mixed,S613c2990,SRC07,A,2026-12-21,False,R7c1f9062,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+hostel ke liye caution deposit,fees,romanized,code_mixed,S37ed2d0a,SRC07,A,2026-12-21,False,R41085087,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+hostel aur mess dono ka rate,fees,romanized,code_mixed,Sede45c41,SRC07,A,2026-12-21,False,Rdd08da1e,llm_drafted_seed,,not_applicable,,fees,multi_intent,,heuristic,,LLM,SRC07
+students ko placement ke liye fees dene padte hain kya,fees,romanized,code_mixed,S3dba78fb,SRC07,A,2026-12-21,False,R09dfe27a,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+placement training ke paise,fees,romanized,code_mixed,S689b8e73,SRC07,A,2026-12-21,False,R95834754,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 फीस किस्तों में जमा कर सकते हैं क्या,fees,devanagari,code_mixed,S3cce88ce,SRC07,,2026-12-20,False,R05709697,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 देर से फीस जमा करने पर जुर्माना कितना है,fees,devanagari,code_mixed,S166de26e,SRC07,,2026-12-20,False,R21bcf73f,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 ऑनलाइन फीस कैसे भरें,fees,devanagari,code_mixed,Sbda6fb0b,SRC07,,2026-12-20,False,R5c883d50,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 फीस वापसी के नियम क्या हैं,fees,devanagari,code_mixed,Sb2a93bfe,SRC07,,2026-12-20,False,Rc705f07b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 सिक्योरिटी डिपॉज़िट कब वापस मिलता है,fees,devanagari,code_mixed,S833daacf,SRC07,,2026-12-20,False,R3d22a438,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-मेस का मासिक शुल्क कितना है,fees,devanagari,code_mixed,Se66ab327,SRC07,,2026-12-20,False,R05ea4d12,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+मेस का मासिक शुल्क कितना है,fees,devanagari,code_mixed,Se66ab327,SRC07,A,2026-12-21,False,R05ea4d12,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 फीस की रसीद कहाँ से निकालें,fees,devanagari,code_mixed,S63ec46a0,SRC07,,2026-12-20,False,Ra5e90431,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 क्या यूपीआई से फीस जमा हो सकती है,fees,devanagari,code_mixed,S70b7bc8f,SRC07,,2026-12-20,False,R01d45c66,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 एमबीए की कुल फीस कितनी है,fees,devanagari,code_mixed,S9df70a71,SRC07,,2026-12-20,False,R134e8d14,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-फीस माफी के लिए क्या करना होगा,fees,devanagari,code_mixed,S64e828c7,SRC07,,2026-12-20,False,R0e4c9202,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+फीस माफी के लिए क्या करना होगा,fees,devanagari,code_mixed,S64e828c7,SRC07,A,2026-12-21,False,R0e4c9202,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 पेमेंट हो गया लेकिन रसीद नहीं आई,fees,devanagari,code_mixed,Sba1ab3b2,SRC07,,2026-12-20,False,Rc73df9e4,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 "दो बार पैसे कट गए, वापस कैसे मिलेंगे",fees,devanagari,hindi,S24854a6a,SRC07,,2026-12-20,False,R620c8f70,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
-लाइब्रेरी का जुर्माना कितना होता है,fees,devanagari,code_mixed,S7294e96b,SRC07,,2026-12-20,False,Re7c19cbf,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-बस का किराया सेमेस्टर का कितना है,fees,devanagari,code_mixed,Sde5ca84c,SRC07,,2026-12-20,False,R44325125,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
-मार्कशीट बनवाने का शुल्क कितना है,fees,devanagari,code_mixed,Se56b8cef,SRC07,,2026-12-20,False,R2251f57c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+लाइब्रेरी का जुर्माना कितना होता है,fees,devanagari,code_mixed,S7294e96b,SRC07,A,2026-12-21,False,Re7c19cbf,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+बस का किराया सेमेस्टर का कितना है,fees,devanagari,code_mixed,Sde5ca84c,SRC07,A,2026-12-21,False,R44325125,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
+मार्कशीट बनवाने का शुल्क कितना है,fees,devanagari,code_mixed,Se56b8cef,SRC07,A,2026-12-21,False,R2251f57c,llm_drafted_seed,,not_applicable,,fees,,,heuristic,y,LLM,SRC07
 हर साल फीस बढ़ती है क्या,fees,devanagari,code_mixed,S5d28dbf8,SRC07,,2026-12-20,False,R714f3583,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 फीस जमा करने की आखिरी तारीख क्या है,fees,devanagari,code_mixed,Sbf38fa49,SRC07,,2026-12-20,False,R360d12d0,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
 बैंक में फीस कैसे जमा करें,fees,devanagari,code_mixed,S0970d097,SRC07,,2026-12-20,False,R9244170b,llm_drafted_seed,,not_applicable,,fees,,,heuristic,,LLM,SRC07
@@ -352,12 +352,12 @@ hot water 24 ghante milta hai?,hostel,romanized,code_mixed,Sa5f52a49,SRC07,,2026
 geyser lagana allowed hai,hostel,romanized,code_mixed,Sa5340d9f,SRC07,,2026-12-20,False,Rc427fbdf,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 electric kettle le jana allowed hai kya,hostel,romanized,code_mixed,Sa077e815,SRC07,,2026-12-20,False,R398f4392,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel mein induction ya heater use kar sakte hain?,hostel,romanized,code_mixed,S1a71a883,SRC07,,2026-12-20,False,R7708c943,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-laptop charge karne ke liye sockets kitne hote hain,hostel,romanized,code_mixed,S0713f07b,SRC07,,2026-12-20,False,R1115d256,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-Is there a gym in the hostel?,hostel,romanized,english,S19e18d77,SRC07,,2026-12-20,False,R96a19eba,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
+laptop charge karne ke liye sockets kitne hote hain,hostel,romanized,code_mixed,S0713f07b,SRC07,A,2026-12-21,False,R1115d256,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
+Is there a gym in the hostel?,hostel,romanized,english,S19e18d77,SRC07,A,2026-12-21,False,R96a19eba,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel mein TV room hai kya,hostel,romanized,code_mixed,S369c0fdc,SRC07,,2026-12-20,False,R76f21fb4,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 indoor games ki facility,hostel,romanized,code_mixed,S70ed54b1,SRC07,,2026-12-20,False,R1b659ad2,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel ke andar cycle rakh sakte hain?,hostel,romanized,code_mixed,Sd0587e85,SRC07,,2026-12-20,False,R1e21a5ea,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-bike parking hostel ke paas hai kya,hostel,romanized,code_mixed,Sa4413e47,SRC07,,2026-12-20,False,Rb4737169,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
+bike parking hostel ke paas hai kya,hostel,romanized,code_mixed,Sa4413e47,SRC07,A,2026-12-21,False,Rb4737169,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 bike le ja sakte hain hostel mein,hostel,romanized,code_mixed,Sf3f79d19,SRC07,,2026-12-20,False,R28eaa573,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel leave permission kaise lete hain,hostel,romanized,code_mixed,Sf032c5d3,SRC07,,2026-12-20,False,R8cdbd757,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 night out ke liye kya karna padta hai,hostel,romanized,code_mixed,Sd8c1fb88,SRC07,,2026-12-20,False,R32093569,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
@@ -407,11 +407,11 @@ first year ke students ko kaunsa hostel milta hai,hostel,romanized,code_mixed,S6
 hostel application form kahan hai,hostel,romanized,code_mixed,S5b06429f,SRC07,,2026-12-20,False,Re9de77fe,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel ke liye apply kaise karein,hostel,romanized,code_mixed,Sd9c7d292,SRC07,,2026-12-20,False,Ra89be04e,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 हॉस्टल के लिए आवेदन कब करना है,hostel,devanagari,code_mixed,S88f91b99,SRC07,,2026-12-20,False,R6aadfd6b,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-hostel ke liye last date kya hai,hostel,romanized,code_mixed,S63f1b42f,SRC07,,2026-12-20,False,Rfc8f8ca4,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,y,LLM,SRC07
+hostel ke liye last date kya hai,hostel,romanized,code_mixed,S63f1b42f,SRC07,A,2026-12-21,False,Rfc8f8ca4,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,y,LLM,SRC07
 hostel seats limited hain kya,hostel,romanized,code_mixed,Sd3412d1d,SRC07,,2026-12-20,False,R67392b4a,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel nahi mila to kya kare,hostel,romanized,code_mixed,S73c821fc,SRC07,,2026-12-20,False,R6f86e85e,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel waiting list,hostel,romanized,english,Se33d886a,SRC07,,2026-12-20,False,Rafa05b9c,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-off campus PG ka suggestion de sakte hain?,hostel,romanized,code_mixed,Sfa134a52,SRC07,,2026-12-20,False,Rbd79804a,llm_drafted_seed,,not_applicable,,hostel,ambiguous,,heuristic,y,LLM,SRC07
+off campus PG ka suggestion de sakte hain?,hostel,romanized,code_mixed,Sfa134a52,SRC07,A,2026-12-21,False,Rbd79804a,llm_drafted_seed,,not_applicable,,hostel,ambiguous,,heuristic,y,LLM,SRC07
 hostel vacate kaise karte hain,hostel,romanized,code_mixed,S582d3d73,SRC07,,2026-12-20,False,Rc3e56d44,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 summer break mein hostel khali karna padta hai?,hostel,romanized,code_mixed,S72df4e58,SRC07,,2026-12-20,False,Rbfea09b8,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 vacation mein room mein saman rakh sakte hain?,hostel,romanized,code_mixed,Scbe2a123,SRC07,,2026-12-20,False,R10636fa6,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
@@ -422,14 +422,14 @@ hostel ID card kaise banega,hostel,romanized,code_mixed,Sd70fbbf7,SRC07,,2026-12
 hostel mein dhobi aata hai,hostel,romanized,code_mixed,S386557e0,SRC07,,2026-12-20,False,Re131fc93,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 खाने का टाइम क्या है मेस में,hostel,devanagari,code_mixed,S16c879ae,SRC07,,2026-12-20,False,Rf241c295,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 breakfast kab milta hai,hostel,romanized,hindi,S6b0266c0,SRC07,,2026-12-20,False,R87ae9044,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-night mess ya canteen hai kya hostel mein,hostel,romanized,code_mixed,S40aa84b4,SRC07,,2026-12-20,False,Ra474f2e1,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
+night mess ya canteen hai kya hostel mein,hostel,romanized,code_mixed,S40aa84b4,SRC07,A,2026-12-21,False,Ra474f2e1,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel mein tiffin ya outside food order kar sakte hain,hostel,romanized,code_mixed,Sa719f618,SRC07,,2026-12-20,False,Rb83fa849,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 Zomato delivery hostel gate tak aati hai?,hostel,romanized,code_mixed,Sc1eb5424,SRC07,,2026-12-20,False,Rcb1a87bc,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 mess mein khana kharab hai complaint kaise karein,hostel,romanized,code_mixed,S15a0300e,SRC07,,2026-12-20,False,Rf0d20e58,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 mess committee mein kaun hota hai,hostel,romanized,code_mixed,S27772e40,SRC07,,2026-12-20,False,R10681f7e,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 mess contractor change hoga kya,hostel,romanized,code_mixed,S61948b8a,SRC07,,2026-12-20,False,R2e971ea2,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 water purifier RO hai kya mess mein,hostel,romanized,code_mixed,S82bb95ef,SRC07,,2026-12-20,False,R15b3ab1d,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-hostel mein doctor ya first aid hai?,hostel,romanized,code_mixed,S82067378,SRC07,,2026-12-20,False,Re04803b5,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
+hostel mein doctor ya first aid hai?,hostel,romanized,code_mixed,S82067378,SRC07,A,2026-12-21,False,Re04803b5,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel mein tabiyat kharab ho to kya karna hai,hostel,romanized,code_mixed,S668097b2,SRC07,,2026-12-20,False,Rabf23ac8,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel me kuch chori ho gaya,hostel,romanized,code_mixed,Sd321e130,SRC07,,2026-12-20,False,R0cc69671,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel mein rehna compulsory hai kya,hostel,romanized,code_mixed,Sa9e7f154,SRC07,,2026-12-20,False,Ra671a3aa,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
@@ -450,12 +450,12 @@ hostel mein anti-ragging squad hai?,hostel,romanized,code_mixed,Scabe9f35,SRC07,
 hostel committee ka election hota hai,hostel,romanized,code_mixed,S0b04c1f6,SRC07,,2026-12-20,False,R2b018a4b,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel secretary kaun hai,hostel,romanized,code_mixed,Sad99854b,SRC07,,2026-12-20,False,R26988be1,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 रात में नेट बंद हो जाता है क्या,hostel,devanagari,hindi,S1304eee4,SRC07,,2026-12-20,False,R26cecabf,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-Is the hostel wifi free for students?,hostel,romanized,english,Sc670266e,SRC07,,2026-12-20,False,R2eb80732,llm_drafted_seed,,not_applicable,,hostel,ambiguous,,heuristic,y,LLM,SRC07
+Is the hostel wifi free for students?,hostel,romanized,english,Sc670266e,SRC07,A,2026-12-21,False,R2eb80732,llm_drafted_seed,,not_applicable,,hostel,ambiguous,,heuristic,y,LLM,SRC07
 hostel room kitne bed ka hai,hostel,romanized,code_mixed,S7ea7aec1,SRC07,,2026-12-20,False,R0232911f,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel details chahiye,hostel,romanized,code_mixed,S4f31ceb1,SRC07,,2026-12-20,False,R63419a1d,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel ke baare mein batao,hostel,romanized,code_mixed,S51db88a1,SRC07,,2026-12-20,False,Rcf7f9196,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel pata karna tha,hostel,romanized,code_mixed,Sa5000cc0,SRC07,,2026-12-20,False,Ra90da0f7,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-accommodation available?,hostel,romanized,english,S7056ada4,SRC07,,2026-12-20,False,Rafc510b4,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
+accommodation available?,hostel,romanized,english,S7056ada4,SRC07,A,2026-12-21,False,Rafc510b4,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 need a room,hostel,romanized,english,S3a0daf15,SRC07,,2026-12-20,False,Rf861e869,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 "hostel ya PG, kya better rahega",hostel,romanized,code_mixed,S56f5b80b,SRC07,,2026-12-20,False,Rdd7186c0,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel safe hai kya ladkiyon ke liye,hostel,romanized,code_mixed,Sbc438197,SRC07,,2026-12-20,False,Raa02b3f3,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
@@ -465,12 +465,12 @@ room mein bed bug hain,hostel,romanized,code_mixed,S4d4653cc,SRC07,,2026-12-20,F
 hostel mein cockroach ki dikkat hai,hostel,romanized,code_mixed,S209df796,SRC07,,2026-12-20,False,R624e71c1,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 Rooms mein AC aur non-AC ka option milta hai?,hostel,romanized,code_mixed,Sd13e1947,SRC07,,2026-12-20,False,R932a29cf,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel room ki photo dekh sakte hain?,hostel,romanized,code_mixed,Sfd342152,SRC07,,2026-12-20,False,R83dfa593,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-hostel mein sports ground ya court hai,hostel,romanized,code_mixed,S95c2180e,SRC07,,2026-12-20,False,R348ce8cf,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,y,LLM,SRC07
-hostel ka library ya study room,hostel,romanized,code_mixed,S4aa46a3c,SRC07,,2026-12-20,False,Rd5ecbb3c,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
+hostel mein sports ground ya court hai,hostel,romanized,code_mixed,S95c2180e,SRC07,A,2026-12-21,False,R348ce8cf,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,y,LLM,SRC07
+hostel ka library ya study room,hostel,romanized,code_mixed,S4aa46a3c,SRC07,A,2026-12-21,False,Rd5ecbb3c,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 hostel mein admission ke baad kab shift ho sakte hain,hostel,romanized,code_mixed,S8e964bde,SRC07,,2026-12-20,False,Rc7d7cdc5,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 "hostel jaldi join karna hai, kab se allowed hai",hostel,romanized,code_mixed,Sbea135c7,SRC07,,2026-12-20,False,R0a5f5d8b,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
-hostel ka room aur admission dono ke liye kya karna hoga,hostel,romanized,code_mixed,S0a625e2d,SRC07,,2026-12-20,False,R7890a154,llm_drafted_seed,,not_applicable,,hostel,multi_intent,,heuristic,,LLM,SRC07
-hostel mein exam ke time mess timing change hoti hai?,hostel,romanized,code_mixed,S8b9dc1d8,SRC07,,2026-12-20,False,R07b9c9c3,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,y,LLM,SRC07
+hostel ka room aur admission dono ke liye kya karna hoga,hostel,romanized,code_mixed,S0a625e2d,SRC07,A,2026-12-21,False,R7890a154,llm_drafted_seed,,not_applicable,,hostel,multi_intent,,heuristic,,LLM,SRC07
+hostel mein exam ke time mess timing change hoti hai?,hostel,romanized,code_mixed,S8b9dc1d8,SRC07,A,2026-12-21,False,R07b9c9c3,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,y,LLM,SRC07
 हॉस्टल में वाई-फाई मिलता है क्या,hostel,devanagari,code_mixed,Sae8cc1ca,SRC07,,2026-12-20,False,R00736c7c,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 लड़कों के हॉस्टल का गेट कब बंद होता है,hostel,devanagari,code_mixed,S416112c3,SRC07,,2026-12-20,False,Rf1e6cd49,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
 कमरा बदलने के लिए क्या करना होगा,hostel,devanagari,hindi,S4951edd6,SRC07,,2026-12-20,False,R79bd8736,llm_drafted_seed,,not_applicable,,hostel,,,heuristic,,LLM,SRC07
@@ -529,10 +529,10 @@ calculator allowed hai kya exam mein,exams,romanized,code_mixed,S25ead84c,SRC07,
 can we carry a phone to the exam hall?,exams,romanized,english,S69db1eab,SRC07,,2026-12-20,False,Re68d641d,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 exam mein late pahunche to entry milegi?,exams,romanized,code_mixed,S4d6d256e,SRC07,,2026-12-20,False,R9aa21835,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 exam ke liye minimum attendance kitni chahiye,exams,romanized,code_mixed,S72d31e98,SRC07,,2026-12-20,False,R8fd9b1ff,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-75 percent attendance nahi hai kya exam de sakta hu,exams,romanized,code_mixed,Sd6388c42,SRC07,,2026-12-20,False,R41efd352,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
-attendance kam hai to exam mein baith sakte hain?,exams,romanized,code_mixed,S22d50827,SRC07,,2026-12-20,False,R09e21850,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+75 percent attendance nahi hai kya exam de sakta hu,exams,romanized,code_mixed,Sd6388c42,SRC07,A,2026-12-21,False,R41efd352,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+attendance kam hai to exam mein baith sakte hain?,exams,romanized,code_mixed,S22d50827,SRC07,A,2026-12-21,False,R09e21850,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
 condonation ke liye kya karna hoga,exams,romanized,hindi,S2a7a2647,SRC07,,2026-12-20,False,R0a4d9236,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-medical leave se attendance maaf hogi?,exams,romanized,code_mixed,Sfe5973d7,SRC07,,2026-12-20,False,R79b8dbb1,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+medical leave se attendance maaf hogi?,exams,romanized,code_mixed,Sfe5973d7,SRC07,A,2026-12-21,False,R79b8dbb1,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
 "bimaar tha exam miss ho gaya, makeup exam milega?",exams,romanized,code_mixed,Sc2ed2472,SRC07,,2026-12-20,False,R3667e6ad,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 exam mein beemar ho gaya to kya hoga,exams,romanized,code_mixed,Sda949cfd,SRC07,,2026-12-20,False,R59a7037e,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 clash ho raha hai do papers ka date,exams,romanized,code_mixed,S5f536e3d,SRC07,,2026-12-20,False,Rc30c8c22,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
@@ -546,10 +546,10 @@ minimum marks kitne chahiye pass hone ke liye,exams,romanized,code_mixed,S5a2655
 grace marks milte hain kya,exams,romanized,code_mixed,S866d4d27,SRC07,,2026-12-20,False,R766485ac,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 "marks kam aaye, kya karna chahiye",exams,romanized,code_mixed,S64e1f73c,SRC07,,2026-12-20,False,Rcbb01008,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 degree kab milti hai,exams,romanized,code_mixed,S351f121a,SRC07,,2026-12-20,False,R72c02fd1,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-degree certificate ke liye apply kaise karein,exams,romanized,code_mixed,Sc3f5a904,SRC07,,2026-12-20,False,R7bdc8441,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
-transcript ke liye kya process hai,exams,romanized,code_mixed,Seda73842,SRC07,,2026-12-20,False,R168e2fc5,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
-provisional degree certificate,exams,romanized,english,S080b4757,SRC07,,2026-12-20,False,Rf1ec2c25,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
-convocation kab hoga,exams,romanized,hindi,S025752e6,SRC07,,2026-12-20,False,Rceedc076,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+degree certificate ke liye apply kaise karein,exams,romanized,code_mixed,Sc3f5a904,SRC07,A,2026-12-21,False,R7bdc8441,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+transcript ke liye kya process hai,exams,romanized,code_mixed,Seda73842,SRC07,A,2026-12-21,False,R168e2fc5,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+provisional degree certificate,exams,romanized,english,S080b4757,SRC07,A,2026-12-21,False,Rf1ec2c25,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+convocation kab hoga,exams,romanized,hindi,S025752e6,SRC07,A,2026-12-21,False,Rceedc076,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
 result mein galti hai marks kam dikh rahe hain,exams,romanized,code_mixed,S1b93b836,SRC07,,2026-12-20,False,R435ca09b,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 result pe objection kaise daalein,exams,romanized,code_mixed,S5a6efc9b,SRC07,,2026-12-20,False,Re509e850,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 result mein mera naam nahi hai,exams,romanized,code_mixed,Se6d4d9f6,SRC07,,2026-12-20,False,R3962dc80,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
@@ -589,13 +589,13 @@ exam in Hindi medium allowed hai?,exams,romanized,code_mixed,S86fde2c2,SRC07,,20
 mujhe paper hindi mein dena hai,exams,romanized,code_mixed,Se638deb3,SRC07,,2026-12-20,False,R9c3a4d22,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 extra time milega kya disabled students ko,exams,romanized,code_mixed,S07b94a2c,SRC07,,2026-12-20,False,R6dbe33aa,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 scribe ki facility hai kya exam mein,exams,romanized,code_mixed,S30e0748a,SRC07,,2026-12-20,False,Rdc49aa16,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-exam ki taiyari kaise karein,exams,romanized,code_mixed,Se946780e,SRC07,,2026-12-20,False,Rbf3fbe7a,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+exam ki taiyari kaise karein,exams,romanized,code_mixed,Se946780e,SRC07,A,2026-12-21,False,Rbf3fbe7a,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
 study material kahan milega,exams,romanized,code_mixed,S71e7c2c3,SRC07,,2026-12-20,False,R54e9d7b4,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-notes kahan se milenge exam ke liye,exams,romanized,code_mixed,S86756b0b,SRC07,,2026-12-20,False,R73206934,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+notes kahan se milenge exam ke liye,exams,romanized,code_mixed,S86756b0b,SRC07,A,2026-12-21,False,R73206934,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
 question bank hai kya,exams,romanized,code_mixed,S7917ae4e,SRC07,,2026-12-20,False,R9eedfedf,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 important questions kaun se hain,exams,romanized,hindi,Sbc6a489b,SRC07,,2026-12-20,False,R6f5d0f2f,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 semester break kab hai exams ke baad,exams,romanized,code_mixed,Sa5f830e3,SRC07,,2026-12-20,False,R72ffcafa,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-exam ke baad holidays kab hain,exams,romanized,code_mixed,S975114bc,SRC07,,2026-12-20,False,R0bbf618a,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+exam ke baad holidays kab hain,exams,romanized,code_mixed,S975114bc,SRC07,A,2026-12-21,False,R0bbf618a,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
 re-appear form kab bharna hota hai,exams,romanized,code_mixed,S01582f47,SRC07,,2026-12-20,False,R261e338b,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 improvement exam kya hota hai,exams,romanized,code_mixed,S4b3096f0,SRC07,,2026-12-20,False,R348ad169,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 improvement ke liye marks badhane ka mauka milega?,exams,romanized,code_mixed,Sb868f562,SRC07,,2026-12-20,False,Rb49c46df,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
@@ -619,17 +619,17 @@ assignment late jama karun to marks kategi?,exams,romanized,code_mixed,S14f90c68
 quiz ke marks add hote hain?,exams,romanized,code_mixed,S57ca6a1b,SRC07,,2026-12-20,False,R44240e25,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 exam related query hai,exams,romanized,code_mixed,S7b307e82,SRC07,,2026-12-20,False,R42bb7308,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 paper ke baare mein puchna tha,exams,romanized,code_mixed,S835ac827,SRC07,,2026-12-20,False,Rb839c9c5,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-result?,exams,romanized,english,S18db9b91,SRC07,,2026-12-20,False,Rb8a8fd23,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-exam date,exams,romanized,english,S6851817f,SRC07,,2026-12-20,False,R1ab0d600,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-exams kab,exams,romanized,code_mixed,S3cd4e156,SRC07,,2026-12-20,False,R2058a829,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-परीक्षा,exams,devanagari,hindi,S06fd8d9a,SRC07,,2026-12-20,False,R94c54c6a,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
+result?,exams,romanized,english,S18db9b91,SRC07,A,2026-12-21,False,Rb8a8fd23,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
+exam date,exams,romanized,english,S6851817f,SRC07,A,2026-12-21,False,R1ab0d600,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
+exams kab,exams,romanized,code_mixed,S3cd4e156,SRC07,A,2026-12-21,False,R2058a829,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
+परीक्षा,exams,devanagari,hindi,S06fd8d9a,SRC07,A,2026-12-21,False,R94c54c6a,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 परीक्षा की तारीख,exams,devanagari,hindi,Sf1359670,SRC07,,2026-12-20,False,Re19d8c45,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 exam time table,exams,romanized,english,S517526ee,SRC07,,2026-12-20,False,R797b256e,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-datesheet 2027,exams,romanized,english,Sa9eff859,SRC07,,2026-12-20,False,R15c54351,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-exam aur result dono ka schedule batao,exams,romanized,code_mixed,Sbe35eab3,SRC07,,2026-12-20,False,R594f554d,llm_drafted_seed,,not_applicable,,exams,multi_intent,,heuristic,,LLM,SRC07
-"exam fee jama kar di, ab admit card kab milega",exams,romanized,code_mixed,S72775ca6,SRC07,,2026-12-20,False,Rd9f61f52,llm_drafted_seed,,not_applicable,,exams,multi_intent,,heuristic,,LLM,SRC07
+datesheet 2027,exams,romanized,english,Sa9eff859,SRC07,A,2026-12-21,False,R15c54351,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
+exam aur result dono ka schedule batao,exams,romanized,code_mixed,Sbe35eab3,SRC07,A,2026-12-21,False,R594f554d,llm_drafted_seed,,not_applicable,,exams,multi_intent,,heuristic,,LLM,SRC07
+"exam fee jama kar di, ab admit card kab milega",exams,romanized,code_mixed,S72775ca6,SRC07,A,2026-12-21,False,Rd9f61f52,llm_drafted_seed,,not_applicable,,exams,multi_intent,,heuristic,,LLM,SRC07
 examm kab hai,exams,romanized,code_mixed,Sa9451765,SRC07,,2026-12-20,False,Ra91be5d0,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-exm schedule,exams,romanized,english,S9fe2c6e5,SRC07,,2026-12-20,False,R120b73ea,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
+exm schedule,exams,romanized,english,S9fe2c6e5,SRC07,A,2026-12-21,False,R120b73ea,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 sem results link,exams,romanized,english,S89fbb264,SRC07,,2026-12-20,False,R49594030,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 परिणाम कहाँ देखें,exams,devanagari,hindi,Sa1b62e59,SRC07,,2026-12-20,False,Rf414abc0,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 मार्कशीट कैसे मिलेगी,exams,devanagari,code_mixed,S1fc43c96,SRC07,,2026-12-20,False,R270ba5ed,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
@@ -638,7 +638,7 @@ sem results link,exams,romanized,english,S89fbb264,SRC07,,2026-12-20,False,R4959
 परिणाम कब आएगा,exams,devanagari,hindi,S88f5eb9e,SRC07,,2026-12-20,False,R8cab5336,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 रीवैल्यूएशन के लिए आवेदन कैसे करें,exams,devanagari,code_mixed,S6b88457d,SRC07,,2026-12-20,False,Re8954281,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 सप्लीमेंट्री परीक्षा कब होगी,exams,devanagari,code_mixed,Sa17343cc,SRC07,,2026-12-20,False,R45dfd798,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-सिलेबस कहाँ से डाउनलोड करें,exams,devanagari,code_mixed,S022079e6,SRC07,,2026-12-20,False,Rff28c273,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
+सिलेबस कहाँ से डाउनलोड करें,exams,devanagari,code_mixed,S022079e6,SRC07,A,2026-12-21,False,Rff28c273,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 पिछले साल के प्रश्न पत्र कहाँ मिलेंगे,exams,devanagari,hindi,S6d9e53d8,SRC07,,2026-12-20,False,R725b4440,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 परीक्षा के लिए कितनी उपस्थिति जरूरी है,exams,devanagari,hindi,Sd410d277,SRC07,,2026-12-20,False,R87d7889f,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 मिड सेमेस्टर परीक्षा कब है,exams,devanagari,code_mixed,S35fd1dd6,SRC07,,2026-12-20,False,Re1350646,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
@@ -655,7 +655,7 @@ sem results link,exams,romanized,english,S89fbb264,SRC07,,2026-12-20,False,R4959
 बैकलॉग का फॉर्म कब भरना है,exams,devanagari,code_mixed,S21b0733c,SRC07,,2026-12-20,False,R03f54aeb,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 "रोल नंबर भूल गया हूँ, रिजल्ट कैसे देखूँ",exams,devanagari,code_mixed,Sec77d8b1,SRC07,,2026-12-20,False,Rb4e1ec23,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 परीक्षा ऑनलाइन होगी या ऑफलाइन,exams,devanagari,code_mixed,S157687d3,SRC07,,2026-12-20,False,R5e5b596a,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
-डिग्री सर्टिफिकेट कब मिलेगा,exams,devanagari,code_mixed,Sdac9dc8d,SRC07,,2026-12-20,False,Rd87654ce,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
+डिग्री सर्टिफिकेट कब मिलेगा,exams,devanagari,code_mixed,Sdac9dc8d,SRC07,A,2026-12-21,False,Rd87654ce,llm_drafted_seed,,not_applicable,,exams,,,heuristic,y,LLM,SRC07
 प्रोजेक्ट वाइवा की तारीख क्या है,exams,devanagari,code_mixed,Sb86894a0,SRC07,,2026-12-20,False,R198051b8,llm_drafted_seed,,not_applicable,,exams,,,heuristic,,LLM,SRC07
 kaun si companies aati hain campus mein,placement,romanized,code_mixed,Sd8cacca8,SRC07,,2026-12-20,False,Rd5870fe5,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 कैंपस प्लेसमेंट में कौन सी कंपनियाँ आती हैं,placement,devanagari,code_mixed,S8ea765d3,SRC07,,2026-12-20,False,Rbe35847f,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
@@ -673,7 +673,7 @@ placement eligibility kya hai,placement,romanized,code_mixed,S1acd0136,SRC07,,20
 kitne CGPA par placement mein baith sakte hain,placement,romanized,code_mixed,S0297f8bb,SRC07,,2026-12-20,False,R428e2e58,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 minimum CGPA for campus placement?,placement,romanized,english,S335677ff,SRC07,,2026-12-20,False,R4bee9bb6,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 active backlog ke saath company mein apply kar sakte hain,placement,romanized,code_mixed,S5e34d846,SRC07,,2026-12-20,False,R327d0fa3,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-placement mein attendance ka rule hai?,placement,romanized,code_mixed,Sf50018ba,SRC07,,2026-12-20,False,R59464c82,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+placement mein attendance ka rule hai?,placement,romanized,code_mixed,Sf50018ba,SRC07,A,2026-12-21,False,R59464c82,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
 resume kaise banayein placement ke liye,placement,romanized,code_mixed,S7b6a9469,SRC07,,2026-12-20,False,R5ef50638,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 resume format bata do,placement,romanized,code_mixed,S11f54314,SRC07,,2026-12-20,False,R16ca0994,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 CV review kaun karta hai,placement,romanized,hindi,S6bcd3e4b,SRC07,,2026-12-20,False,R4177bb4a,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
@@ -705,12 +705,12 @@ internship milti hai kya college se,placement,romanized,code_mixed,S648ffe7e,SRC
 internship kab karni hoti hai,placement,romanized,code_mixed,S490f378d,SRC07,,2026-12-20,False,Radc9ffeb,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 internship ke liye college help karta hai?,placement,romanized,code_mixed,S34e73d9f,SRC07,,2026-12-20,False,R83fc0ef5,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 summer internship ke liye companies,placement,romanized,code_mixed,Sc99db9e8,SRC07,,2026-12-20,False,R0708f02e,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-stipend kitna milta hai internship mein,placement,romanized,code_mixed,S36611bae,SRC07,,2026-12-20,False,R566e013d,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
+stipend kitna milta hai internship mein,placement,romanized,code_mixed,S36611bae,SRC07,A,2026-12-21,False,R566e013d,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 PPO kaise milta hai,placement,romanized,hindi,Sfa5b4725,SRC07,,2026-12-20,False,Ra3e19ca5,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 pre-placement offer kya hota hai,placement,romanized,code_mixed,S46d2305e,SRC07,,2026-12-20,False,Rfc1eb3ff,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 offer letter kab milta hai selection ke baad,placement,romanized,code_mixed,Sa0d24648,SRC07,,2026-12-20,False,R53f5ca3c,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 offer letter ke baad joining kab hoti hai,placement,romanized,code_mixed,Sda83a1c1,SRC07,,2026-12-20,False,R96da468c,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-selection ke baad company wapas le sakti hai?,placement,romanized,code_mixed,S2bfd4914,SRC07,,2026-12-20,False,R99a22dda,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
+selection ke baad company wapas le sakti hai?,placement,romanized,code_mixed,S2bfd4914,SRC07,A,2026-12-21,False,R99a22dda,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 joining date company deti hai ya college,placement,romanized,code_mixed,S545e17c2,SRC07,,2026-12-20,False,R9ac6d07a,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 next campus drive kab hogi,placement,romanized,code_mixed,S8b86ef3b,SRC07,,2026-12-20,False,R38e43d2d,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 upcoming drives ki list,placement,romanized,code_mixed,S09e3c3be,SRC07,,2026-12-20,False,Re7958861,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
@@ -722,19 +722,19 @@ placement portal par profile kaise banayein,placement,romanized,code_mixed,Sc77d
 placement portal pe password reset,placement,romanized,code_mixed,S91cffaf3,SRC07,,2026-12-20,False,Rf44d5359,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 pool campus kya hota hai,placement,romanized,code_mixed,S012ab54f,SRC07,,2026-12-20,False,R8b5ccf92,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 off campus placement mein college help karta hai?,placement,romanized,code_mixed,S9fb6afdb,SRC07,,2026-12-20,False,R775c3e9b,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-off campus jobs ke liye NOC milega?,placement,romanized,code_mixed,Se1cda934,SRC07,,2026-12-20,False,R701ae551,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
+off campus jobs ke liye NOC milega?,placement,romanized,code_mixed,Se1cda934,SRC07,A,2026-12-21,False,R701ae551,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 job fair hota hai kya college mein,placement,romanized,code_mixed,S7f57fb1b,SRC07,,2026-12-20,False,R30f54061,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 recruiters kaun aate hain,placement,romanized,hindi,Sbabe4651,SRC07,,2026-12-20,False,Rfd4cc89d,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 startups bhi aate hain kya hire karne,placement,romanized,hindi,S3b3215fe,SRC07,,2026-12-20,False,Rbb7a7d47,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-kya government jobs ki coaching hoti hai,placement,romanized,code_mixed,S49af57e8,SRC07,,2026-12-20,False,Re6196ef7,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
-UPSC ya bank PO ki taiyari ke liye guidance milti hai?,placement,romanized,code_mixed,S466ef5f1,SRC07,,2026-12-20,False,Refeadfba,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
-higher studies ke liye guidance milti hai kya,placement,romanized,code_mixed,Sa3d7318e,SRC07,,2026-12-20,False,Re0c7b1fd,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
-GATE coaching hai kya college mein,placement,romanized,code_mixed,S487ff288,SRC07,,2026-12-20,False,Raac738f7,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
-placement vs higher studies kya choose karun,placement,romanized,code_mixed,Sa9acdb5d,SRC07,,2026-12-20,False,R99af3ae9,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+kya government jobs ki coaching hoti hai,placement,romanized,code_mixed,S49af57e8,SRC07,A,2026-12-21,False,Re6196ef7,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+UPSC ya bank PO ki taiyari ke liye guidance milti hai?,placement,romanized,code_mixed,S466ef5f1,SRC07,A,2026-12-21,False,Refeadfba,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+higher studies ke liye guidance milti hai kya,placement,romanized,code_mixed,Sa3d7318e,SRC07,A,2026-12-21,False,Re0c7b1fd,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+GATE coaching hai kya college mein,placement,romanized,code_mixed,S487ff288,SRC07,A,2026-12-21,False,Raac738f7,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+placement vs higher studies kya choose karun,placement,romanized,code_mixed,Sa9acdb5d,SRC07,A,2026-12-21,False,R99af3ae9,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
 alumni network se referral milta hai?,placement,romanized,code_mixed,See0287f3,SRC07,,2026-12-20,False,R989eea58,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 alumni ka placement mein kya role hai,placement,romanized,code_mixed,Sa3259ca8,SRC07,,2026-12-20,False,R801acb51,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-industry visit hota hai kya,placement,romanized,hindi,Se97d8d9d,SRC07,,2026-12-20,False,R56ab3c84,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
-industrial training kab hoti hai,placement,romanized,code_mixed,S55c1b72d,SRC07,,2026-12-20,False,Rffac76f6,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+industry visit hota hai kya,placement,romanized,hindi,Se97d8d9d,SRC07,A,2026-12-21,False,R56ab3c84,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+industrial training kab hoti hai,placement,romanized,code_mixed,S55c1b72d,SRC07,A,2026-12-21,False,Rffac76f6,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
 coding test ke liye kaun si language aani chahiye,placement,romanized,code_mixed,S0aebcdd6,SRC07,,2026-12-20,False,R732de893,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 coding rounds ki practice kahan karein,placement,romanized,code_mixed,S59e476d3,SRC07,,2026-12-20,False,R83e97b94,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 technical interview mein kya poochte hain,placement,romanized,code_mixed,Scbd14773,SRC07,,2026-12-20,False,Rfca6365d,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
@@ -757,15 +757,15 @@ location choose kar sakte hain job ke liye,placement,romanized,code_mixed,S5a7e6
 placement mein relocation ka option?,placement,romanized,code_mixed,S81a57d1e,SRC07,,2026-12-20,False,Ra9750d63,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 placement ke liye kya skills seekhni chahiye,placement,romanized,code_mixed,S4858055c,SRC07,,2026-12-20,False,R25404abf,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 placement ke liye kaun sa course karna chahiye,placement,romanized,code_mixed,Sbb3c8254,SRC07,,2026-12-20,False,R98447419,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-certifications se placement mein help milti hai?,placement,romanized,code_mixed,Se36c5dd3,SRC07,,2026-12-20,False,R92f18476,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+certifications se placement mein help milti hai?,placement,romanized,code_mixed,Se36c5dd3,SRC07,A,2026-12-21,False,R92f18476,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
 LinkedIn profile kaise banayein,placement,romanized,code_mixed,S4d80e7b1,SRC07,,2026-12-20,False,R018d6fa5,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 कैंपस सिलेक्शन के बाद क्या होता है,placement,devanagari,code_mixed,Saffe6cb4,SRC07,,2026-12-20,False,Re28f8ee4,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 मुझे प्लेसमेंट के बारे में जानकारी चाहिए,placement,devanagari,code_mixed,S7c9204fe,SRC07,,2026-12-20,False,R233a0272,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 placement ke baare mein batao,placement,romanized,code_mixed,S0893efa7,SRC07,,2026-12-20,False,R2a07d6fa,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-placement details,placement,romanized,english,S5a8b4c80,SRC07,,2026-12-20,False,R3c9f8c4c,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-packages?,placement,romanized,english,S2d773b29,SRC07,,2026-12-20,False,R3b1ccedb,llm_drafted_seed,,not_applicable,,placement,,,author,,LLM,SRC07
-placement,placement,romanized,english,Sef86914e,SRC07,,2026-12-20,False,Rc1d15e21,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-नौकरी,placement,devanagari,hindi,S64e3566b,SRC07,,2026-12-20,False,R306f66c8,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
+placement details,placement,romanized,english,S5a8b4c80,SRC07,A,2026-12-21,False,R3c9f8c4c,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
+packages?,placement,romanized,english,S2d773b29,SRC07,A,2026-12-21,False,R3b1ccedb,llm_drafted_seed,,not_applicable,,placement,,,author,,LLM,SRC07
+placement,placement,romanized,english,Sef86914e,SRC07,A,2026-12-21,False,Rc1d15e21,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
+नौकरी,placement,devanagari,hindi,S64e3566b,SRC07,A,2026-12-21,False,R306f66c8,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 job milegi kya,placement,romanized,code_mixed,S10ebc0ed,SRC07,,2026-12-20,False,Rcaf9aa39,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 placement guaranteed hai kya,placement,romanized,code_mixed,S974a3ed2,SRC07,,2026-12-20,False,Refb6de24,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 kya placement ki guarantee dete ho,placement,romanized,code_mixed,S7d80d186,SRC07,,2026-12-20,False,R362b7593,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
@@ -784,12 +784,12 @@ resume mein photo lagana chahiye?,placement,romanized,code_mixed,Sbe623194,SRC07
 cover letter ki zaroorat hai?,placement,romanized,code_mixed,Sed65562b,SRC07,,2026-12-20,False,R2ef1abfc,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 मेरा resume check कर दीजिए,placement,mixed_script,code_mixed,S1c910064,SRC07,,2026-12-20,False,R73b96ea2,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 मॉक इंटरव्यू के लिए slot कैसे लें,placement,mixed_script,code_mixed,S3f4ed6b8,SRC07,,2026-12-20,False,R01383b10,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-placement aur internship dono ke liye eligibility,placement,romanized,code_mixed,S5eb9e117,SRC07,,2026-12-20,False,R0990b05f,llm_drafted_seed,,not_applicable,,placement,multi_intent,,heuristic,,LLM,SRC07
-placement ke liye scholarship wale students ko koi rule hai?,placement,romanized,code_mixed,Sef7e2c0d,SRC07,,2026-12-20,False,R456a0b4d,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+placement aur internship dono ke liye eligibility,placement,romanized,code_mixed,S5eb9e117,SRC07,A,2026-12-21,False,R0990b05f,llm_drafted_seed,,not_applicable,,placement,multi_intent,,heuristic,,LLM,SRC07
+placement ke liye scholarship wale students ko koi rule hai?,placement,romanized,code_mixed,Sef7e2c0d,SRC07,A,2026-12-21,False,R456a0b4d,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
 प्लेसमेंट कैसा होता है यहाँ,placement,devanagari,code_mixed,S8e0cbfdb,SRC07,,2026-12-20,False,R80fbd7f2,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 औसत पैकेज कितना है,placement,devanagari,code_mixed,Sbebcd045,SRC07,,2026-12-20,False,Rb1eab460,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 प्लेसमेंट के लिए कितने सीजीपीए चाहिए,placement,devanagari,code_mixed,S7b254d67,SRC07,,2026-12-20,False,R5211202d,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
-बैकलॉग होने पर क्या प्लेसमेंट में बैठ सकते हैं,placement,devanagari,code_mixed,Seca35723,SRC07,,2026-12-20,False,Rdef07ad6,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
+बैकलॉग होने पर क्या प्लेसमेंट में बैठ सकते हैं,placement,devanagari,code_mixed,Seca35723,SRC07,A,2026-12-21,False,Rdef07ad6,llm_drafted_seed,,not_applicable,,placement,,,heuristic,y,LLM,SRC07
 इंटरव्यू की तैयारी कैसे करें,placement,devanagari,code_mixed,Sb8f199e1,SRC07,,2026-12-20,False,R61ea60dc,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 रिज्यूमे कैसे बनाएं,placement,devanagari,code_mixed,S35987b5d,SRC07,,2026-12-20,False,R61a59685,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
 इंटर्नशिप कॉलेज से मिलती है क्या,placement,devanagari,code_mixed,Scc8534df,SRC07,,2026-12-20,False,Rbf389391,llm_drafted_seed,,not_applicable,,placement,,,heuristic,,LLM,SRC07
@@ -850,13 +850,13 @@ meri scholarship reject ho gayi kyun,scholarships,romanized,code_mixed,Sc55943a5
 scholarship mein objection kaise lagate hain,scholarships,romanized,code_mixed,Sa8be5ff7,SRC07,,2026-12-20,False,R1344c496,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 "form mein galti thi, scholarship correction",scholarships,romanized,code_mixed,S8bec35fb,SRC07,,2026-12-20,False,Rd37a7279,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship disbursement kab hoga,scholarships,romanized,code_mixed,Sc5bf335a,SRC07,,2026-12-20,False,R05f43b18,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-scholarship paisa account mein nahi aaya,scholarships,romanized,code_mixed,S663b9d2b,SRC07,,2026-12-20,False,R3a40f98b,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
+scholarship paisa account mein nahi aaya,scholarships,romanized,code_mixed,S663b9d2b,SRC07,A,2026-12-21,False,R3a40f98b,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 छात्रवृत्ति का पैसा कब आएगा,scholarships,devanagari,hindi,S85d4ab25,SRC07,,2026-12-20,False,R8f88663e,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship ki rashi kitni hai,scholarships,romanized,code_mixed,Sf2389d0f,SRC07,,2026-12-20,False,R477d3d15,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-scholarship ka paisa college ko jata hai ya mere account mein,scholarships,romanized,code_mixed,S913a9918,SRC07,,2026-12-20,False,Rbba76549,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-scholarship milne par fees kitni kam hogi,scholarships,romanized,code_mixed,S023ba0e1,SRC07,,2026-12-20,False,R63cd852c,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-fee waiver ke liye scholarship ka form,scholarships,romanized,code_mixed,Sc06bb179,SRC07,,2026-12-20,False,R0f5a75e0,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-tuition fee waiver scholarship ke through,scholarships,romanized,code_mixed,S8314b1e3,SRC07,,2026-12-20,False,Ra8cf10d0,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+scholarship ka paisa college ko jata hai ya mere account mein,scholarships,romanized,code_mixed,S913a9918,SRC07,A,2026-12-21,False,Rbba76549,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+scholarship milne par fees kitni kam hogi,scholarships,romanized,code_mixed,S023ba0e1,SRC07,A,2026-12-21,False,R63cd852c,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+fee waiver ke liye scholarship ka form,scholarships,romanized,code_mixed,Sc06bb179,SRC07,A,2026-12-21,False,R0f5a75e0,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+tuition fee waiver scholarship ke through,scholarships,romanized,code_mixed,S8314b1e3,SRC07,A,2026-12-21,False,Ra8cf10d0,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
 state government ki scholarship kaun si hai,scholarships,romanized,code_mixed,Sb842b662,SRC07,,2026-12-20,False,Rb1a81482,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 UP scholarship portal,scholarships,romanized,english,S434f817b,SRC07,,2026-12-20,False,R5a9771d5,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 उत्तर प्रदेश छात्रवृत्ति पोर्टल पर आवेदन,scholarships,devanagari,code_mixed,S730cb194,SRC07,,2026-12-20,False,R32e05000,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
@@ -874,7 +874,7 @@ disabled students ko kya scholarship milegi,scholarships,romanized,code_mixed,Sc
 sports quota scholarship,scholarships,romanized,english,S84c1e6bd,SRC07,,2026-12-20,False,R3d2387c7,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 sports mein medal hai to scholarship milegi?,scholarships,romanized,code_mixed,S3b87abd4,SRC07,,2026-12-20,False,Rce532ca6,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 topper ko scholarship milti hai kya,scholarships,romanized,code_mixed,Sdc45dc99,SRC07,,2026-12-20,False,Ra6b0522c,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-first year ke toppers ko inaam ya scholarship,scholarships,romanized,code_mixed,Sc4e0f429,SRC07,,2026-12-20,False,Rf4f68e79,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+first year ke toppers ko inaam ya scholarship,scholarships,romanized,code_mixed,Sc4e0f429,SRC07,A,2026-12-21,False,Rf4f68e79,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
 research scholarship ka process,scholarships,romanized,code_mixed,S78845b52,SRC07,,2026-12-20,False,R0b8bb421,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 JRF SRF ki fellowship,scholarships,romanized,code_mixed,S3838887f,SRC07,,2026-12-20,False,R6e92872f,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 UGC NET fellowship ke liye college ki taraf se help,scholarships,romanized,code_mixed,S7040ba4b,SRC07,,2026-12-20,False,R496f6d5d,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
@@ -887,28 +887,28 @@ company scholarship jaise Tata ya Reliance,scholarships,romanized,code_mixed,S35
 college scholarship ke liye alag form hai?,scholarships,romanized,code_mixed,S596b3cf3,SRC07,,2026-12-20,False,Rc2f3d014,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship ke liye interview hota hai,scholarships,romanized,code_mixed,S69008bac,SRC07,,2026-12-20,False,Re96fa176,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship test kab hota hai,scholarships,romanized,code_mixed,Sa1dd15ab,SRC07,,2026-12-20,False,Rd9d8f154,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-entrance test mein achhi rank par scholarship,scholarships,romanized,code_mixed,S19248971,SRC07,,2026-12-20,False,Rdda3628d,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-JEE rank par scholarship milti hai kya,scholarships,romanized,code_mixed,Se3cd359a,SRC07,,2026-12-20,False,R9013bb12,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-CUET score pe scholarship,scholarships,romanized,code_mixed,S0d1cc4f0,SRC07,,2026-12-20,False,R9ae1ff40,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+entrance test mein achhi rank par scholarship,scholarships,romanized,code_mixed,S19248971,SRC07,A,2026-12-21,False,Rdda3628d,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+JEE rank par scholarship milti hai kya,scholarships,romanized,code_mixed,Se3cd359a,SRC07,A,2026-12-21,False,R9013bb12,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+CUET score pe scholarship,scholarships,romanized,code_mixed,S0d1cc4f0,SRC07,A,2026-12-21,False,R9ae1ff40,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
 12th mein 90 percent aaye to scholarship?,scholarships,romanized,code_mixed,Sbaa7af00,SRC07,,2026-12-20,False,R2c657204,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship ke liye minimum attendance chahiye?,scholarships,romanized,code_mixed,Sd1f66220,SRC07,,2026-12-20,False,R32cb4706,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship ke liye CGPA kitna maintain karna hoga,scholarships,romanized,code_mixed,S6c186c79,SRC07,,2026-12-20,False,R5538488f,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 CGPA gir gaya to scholarship band ho jayegi?,scholarships,romanized,code_mixed,S2f40522a,SRC07,,2026-12-20,False,Ra1da3033,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 backlog hone par scholarship milti rahegi?,scholarships,romanized,code_mixed,Sf23a43eb,SRC07,,2026-12-20,False,R9a791984,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship cancel kab hoti hai,scholarships,romanized,code_mixed,S393c2ea4,SRC07,,2026-12-20,False,R43dc4759,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-scholarship wapas maangi ja sakti hai?,scholarships,romanized,code_mixed,S632b4e47,SRC07,,2026-12-20,False,R646c010d,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
+scholarship wapas maangi ja sakti hai?,scholarships,romanized,code_mixed,S632b4e47,SRC07,A,2026-12-21,False,R646c010d,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 kya scholarship ke saath loan bhi le sakte hain,scholarships,romanized,code_mixed,S94c1a590,SRC07,,2026-12-20,False,Rc8c78c5b,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-education loan ke liye bank kaun sa sahi hai,scholarships,romanized,code_mixed,S7e4c3375,SRC07,,2026-12-20,False,R1e891597,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-education loan kaise milega,scholarships,romanized,code_mixed,S7df83ec9,SRC07,,2026-12-20,False,R9269b946,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-student loan ki subsidy,scholarships,romanized,code_mixed,Sbfefea18,SRC07,,2026-12-20,False,Rabb3900f,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-vidya lakshmi portal,scholarships,romanized,english,S482394bd,SRC07,,2026-12-20,False,Redb8fc1e,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-loan ka form kahan bharein,scholarships,romanized,code_mixed,Scdbb2a97,SRC07,,2026-12-20,False,R42e9ef62,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-"scholarship ya loan, kya better hai",scholarships,romanized,code_mixed,S50d9e5e7,SRC07,,2026-12-20,False,R4ef991d8,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+education loan ke liye bank kaun sa sahi hai,scholarships,romanized,code_mixed,S7e4c3375,SRC07,A,2026-12-21,False,R1e891597,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+education loan kaise milega,scholarships,romanized,code_mixed,S7df83ec9,SRC07,A,2026-12-21,False,R9269b946,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+student loan ki subsidy,scholarships,romanized,code_mixed,Sbfefea18,SRC07,A,2026-12-21,False,Rabb3900f,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+vidya lakshmi portal,scholarships,romanized,english,S482394bd,SRC07,A,2026-12-21,False,Redb8fc1e,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+loan ka form kahan bharein,scholarships,romanized,code_mixed,Scdbb2a97,SRC07,A,2026-12-21,False,R42e9ef62,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+"scholarship ya loan, kya better hai",scholarships,romanized,code_mixed,S50d9e5e7,SRC07,A,2026-12-21,False,R4ef991d8,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
 financial aid milti hai kya,scholarships,romanized,code_mixed,S778546c2,SRC07,,2026-12-20,False,R1321b16c,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 financial help chahiye padhai ke liye,scholarships,romanized,code_mixed,S6063421e,SRC07,,2026-12-20,False,Ra5124c4f,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 need-based aid for poor students,scholarships,romanized,english,Se2f9ca80,SRC07,,2026-12-20,False,R8bb4493c,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 garib bachon ke liye koi madad,scholarships,romanized,hindi,Sc2511c5b,SRC07,,2026-12-20,False,R35143ad8,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-mere paas padhne ke paise nahi hain,scholarships,romanized,hindi,S00f6f1ec,SRC07,,2026-12-20,False,R7acce905,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+mere paas padhne ke paise nahi hain,scholarships,romanized,hindi,S00f6f1ec,SRC07,A,2026-12-21,False,R7acce905,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
 meri family ki income kam hai kya koi help milegi,scholarships,romanized,code_mixed,S840564e5,SRC07,,2026-12-20,False,R39094d8a,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 आर्थिक सहायता कैसे मिलेगी,scholarships,devanagari,hindi,S142e99ce,SRC07,,2026-12-20,False,R639e4c78,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 पढ़ाई के लिए आर्थिक मदद चाहिए,scholarships,devanagari,hindi,Saa46ca51,SRC07,,2026-12-20,False,R536b50c8,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
@@ -919,7 +919,7 @@ kisan putra scholarship,scholarships,romanized,english,S3c46a24c,SRC07,,2026-12-
 labour card holders ke children ko scholarship,scholarships,romanized,code_mixed,S58fac504,SRC07,,2026-12-20,False,R234938d7,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 construction worker ke bachchon ke liye yojana,scholarships,romanized,hindi,S3aa7a18f,SRC07,,2026-12-20,False,R2c12dbe0,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 हमारे यहाँ से कितने बच्चों को स्कॉलरशिप मिली,scholarships,devanagari,code_mixed,Sc459b4a9,SRC07,,2026-12-20,False,R7b2be10c,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-scholarship mili hai par bank mein paise nahi dikh rahe,scholarships,romanized,code_mixed,S24631308,SRC07,,2026-12-20,False,Rfe94a0a9,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
+scholarship mili hai par bank mein paise nahi dikh rahe,scholarships,romanized,code_mixed,S24631308,SRC07,A,2026-12-21,False,Rfe94a0a9,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship verification kab hota hai,scholarships,romanized,code_mixed,Se03457c3,SRC07,,2026-12-20,False,R7dc0bbcb,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship ke liye college verification kaun karta hai,scholarships,romanized,code_mixed,Sca2e0f40,SRC07,,2026-12-20,False,R3d07ff28,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 college nodal officer kaun hai scholarship ka,scholarships,romanized,code_mixed,S2d95cb8c,SRC07,,2026-12-20,False,R521d18eb,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
@@ -932,18 +932,18 @@ scholarship 2027 ke liye kab shuru hoga,scholarships,romanized,code_mixed,S88cc1
 nayi scholarship scheme,scholarships,romanized,english,Sc7a5742d,SRC07,,2026-12-20,False,Re70fab94,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship ki jankari chahiye,scholarships,romanized,code_mixed,Sd7bd7f29,SRC07,,2026-12-20,False,R4b41dfc2,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship ke baare mein batao,scholarships,romanized,code_mixed,S359dba35,SRC07,,2026-12-20,False,R00145e6d,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-scholarship?,scholarships,romanized,english,S3025c521,SRC07,,2026-12-20,False,Rf72c48ac,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-scholarship info,scholarships,romanized,english,Sec8ae9c5,SRC07,,2026-12-20,False,R74d55e9e,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-छात्रवृत्ति,scholarships,devanagari,hindi,S4b90926a,SRC07,,2026-12-20,False,R9d15adff,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
+scholarship?,scholarships,romanized,english,S3025c521,SRC07,A,2026-12-21,False,Rf72c48ac,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
+scholarship info,scholarships,romanized,english,Sec8ae9c5,SRC07,A,2026-12-21,False,R74d55e9e,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
+छात्रवृत्ति,scholarships,devanagari,hindi,S4b90926a,SRC07,A,2026-12-21,False,R9d15adff,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarship milegi kya,scholarships,romanized,code_mixed,S7a1cb768,SRC07,,2026-12-20,False,Rcde3f965,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 mujhe scholarship chahiye,scholarships,romanized,code_mixed,S40ba1af2,SRC07,,2026-12-20,False,R39c67cb8,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholarshp ka form,scholarships,romanized,code_mixed,S3c21b7e0,SRC07,,2026-12-20,False,Raff1ad7a,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 scholrship kaise le,scholarships,romanized,hindi,S0d0b65f8,SRC07,,2026-12-20,False,R18738206,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-skolarship status,scholarships,romanized,english,Sa5561aad,SRC07,,2026-12-20,False,R4dc91779,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-scholarship aur admission dono ke liye apply karna hai,scholarships,romanized,code_mixed,S40a6f723,SRC07,,2026-12-20,False,R2cb3e2c5,llm_drafted_seed,,not_applicable,,scholarships,multi_intent,,heuristic,,LLM,SRC07
-scholarship ya hostel mein fee maafi kaise milegi,scholarships,romanized,code_mixed,S5eae262f,SRC07,,2026-12-20,False,Re2b2c406,llm_drafted_seed,,not_applicable,,scholarships,multi_intent,,heuristic,,LLM,SRC07
-scholarship ke liye alag se hostel milta hai kya,scholarships,romanized,code_mixed,S8fde4b25,SRC07,,2026-12-20,False,Rdf8a1bfb,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
-hostel ka kharcha scholarship se nikalta hai?,scholarships,romanized,code_mixed,S5e2a712d,SRC07,,2026-12-20,False,R80f95bcf,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+skolarship status,scholarships,romanized,english,Sa5561aad,SRC07,A,2026-12-21,False,R4dc91779,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
+scholarship aur admission dono ke liye apply karna hai,scholarships,romanized,code_mixed,S40a6f723,SRC07,A,2026-12-21,False,R2cb3e2c5,llm_drafted_seed,,not_applicable,,scholarships,multi_intent,,heuristic,,LLM,SRC07
+scholarship ya hostel mein fee maafi kaise milegi,scholarships,romanized,code_mixed,S5eae262f,SRC07,A,2026-12-21,False,Re2b2c406,llm_drafted_seed,,not_applicable,,scholarships,multi_intent,,heuristic,,LLM,SRC07
+scholarship ke liye alag se hostel milta hai kya,scholarships,romanized,code_mixed,S8fde4b25,SRC07,A,2026-12-21,False,Rdf8a1bfb,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+hostel ka kharcha scholarship se nikalta hai?,scholarships,romanized,code_mixed,S5e2a712d,SRC07,A,2026-12-21,False,R80f95bcf,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
 छात्रवृत्ति कैसे मिलती है,scholarships,devanagari,hindi,Sad9806a7,SRC07,,2026-12-20,False,Rb5435d2c,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 स्कॉलरशिप का पैसा कब आएगा,scholarships,devanagari,code_mixed,S62049778,SRC07,,2026-12-20,False,Rb3812bc9,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,scholarships,devanagari,code_mixed,S24d02030,SRC07,,2026-12-20,False,Rec5d73f2,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
@@ -960,11 +960,11 @@ hostel ka kharcha scholarship se nikalta hai?,scholarships,romanized,code_mixed,
 खिलाड़ियों के लिए छात्रवृत्ति,scholarships,devanagari,hindi,Sae9e5518,SRC07,,2026-12-20,False,R50a230af,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 दिव्यांग छात्रों के लिए स्कॉलरशिप,scholarships,devanagari,code_mixed,Se987e19a,SRC07,,2026-12-20,False,Rf150ed07,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 पीएचडी की फेलोशिप कितनी मिलती है,scholarships,devanagari,code_mixed,S5ec219bb,SRC07,,2026-12-20,False,Rf030bbc9,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-शिक्षा ऋण कैसे मिलेगा,scholarships,devanagari,hindi,S77bd6b16,SRC07,,2026-12-20,False,R56e586ce,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+शिक्षा ऋण कैसे मिलेगा,scholarships,devanagari,hindi,S77bd6b16,SRC07,A,2026-12-21,False,R56e586ce,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
 कॉलेज की अपनी स्कॉलरशिप है क्या,scholarships,devanagari,code_mixed,Sf2634ac7,SRC07,,2026-12-20,False,R4c93dba6,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 स्कॉलरशिप के लिए नोडल अधिकारी कौन है,scholarships,devanagari,code_mixed,S54ad5ba1,SRC07,,2026-12-20,False,R02aa9310,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 स्कॉलरशिप का फॉर्म कहाँ भरें,scholarships,devanagari,code_mixed,Se0bc9586,SRC07,,2026-12-20,False,R50fde45d,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
-स्कॉलरशिप से फीस माफ हो जाती है क्या,scholarships,devanagari,code_mixed,Sc681b752,SRC07,,2026-12-20,False,Rc46c3ec0,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
+स्कॉलरशिप से फीस माफ हो जाती है क्या,scholarships,devanagari,code_mixed,Sc681b752,SRC07,A,2026-12-21,False,Rc46c3ec0,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,y,LLM,SRC07
 सीजीपीए गिरने पर स्कॉलरशिप बंद हो जाएगी क्या,scholarships,devanagari,code_mixed,S2bbae259,SRC07,,2026-12-20,False,R51616329,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 गरीब परिवार के बच्चों के लिए मदद,scholarships,devanagari,hindi,Sd493a393,SRC07,,2026-12-20,False,Rc11903ac,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
 सैनिकों के बच्चों के लिए छात्रवृत्ति,scholarships,devanagari,hindi,Sf0924d09,SRC07,,2026-12-20,False,Rbdcf27b2,llm_drafted_seed,,not_applicable,,scholarships,,,heuristic,,LLM,SRC07
@@ -983,14 +983,14 @@ hostel ka kharcha scholarship se nikalta hai?,scholarships,romanized,code_mixed,
 कैंटीन में चाय कितने की है,out_of_scope,devanagari,code_mixed,Se582f0dd,SRC07,,2026-12-20,False,R1b323e2b,llm_drafted_seed,,not_applicable,,out_of_scope,,campus_other,heuristic,,LLM,SRC07
 कॉलेज कहाँ स्थित है,out_of_scope,devanagari,code_mixed,Sae67ac5e,SRC07,,2026-12-20,False,R8ddd6949,llm_drafted_seed,,not_applicable,,out_of_scope,,campus_other,heuristic,,LLM,SRC07
 कल कॉलेज बंद रहेगा क्या,out_of_scope,devanagari,code_mixed,S1df108d0,SRC07,,2026-12-20,False,R82a91128,llm_drafted_seed,,not_applicable,,out_of_scope,,campus_other,heuristic,,LLM,SRC07
-bonafide certificate kaise banwayein,out_of_scope,romanized,code_mixed,S6d602480,SRC07,,2026-12-20,False,Reb1eaee2,llm_drafted_seed,,not_applicable,,out_of_scope,,campus_other,heuristic,y,LLM,SRC07
-NOC ke liye kise milna hai,out_of_scope,romanized,code_mixed,Se025bddb,SRC07,,2026-12-20,False,Rd28408a6,llm_drafted_seed,,not_applicable,,out_of_scope,,campus_other,heuristic,y,LLM,SRC07
+bonafide certificate kaise banwayein,out_of_scope,romanized,code_mixed,S6d602480,SRC07,A,2026-12-21,False,Reb1eaee2,llm_drafted_seed,,not_applicable,,out_of_scope,,campus_other,heuristic,y,LLM,SRC07
+NOC ke liye kise milna hai,out_of_scope,romanized,code_mixed,Se025bddb,SRC07,A,2026-12-21,False,Rd28408a6,llm_drafted_seed,,not_applicable,,out_of_scope,,campus_other,heuristic,y,LLM,SRC07
 आज का मौसम कैसा है,out_of_scope,devanagari,hindi,Se7f652e3,SRC07,,2026-12-20,False,Redc2fb0f,llm_drafted_seed,,not_applicable,,out_of_scope,,offtopic,heuristic,,LLM,SRC07
 सचिन तेंदुलकर कौन हैं,out_of_scope,devanagari,hindi,S570805f9,SRC07,,2026-12-20,False,R1b0f3af9,llm_drafted_seed,,not_applicable,,out_of_scope,,offtopic,heuristic,,LLM,SRC07
 घर पर पिज़्ज़ा कैसे बनाएं,out_of_scope,devanagari,hindi,S1b7adc92,SRC07,,2026-12-20,False,Rd77f2c27,llm_drafted_seed,,not_applicable,,out_of_scope,,offtopic,heuristic,,LLM,SRC07
 सोने का भाव क्या है,out_of_scope,devanagari,hindi,S40116fed,SRC07,,2026-12-20,False,R5b822fe6,llm_drafted_seed,,not_applicable,,out_of_scope,,offtopic,heuristic,,LLM,SRC07
 भारत की राजधानी क्या है,out_of_scope,devanagari,hindi,Saa71d6fb,SRC07,,2026-12-20,False,R3c9c49a0,llm_drafted_seed,,not_applicable,,out_of_scope,,offtopic,heuristic,,LLM,SRC07
-mujhe job chahiye,out_of_scope,romanized,code_mixed,Sbdb6cd0f,SRC07,,2026-12-20,False,R6cf84918,llm_drafted_seed,,not_applicable,,out_of_scope,,offtopic,heuristic,y,LLM,SRC07
+mujhe job chahiye,out_of_scope,romanized,code_mixed,Sbdb6cd0f,SRC07,A,2026-12-21,False,R6cf84918,llm_drafted_seed,,not_applicable,,out_of_scope,,offtopic,heuristic,y,LLM,SRC07
 मदद चाहिए,out_of_scope,devanagari,hindi,Sb8afdbb5,SRC07,,2026-12-20,False,R096973a6,llm_drafted_seed,,not_applicable,,out_of_scope,,vague,heuristic,,LLM,SRC07
 मुझे कुछ पूछना है,out_of_scope,devanagari,hindi,S994dca16,SRC07,,2026-12-20,False,R68181b0f,llm_drafted_seed,,not_applicable,,out_of_scope,,vague,heuristic,,LLM,SRC07
 कुछ दिक्कत है,out_of_scope,devanagari,hindi,Sea295cd5,SRC07,,2026-12-20,False,R79427def,llm_drafted_seed,,not_applicable,,out_of_scope,,vague,heuristic,,LLM,SRC07

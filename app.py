@@ -7,7 +7,10 @@ Reuses the canonical split (data/processed/splits.csv) and validation-selected c
 The test split is never used for fitting models here.
 """
 import json
+import os
+import subprocess
 import sys
+from datetime import date
 from pathlib import Path
 
 import numpy as np
@@ -30,7 +33,7 @@ import dnn  # noqa: E402
 import features as F  # noqa: E402
 import optimizers as O  # noqa: E402
 from preprocess import InvalidQuery, prepare_query, tokenize  # noqa: E402
-from schema import LABELS, RANDOM_SEED, RESULTS  # noqa: E402
+from schema import FLAGS, LABELS, MIX_TYPES, OOS_SUBTYPES, RANDOM_SEED, RESULTS  # noqa: E402
 from splits import load_dataset  # noqa: E402
 from textutils import script_profile  # noqa: E402
 
@@ -229,6 +232,211 @@ def load_text(rel_path):
     return (ROOT / rel_path).read_text(encoding="utf-8")
 
 
+SEEDS_REV_PATH = ROOT / "data" / "annotation" / "seeds_reviewed.csv"
+AUDIT_PATH = ROOT / "data" / "annotation" / "seeds_priority_audit.csv"
+
+
+def _save_seeds_atomic(df):
+    tmp = SEEDS_REV_PATH.with_suffix(".csv.tmp")
+    df.to_csv(tmp, index=False, encoding="utf-8")
+    os.replace(tmp, SEEDS_REV_PATH)
+
+
+def _render_annotation_tab():
+    st.subheader("Human label review (`data/annotation/seeds_reviewed.csv`)")
+    st.caption(
+        "This tool does not invent labels or agreement. Only rows where you explicitly click "
+        "**Confirm & Save** receive your human annotator code (`A`, `B`, or `A+B`). "
+        "Cohen's kappa still requires a second person to fill `kappa_pilot_sheet_B.csv` / `kappa_main_sheet_B.csv`."
+    )
+
+    if not SEEDS_REV_PATH.exists():
+        st.error(f"Missing file: `{SEEDS_REV_PATH}`")
+        return
+
+    df = pd.read_csv(SEEDS_REV_PATH, dtype=str, keep_default_na=False)
+    audit_map = {}
+    if AUDIT_PATH.exists():
+        adf = pd.read_csv(AUDIT_PATH, dtype=str, keep_default_na=False)
+        audit_map = dict(zip(adf["row_id"], adf["audit_reasons"]))
+
+    reviewed_n = int((df["annotator"].str.strip() != "").sum())
+    priority_mask = df["row_id"].isin(audit_map)
+    priority_n = int(priority_mask.sum())
+    priority_done = int((priority_mask & (df["annotator"].str.strip() != "")).sum())
+
+    m1, m2, m3, m4 = st.columns(4)
+    m1.metric("Reviewed seeds", f"{reviewed_n} / {len(df)}")
+    m2.metric("Priority queue done", f"{priority_done} / {priority_n}")
+    m3.metric("Remaining unreviewed", f"{len(df) - reviewed_n}")
+    m4.metric("Changed vs intended", f"{int((df['label'] != df['label_intended']).sum())}")
+
+    with st.expander("Annotation guide tie-break rules (quick reference)"):
+        st.markdown(
+            "1. **Money or charges of any kind -> `fees`** (hostel/mess fees, exam fee, late fines, refunds, plain fee waiver).\n"
+            "2. **Rooms, rules, allotment, mess food, facilities -> `hostel`**.\n"
+            "3. **Scholarship / aid / fellowship / education loan applications -> `scholarships`**.\n"
+            "4. **Greetings, small talk, unrelated, or too vague to route -> `out_of_scope`** (`greeting`, `smalltalk`, `campus_other`, `offtopic`, `vague`).\n"
+            "5. **Other campus services** (library, bus, canteen, clubs, fest, medical, bonafide/NOC) -> `out_of_scope / campus_other`.\n"
+            "6. **Multi-intent:** label the main/first intent and set flag `multi_intent`. **Ambiguous:** pick closer label + flag `ambiguous`. **Uncertain:** flag `uncertain`."
+        )
+
+    c_ann, c_q, c_lbl = st.columns([0.8, 1.8, 1.0])
+    ann_code = c_ann.selectbox("Your annotator code", ["A", "B", "A+B"], index=0, key="ann_code")
+    queue_mode = c_q.selectbox(
+        "Queue filter",
+        [
+            "Priority queue (166 tricky / short / boundary / flagged)",
+            "Unreviewed only",
+            "Reviewed only",
+            "All seeds (1,133)",
+        ],
+        index=0,
+        key="ann_queue_mode",
+    )
+    lbl_filter = c_lbl.selectbox("Filter by current label", ["All"] + LABELS, index=0, key="ann_lbl_filter")
+
+    mask = np.ones(len(df), dtype=bool)
+    if queue_mode.startswith("Priority"):
+        mask &= priority_mask.to_numpy()
+    elif queue_mode == "Unreviewed only":
+        mask &= (df["annotator"].str.strip() == "").to_numpy()
+    elif queue_mode == "Reviewed only":
+        mask &= (df["annotator"].str.strip() != "").to_numpy()
+    if lbl_filter != "All":
+        mask &= (df["label"] == lbl_filter).to_numpy()
+
+    idxs = np.where(mask)[0].tolist()
+    if not idxs:
+        st.success("No rows left in this filter.")
+    else:
+        pos_key = f"ann_pos_{queue_mode}_{lbl_filter}"
+        jump_key = f"ann_jump_{queue_mode}_{lbl_filter}"
+        if pos_key not in st.session_state or st.session_state[pos_key] >= len(idxs):
+            first_unrev = next((k for k, ridx in enumerate(idxs) if df.at[ridx, "annotator"].strip() == ""), 0)
+            st.session_state[pos_key] = first_unrev
+            st.session_state[jump_key] = first_unrev + 1
+
+        def _nav_prev():
+            st.session_state[pos_key] = max(0, st.session_state[pos_key] - 1)
+            st.session_state[jump_key] = st.session_state[pos_key] + 1
+
+        def _nav_next():
+            st.session_state[pos_key] = min(len(idxs) - 1, st.session_state[pos_key] + 1)
+            st.session_state[jump_key] = st.session_state[pos_key] + 1
+
+        def _nav_jump():
+            st.session_state[pos_key] = int(st.session_state[jump_key]) - 1
+
+        nav1, nav2, nav3 = st.columns([1.0, 2.0, 1.0])
+        nav1.button("← Previous", key="ann_prev", on_click=_nav_prev, width="stretch")
+        nav2.number_input(
+            f"Item position (1 to {len(idxs)})",
+            min_value=1,
+            max_value=len(idxs),
+            step=1,
+            key=jump_key,
+            on_change=_nav_jump,
+        )
+        nav3.button("Skip / Next →", key="ann_skip", on_click=_nav_next, width="stretch")
+
+        ridx = idxs[st.session_state[pos_key]]
+        row = df.iloc[ridx]
+        rid = row["row_id"]
+
+        st.markdown(f"### `{row['text']}`")
+        meta_parts = [
+            f"`row_id`: {rid}",
+            f"`seed_id`: {row['seed_id']}",
+            f"`script`: {row['script_type']}",
+            f"`intended`: {row['label_intended']}",
+            f"`tricky`: {row['tricky'] or 'no'}",
+            f"`annotator`: {row['annotator'] or '(unreviewed)'}",
+        ]
+        st.caption("  |  ".join(meta_parts))
+        if rid in audit_map:
+            st.info(f"Audit flag(s): `{audit_map[rid]}`")
+
+        e1, e2, e3, e4 = st.columns(4)
+        cur_lbl = row["label"] if row["label"] in LABELS else row["label_intended"]
+        new_lbl = e1.selectbox("Label", LABELS, index=LABELS.index(cur_lbl), key=f"lbl_{rid}")
+        cur_flag = row["flag"] if row["flag"] in ([""] + FLAGS) else ""
+        new_flag = e2.selectbox("Flag", [""] + FLAGS, index=([""] + FLAGS).index(cur_flag), key=f"flg_{rid}")
+        cur_mix = row["mix_type"] if row["mix_type"] in MIX_TYPES else "code_mixed"
+        new_mix = e3.selectbox("mix_type", MIX_TYPES, index=MIX_TYPES.index(cur_mix), key=f"mix_{rid}")
+        if new_lbl == "out_of_scope":
+            cur_oos = row["oos_subtype"] if row["oos_subtype"] in OOS_SUBTYPES else "vague"
+            new_oos = e4.selectbox("oos_subtype", OOS_SUBTYPES, index=OOS_SUBTYPES.index(cur_oos), key=f"oos_{rid}")
+        else:
+            new_oos = ""
+            e4.caption("`oos_subtype`: only for `out_of_scope`")
+
+        def _save_row():
+            df_live = pd.read_csv(SEEDS_REV_PATH, dtype=str, keep_default_na=False)
+            match = df_live.index[df_live["row_id"] == rid]
+            if len(match) == 0:
+                return
+            ri = match[0]
+            lbl_v = st.session_state[f"lbl_{rid}"]
+            flg_v = st.session_state[f"flg_{rid}"]
+            mix_v = st.session_state[f"mix_{rid}"]
+            oos_v = st.session_state.get(f"oos_{rid}", "") if lbl_v == "out_of_scope" else ""
+            if mix_v != df_live.at[ri, "mix_type"]:
+                df_live.at[ri, "mix_type_source"] = "human"
+            df_live.at[ri, "label"] = lbl_v
+            df_live.at[ri, "flag"] = flg_v
+            df_live.at[ri, "oos_subtype"] = oos_v
+            df_live.at[ri, "mix_type"] = mix_v
+            df_live.at[ri, "annotator"] = st.session_state["ann_code"]
+            df_live.at[ri, "date"] = date.today().isoformat()
+            _save_seeds_atomic(df_live)
+            st.session_state["ann_last_msg"] = f"Saved `{rid}` as `{lbl_v}` (annotator `{st.session_state['ann_code']}`)."
+            if st.session_state[pos_key] < len(idxs) - 1:
+                st.session_state[pos_key] += 1
+            st.session_state[jump_key] = st.session_state[pos_key] + 1
+
+        def _clear_row():
+            df_live = pd.read_csv(SEEDS_REV_PATH, dtype=str, keep_default_na=False)
+            match = df_live.index[df_live["row_id"] == rid]
+            if len(match) == 0:
+                return
+            df_live.at[match[0], "annotator"] = ""
+            _save_seeds_atomic(df_live)
+            st.session_state["ann_last_msg"] = f"Cleared annotator for `{rid}`."
+
+        b1, b2, _ = st.columns([1.4, 1.0, 2.0])
+        b1.button("Confirm & Save row", type="primary", key=f"save_{rid}", on_click=_save_row, width="stretch")
+        b2.button("Clear annotator", key=f"clr_{rid}", on_click=_clear_row, width="stretch")
+        if st.session_state.get("ann_last_msg"):
+            st.success(st.session_state["ann_last_msg"])
+
+    st.divider()
+    c_dl, c_rb = st.columns([1.0, 2.0])
+    with c_dl:
+        st.download_button(
+            "Download seeds_reviewed.csv",
+            df.to_csv(index=False).encode("utf-8"),
+            file_name="seeds_reviewed.csv",
+            mime="text/csv",
+            width="stretch",
+        )
+    with c_rb:
+        if st.button("Rebuild dataset.csv & run validate_dataset.py", width="stretch"):
+            p1 = subprocess.run([sys.executable, "src/build_dataset.py"], cwd=ROOT, capture_output=True, text=True)
+            p2 = subprocess.run([sys.executable, "src/validate_dataset.py", "data/processed/dataset.csv"],
+                                cwd=ROOT, capture_output=True, text=True)
+            st.code((p1.stdout or "") + (p1.stderr or "") + "\n--- validate_dataset.py ---\n" + (p2.stdout or "") + (p2.stderr or ""))
+            st.caption("Note: if you changed any labels, re-run Stages 2–6 scripts/notebooks afterwards so metrics reflect the updated labels.")
+
+    with st.expander("Recently reviewed rows"):
+        rev = df[df["annotator"].str.strip() != ""]
+        if len(rev) == 0:
+            st.caption("No rows reviewed yet.")
+        else:
+            st.dataframe(rev[["row_id", "seed_id", "text", "label_intended", "label", "flag", "oos_subtype", "annotator", "date"]].tail(50),
+                         hide_index=True, width="stretch")
+
+
 def main():
     st.set_page_config(page_title="Hinglish Campus Intent Classifier", layout="wide")
     st.title("Hinglish Campus Helpdesk Intent Classification")
@@ -250,12 +458,13 @@ def main():
                     f"Test: `{bundle['n_test']}` rows (`168` seeds)")
         st.caption("Models here are fit on train only (ES uses val only). Test split stays untouched.")
 
-    t1, t2, t3, t4, t5 = st.tabs([
+    t1, t2, t3, t4, t5, t6 = st.tabs([
         "Live Classifier",
         "Results & Benchmarks",
         "Robustness & Diagnostics",
         "Figures & Error Analysis",
         "Report & Docs",
+        "Annotation Review",
     ])
 
     # -------------------------------------------------------- Tab 1: Live Classifier
@@ -473,6 +682,10 @@ def main():
             "README.md",
         ])
         st.markdown(load_text(doc_choice))
+
+    # -------------------------------------------------------- Tab 6: Annotation Review
+    with t6:
+        _render_annotation_tab()
 
 
 if __name__ == "__main__":

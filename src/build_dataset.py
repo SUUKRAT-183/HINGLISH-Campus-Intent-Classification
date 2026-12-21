@@ -19,6 +19,11 @@ def main():
     s = pd.read_csv(a.seeds, dtype=str, keep_default_na=False)
     s.loc[s["label"] == "", "label"] = s["label_intended"]
     v = pd.read_csv(a.variants, dtype=str, keep_default_na=False)
+    # Propagate any human-reviewed seed label/oos_subtype/flag to child variants so seed groups stay label-pure
+    s_idx = s.set_index("row_id")
+    matched = v["parent_row_id"].isin(s_idx.index)
+    for col in ("label", "oos_subtype", "flag"):
+        v.loc[matched, col] = v.loc[matched, "parent_row_id"].map(s_idx[col])
     df = pd.concat([s[ALL_COLUMNS], v[ALL_COLUMNS]], ignore_index=True)
     df.to_csv(a.out, index=False, encoding="utf-8")
     is_var = df["parent_row_id"] != ""
