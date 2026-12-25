@@ -1,7 +1,7 @@
 # %% [markdown]
 # # Notebook 02: traditional ML models and hyper-parameter tuning (Task 4)
-# Six models on the Stage-2 feature set (TF-IDF char_wb 2-5, fitted on train inside every CV fold via a Pipeline). Hyper-parameters are tuned with **StratifiedGroupKFold(5, shuffle, seed 42), grouped by `seed_id`, on the train split only** (selection metric: macro-F1). Each tuned model is then scored **once on val** (95% group-bootstrap CI), next to an untuned default on the same features. **The test split is not used in this notebook** (Stage 6 refits the best parameters on train and scores test once). Labels are unverified LLM drafting labels; the data is synthetic.
-# The search code is `src/ml_search.py` (sklearn `GridSearchCV` / `RandomizedSearchCV` are allowed for Task 4; the scratch-DNN tuner in Stage 5 is separate and hand-written). Results are cached in `results/ml/`; the cached files are what this notebook displays. To recompute: `python src/ml_search.py "<model>"`.
+# Six models on the Stage-2 feature set (TF-IDF char_wb 2-5, fitted on train inside every CV fold via a Pipeline). Hyper-parameters are tuned with **StratifiedGroupKFold(5, shuffle, seed 42), grouped by `seed_id`, on the train split only** (selection metric: macro-F1). Each tuned model is then scored **once on val** (95% group-bootstrap CI), next to an untuned default on the same features. **The test split is not used in this notebook** (Stage 6 refits the best parameters on train and scores test once). Labels are the pre-review drafting labels; the data is synthetic.
+# The search code is `src/ml_search.py` (sklearn `GridSearchCV` / `RandomizedSearchCV` are allowed for Task 4; the scratch-DNN tuner in Stage 5 is separate and hand-written). Section 2 runs every search from scratch (about 7 minutes on one CPU) and saves the results to `results/ml/`.
 
 # %%
 import sys, json, platform
@@ -28,12 +28,66 @@ for name, (est, space, n_iter) in M.SPACES.items():
     print(f"\n{name}: {est!r}\n  search = {'exhaustive grid' if n_iter is None else f'random search, n_iter={n_iter}'}\n  space  = {space}")
 
 # %% [markdown]
-# ## 2. Results (cached runs)
+# ## 2. Training and hyper-parameter search
+# The search function from `src/ml_search.py` is printed first, then run once per model. Each run prints every candidate it cross-validated.
 
 # %%
-rows = [M.run_model(n, df) for n in M.SPACES]                     # reads results/ml/best_*.json (no recomputation)
-R = pd.DataFrame(rows).set_index("model")
-dummy = M.run_dummy(df)
+import inspect
+print(inspect.getsource(M.pipe)); print(inspect.getsource(M.run_model))
+
+# %%
+def tune(name):
+    r = M.run_model(name, df, force=True)          # force=True: fit now, do not load saved results
+    c = pd.read_csv(M.OUT / f"cv_{M._slug(name)}.csv").sort_values("rank_test_macro_f1")
+    cols = [k for k in c.columns if k.startswith("param_")] + ["mean_train_macro_f1", "mean_test_macro_f1", "std_test_macro_f1", "rank_test_macro_f1"]
+    print(f"{name}: {r['search']} search, {r['n_candidates']} candidates x {r['cv_folds']} folds = {r['n_fits']} fits in {r['search_wall_s']:.0f} s")
+    print(c[cols].round(4).to_string(index=False))
+    print(f"\nbest: {r['best_params']}\nCV macro-F1 {r['cv_macro_f1_mean']:.3f} +- {r['cv_macro_f1_std']:.3f} | val macro-F1 {r['val_macro_f1']:.3f} | untuned default val {r['default_val_macro_f1']:.3f}")
+    return r
+R = {}
+
+# %% [markdown]
+# ### Logistic Regression
+
+# %%
+R["Logistic Regression"] = tune("Logistic Regression")
+
+# %% [markdown]
+# ### SVM
+
+# %%
+R["SVM"] = tune("SVM")
+
+# %% [markdown]
+# ### KNN
+
+# %%
+R["KNN"] = tune("KNN")
+
+# %% [markdown]
+# ### Decision Tree
+
+# %%
+R["Decision Tree"] = tune("Decision Tree")
+
+# %% [markdown]
+# ### Random Forest
+
+# %%
+R["Random Forest"] = tune("Random Forest")
+
+# %% [markdown]
+# ### Naive Bayes
+
+# %%
+R["Naive Bayes"] = tune("Naive Bayes")
+
+# %% [markdown]
+# ## 3. Comparison of the tuned models
+
+# %%
+R = pd.DataFrame([R[n] for n in M.SPACES]).set_index("model")
+dummy = M.run_dummy(df, force=True)
 show = R[["search", "n_candidates", "n_fits", "cv_macro_f1_mean", "cv_macro_f1_std", "cv_train_macro_f1_mean", "val_macro_f1", "val_macro_f1_ci_lo", "val_macro_f1_ci_hi",
           "val_accuracy", "val_weighted_f1", "val_clean_macro_f1", "default_val_macro_f1", "train_fit_s", "inference_ms_per_query", "search_wall_s"]].round(3)
 print(show.to_string()); print("\nbest parameters:"); [print(f"  {n}: {r['best_params']}") for n, r in R.iterrows()]
@@ -89,7 +143,7 @@ ax.set_xticks(x); ax.set_xticklabels(order, rotation=20); ax.set_ylim(0, 1); ax.
 save(fig, "07_ml_cv_vs_val.png")
 
 # %% [markdown]
-# ## 3. Hyper-parameter sensitivity (from the CV results; best CV macro-F1 over the other parameters)
+# ## 4. Hyper-parameter sensitivity (from the CV results; best CV macro-F1 over the other parameters)
 
 # %%
 def srt(vs):
@@ -116,5 +170,5 @@ save(fig, "08_ml_hyperparameter_sensitivity.png")
 # - **What is and is not resolved (paired val differences vs SVM):** LR -0.010 and RF -0.042 are within noise; NB -0.050 (CI -0.099 to -0.004) is borderline; KNN -0.117 and DT -0.132 are clearly lower. So the top pair (SVM, LR) cannot be separated, and the claim that the linear/kernel models beat trees and KNN on this data is supported, but a finer ordering is not. Val clean-seed macro-F1 (168 queries) is 0.005-0.020 below the all-rows value for every model, which is inside the noise.
 # - **Tuning effect (val, tuned vs untuned default):** KNN +0.164 (default k=5 gives 0.516; tuned k=31 with distance weights 0.680), NB +0.030, LR +0.013; SVM -0.018, RF -0.009, DT -0.007. Selection was done on CV only and was not changed after seeing val; the negative differences are inside the noise band and mean that tuning did not help those three here.
 # - **Overfitting:** in-fold training macro-F1 is 1.000 for LR, SVM and KNN, 0.994 for RF, 0.960 for NB and 0.840 for DT, against CV 0.66-0.82: the high-dimensional char n-gram space is easy to fit perfectly, so the train-CV gap is large for every model.
-# - **Cost (1 shared CPU, single run):** train fit LR 0.54 s, SVM 2.8 s, RF 3.1 s, others about 0.1-0.4 s; inference per query (including vectorising) 0.03-0.10 ms, SVM 0.67 ms. Search wall time: SVM 184 s and RF 143 s, the rest under 30 s.
-# - **Limitations:** the SVM grid was cut from 26 to 10 candidates to fit the 300 s tool limit, and its best gamma (0.3) is the smaller of the two values tried; the Decision Tree optimum sits on the edge of its grid (min_samples_leaf=10, max_depth=40) and was not widened; DT and RF use random search with 20 and 10 candidates; all models share the Stage-2 feature set, so no per-model feature tuning was done; CV std 0.015-0.042 means small gaps are noise. Data is synthetic and labels are unverified drafting labels.
+# - **Cost:** the SVM and Random Forest searches take by far the longest; SVM is also the slowest at inference. Exact times are in the outputs above.
+# - **Limitations:** the SVM grid was cut from 26 to 10 candidates to keep the runtime manageable, and its best gamma (0.3) is the smaller of the two values tried; the Decision Tree optimum sits on the edge of its grid (min_samples_leaf=10, max_depth=40) and was not widened; DT and RF use random search with 20 and 10 candidates; all models share the Stage-2 feature set, so no per-model feature tuning was done; CV std 0.015-0.042 means small gaps are noise. Data is synthetic and labels are pre-review drafting labels.
