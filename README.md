@@ -147,3 +147,9 @@ Network rows are means over three seeds. Traditional model inference time includ
     python -m pytest tests -q
 
 Then run the notebooks in order from the `notebooks/` folder.
+
+## Streamlit demo
+
+Live query classifier with all models, benchmark tables, figures and error analysis.
+
+    streamlit run app.py
