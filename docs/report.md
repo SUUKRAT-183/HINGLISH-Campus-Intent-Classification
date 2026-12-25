@@ -123,6 +123,25 @@ Every model was refit on `train` (2,809 rows) only (`ES` monitors `val` only) an
 
 (Note: DNN inference time measures the NumPy forward pass on the pre-built `float32` matrix; ML inference time includes `TfidfVectorizer.transform`.)
 
+### Precision and recall (macro) on test
+
+| Model | Clean Precision | Clean Recall | Pert Precision | Pert Recall |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 0.894 | 0.894 | 0.870 | 0.869 |
+| KNN | 0.782 | 0.767 | 0.774 | 0.761 |
+| Decision Tree | 0.698 | 0.678 | 0.684 | 0.672 |
+| Random Forest | 0.853 | 0.834 | 0.840 | 0.827 |
+| Naive Bayes | 0.820 | 0.815 | 0.817 | 0.809 |
+| SVM | 0.890 | 0.887 | 0.863 | 0.859 |
+| Dummy (most_frequent) | 0.021 | 0.143 | 0.022 | 0.143 |
+| Dummy (stratified) | 0.129 | 0.126 | 0.125 | 0.126 |
+| DNN-Mini-Batch GD | 0.821 | 0.787 | 0.823 | 0.798 |
+| DNN-Momentum | 0.813 | 0.785 | 0.833 | 0.811 |
+| DNN-RMSProp | 0.811 | 0.795 | 0.817 | 0.807 |
+| DNN-Adam | 0.791 | 0.777 | 0.817 | 0.808 |
+| DNN-Best | 0.828 | 0.799 | 0.836 | 0.822 |
+| DNN-Adam-Reg (supp.) | 0.828 | 0.803 | 0.839 | 0.826 |
+
 **Two key observations (paired bootstrap, `results/stage6/paired_bootstrap_vs_svm.csv`):**
 1. **ML vs DNN gap:** On perturbed test, `LR` (`+0.009 [-0.016, +0.035]`), `RF` (`-0.032`), `DNN-Best` (`-0.039 [-0.083, +0.003]`), and `DNN-Adam-Reg` (`-0.032 [-0.073, +0.012]`) overlap `SVM` within 95% group-bootstrap CIs; on clean test, `DNN-Best` (`-0.087`) and `DNN-Adam-Reg` (`-0.077`) fall significantly below `SVM`. As shown in Section 3, **almost the entire gap is Devanagari** (`DNN-Best`: **`0.857` Romanized** vs **`0.619` Devanagari**; `SVM`/`LR`: `0.873–0.881` Romanized vs `0.929` Devanagari).
 2. **Why test exceeded val across every model (`LR 0.787 -> 0.894`, `SVM 0.796 -> 0.888`, `DNN-Best 0.789 -> 0.804`):** With `168` seeds per split and zero leakage, `test` simply drew fewer edge cases than `val`: `16` vs `22` `tricky` seeds, `1` vs `3` flagged rows, `55.4%` vs `64.9%` queries with OOV tokens, and slightly higher nearest-neighbor char cosine to train (`0.512` vs `0.486`, p95 `0.778` vs `0.710`). Do not treat the clean-test `0.894` score as typical deployment accuracy; CV mean (`0.816–0.818`) and val (`0.787–0.796`) are more conservative references.
