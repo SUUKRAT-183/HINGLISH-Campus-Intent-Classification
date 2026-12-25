@@ -21,10 +21,25 @@ def assign_splits(df, seed=RANDOM_SEED):
 
 
 def load_dataset(path=None):
-    """dataset.csv + split + is_variant + normalised text (spell_map off)."""
+    """dataset.csv + split + is_variant + normalised text (spell_map off).
+
+    Uses the saved data/processed/splits.csv when present so splits stay identical across scikit-learn versions.
+    """
     df = pd.read_csv(path or DATA / "processed" / "dataset.csv", dtype=str, keep_default_na=False)
     df["is_variant"] = df["parent_row_id"] != ""
-    df["split"] = assign_splits(df)
+    sp_path = DATA / "processed" / "splits.csv"
+    if path is None and sp_path.exists():
+        sp = pd.read_csv(sp_path, dtype=str, keep_default_na=False)
+        if len(sp) == len(df) and (sp["row_id"].values == df["row_id"].values).all():
+            df["split"] = sp["split"].values
+        else:
+            split_map = dict(zip(sp["row_id"], sp["split"]))
+            missing = set(df["row_id"]) - set(split_map)
+            if missing:
+                raise ValueError(f"splits.csv does not cover {len(missing)} row_id(s); regenerate splits.csv")
+            df["split"] = df["row_id"].map(split_map)
+    else:
+        df["split"] = assign_splits(df)
     df["text_norm"] = df["text"].map(normalize)
     return df
 

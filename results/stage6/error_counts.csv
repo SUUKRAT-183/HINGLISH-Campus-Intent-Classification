@@ -1,0 +1,7 @@
+model,clean_errors,clean_total,pert_errors,pert_total
+SVM,19,168,84,601
+Logistic Regression,18,168,78,601
+Random Forest,28,168,106,601
+Naive Bayes,31,168,112,601
+DNN-Best,34,168,108,601
+DNN-Adam-Reg (supp.),33,168,105,601

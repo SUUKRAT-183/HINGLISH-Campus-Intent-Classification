@@ -1,0 +1,9 @@
+model,n_raw,n_dups_removed,n_eval,accuracy,macro_f1_6class,predicted_oos,note,recall_admission,recall_exams,recall_fees,recall_hostel,recall_placement,recall_scholarships
+Logistic Regression,140,1,139,0.8561151079136691,0.8195777222652922,1,"English-only, keyword-rule labels (circular), no out_of_scope, fees n=7",1.0,0.5625,1.0,0.6071428571428571,1.0,0.9583333333333334
+KNN,140,1,139,0.7266187050359713,0.6491609015469036,2,"English-only, keyword-rule labels (circular), no out_of_scope, fees n=7",0.9411764705882353,0.625,0.2857142857142857,0.42857142857142855,0.7391304347826086,0.9166666666666666
+Decision Tree,140,1,139,0.841726618705036,0.8371341290139244,9,"English-only, keyword-rule labels (circular), no out_of_scope, fees n=7",0.9411764705882353,0.8125,1.0,0.6428571428571429,0.6521739130434783,1.0
+Random Forest,140,1,139,0.8705035971223022,0.8437045642517784,4,"English-only, keyword-rule labels (circular), no out_of_scope, fees n=7",1.0,0.8125,0.8571428571428571,0.6428571428571429,0.8260869565217391,1.0
+Naive Bayes,140,1,139,0.8489208633093526,0.7785455051331435,1,"English-only, keyword-rule labels (circular), no out_of_scope, fees n=7",1.0,0.75,0.42857142857142855,0.6071428571428571,0.9130434782608695,1.0
+SVM,140,1,139,0.8057553956834532,0.785061459674835,4,"English-only, keyword-rule labels (circular), no out_of_scope, fees n=7",1.0,0.5,1.0,0.5,1.0,0.8958333333333334
+DNN-Best,140,1,139,0.8705035971223022,0.8228431758701763,0,"English-only, keyword-rule labels (circular), no out_of_scope, fees n=7",1.0,0.75,1.0,0.5714285714285714,0.9130434782608695,1.0
+DNN-Adam-Reg (supp.),140,1,139,0.8848920863309353,0.8457694844292782,1,"English-only, keyword-rule labels (circular), no out_of_scope, fees n=7",1.0,0.8125,1.0,0.6071428571428571,0.9130434782608695,1.0

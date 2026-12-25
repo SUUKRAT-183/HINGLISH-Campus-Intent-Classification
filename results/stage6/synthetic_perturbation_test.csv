@@ -1,0 +1,1177 @@
+perturbation,row_id,seed_id,label,script_type,text_raw,text_perturbed,text_norm
+clean,R63c328d0,S9530cc33,admission,devanagari,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,बी टेक में एडमिशन के लिए क्या योग्यता चाहिए
+clean,R33f4a2c4,S9ebd6eb7,admission,romanized,NRI quota hai kya,NRI quota hai kya,nri quota hai kya
+clean,R429bcf83,Saa73c18d,admission,romanized,M.Tech admission ke liye GATE zaroori hai kya,M.Tech admission ke liye GATE zaroori hai kya,mtech admission ke liye gate zaroori hai kya
+clean,R8aa4933a,Sc0b95162,admission,romanized,original documents verification kab hoga,original documents verification kab hoga,original documents verification kab hoga
+clean,R4131cab9,S462f3f97,admission,romanized,mid session admission possible hai kya,mid session admission possible hai kya,mid session admission possible hai kya
+clean,Rfb36f86c,Sebb343dd,admission,romanized,Do you accept direct admission under management quota?,Do you accept direct admission under management quota?,do you accept direct admission under management quota
+clean,R73d851b9,Se3d5825f,admission,romanized,admission test ka syllabus kya hai,admission test ka syllabus kya hai,admission test ka syllabus kya hai
+clean,R7b502e54,S0d54772a,admission,romanized,"hum dusre state se hain, domicile ka kya hoga","hum dusre state se hain, domicile ka kya hoga",hum dusre state se hain domicile ka kya hoga
+clean,R6e1c6cd9,Se17c5c02,admission,romanized,How many rounds of counselling are there?,How many rounds of counselling are there?,how many rounds of counselling are there
+clean,R441381bb,Sfde0e1c8,admission,romanized,bhai admission lena hai kya karna padega,bhai admission lena hai kya karna padega,bhai admission lena hai kya karna padega
+clean,R37b1e34d,Sadcb8295,admission,romanized,Which entrance exam is accepted for M.Sc?,Which entrance exam is accepted for M.Sc?,which entrance exam is accepted for msc
+clean,Re364914e,Se19fc58f,admission,romanized,admission ke liye bank account chahiye?,admission ke liye bank account chahiye?,admission ke liye bank account chahiye
+clean,Rde2d4235,S38cbbc6b,admission,romanized,admission session 2027-28 ka prospectus kahan milega,admission session 2027-28 ka prospectus kahan milega,admission session num num ka prospectus kahan milega
+clean,Rf4dda2c7,See619e71,admission,romanized,parents ka income proof zaroori hai admission mein?,parents ka income proof zaroori hai admission mein?,parents ka income proof zaroori hai admission mein
+clean,Rb778e0e2,S0a7c0a08,admission,romanized,courses ki list bhej do,courses ki list bhej do,courses ki list bhej do
+clean,R6af57b93,S6630eda0,admission,romanized,sports quota se admission kaise milega,sports quota se admission kaise milega,sports quota se admission kaise milega
+clean,R24ddc8c1,S6ab4cc79,admission,devanagari,कोई डिप्लोमा कोर्स भी है क्या,कोई डिप्लोमा कोर्स भी है क्या,कोई डिप्लोमा कोर्स भी है क्या
+clean,Rd9dd20fa,S035c13b3,admission,romanized,BTech lateral entry ki seats,BTech lateral entry ki seats,btech lateral entry ki seats
+clean,Rc671ad59,S739abb74,admission,devanagari,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्या एडमिशन के लिए इंटरव्यू देना होगा
+clean,R96bdd2ec,Sf7bf4e36,admission,romanized,documents ki photocopy kitni lagegi,documents ki photocopy kitni lagegi,documents ki photocopy kitni lagegi
+clean,R7b0d32ca,S1a54d189,admission,devanagari,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी
+clean,R27b9b942,S19b99a07,admission,romanized,Do you offer integrated BTech-MTech?,Do you offer integrated BTech-MTech?,do you offer integrated btech mtech
+clean,R47131cca,Scdfb6f55,admission,devanagari,"एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें","एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें",एडमिशन फॉर्म में गलती हो गई कैसे सुधारें
+clean,R4bbc343f,S7eaa2fff,admission,devanagari,एडमिशन लेटर कब मिलेगा,एडमिशन लेटर कब मिलेगा,एडमिशन लेटर कब मिलेगा
+clean,R8d7a823d,S30436792,fees,romanized,BTech ki fees kitni hai,BTech ki fees kitni hai,btech ki fees kitni hai
+clean,R2fecad69,S9b969ca8,fees,romanized,Can I pay the fee through UPI?,Can I pay the fee through UPI?,can i pay the fee through upi
+clean,R181255ee,Sdaf9f41a,fees,romanized,mera refund kab tak aayega,mera refund kab tak aayega,mera refund kab tak aayega
+clean,Rec37e64e,Sc7a714ce,fees,romanized,hostel ki fees alag se deni hoti hai kya,hostel ki fees alag se deni hoti hai kya,hostel ki fees alag se deni hoti hai kya
+clean,R05f56411,S64e35bfe,fees,romanized,backlog exam ka form fee kitna hai,backlog exam ka form fee kitna hai,backlog exam ka form fee kitna hai
+clean,Rf5f2084c,Se6907c3f,fees,romanized,Is there any fee waiver for girls?,Is there any fee waiver for girls?,is there any fee waiver for girls
+clean,R535d0585,See79e4f8,fees,devanagari,कुल खर्च कितना आएगा चार साल का,कुल खर्च कितना आएगा चार साल का,कुल खर्च कितना आएगा चार साल का
+clean,R9b9fdca6,S97effc13,fees,romanized,Is GST charged on tuition fees?,Is GST charged on tuition fees?,is gst charged on tuition fees
+clean,R16d92a02,S060a1c51,fees,romanized,bus fee kitni hai,bus fee kitni hai,bus fee kitni hai
+clean,Rfd485e7b,Sd3dd1b55,fees,romanized,admission cancel karne par kitna paisa wapas milega,admission cancel karne par kitna paisa wapas milega,admission cancel karne par kitna paisa wapas milega
+clean,Re68f1018,Sea46a0c4,fees,romanized,fees kitni,fees kitni,fees kitni
+clean,Rce2f53b9,Sb791ddf4,fees,romanized,fees bharne ki date badh gayi?,fees bharne ki date badh gayi?,fees bharne ki date badh gayi
+clean,R54129f09,S5aa9ca53,fees,romanized,fees mein se hostel ka paisa alag kaise dekhu,fees mein se hostel ka paisa alag kaise dekhu,fees mein se hostel ka paisa alag kaise dekhu
+clean,R39529aa5,S179542d6,fees,romanized,fee payment ka deadline miss ho gaya,fee payment ka deadline miss ho gaya,fee payment ka deadline miss ho gaya
+clean,R8478bbdd,S78b3a96e,fees,romanized,Which bank account should I transfer fees to?,Which bank account should I transfer fees to?,which bank account should i transfer fees to
+clean,Rbf1af649,S8d11c75c,fees,romanized,fee deposit slip lost ho gayi,fee deposit slip lost ho gayi,fee deposit slip lost ho gayi
+clean,R41dd1ad8,Sbb7b8c66,fees,romanized,revaluation ke liye paise kitne dene honge,revaluation ke liye paise kitne dene honge,revaluation ke liye paise kitne dene honge
+clean,Rc5eb5950,Sca6845d3,fees,romanized,late fee waiver request kaise karein,late fee waiver request kaise karein,late fee waiver request kaise karein
+clean,R2cd12a64,S7c3fcbdc,fees,romanized,is the fee same for all branches?,is the fee same for all branches?,is the fee same for all branches
+clean,R94924acb,Scb36475b,fees,romanized,fees kam karwani hai kisse milu,fees kam karwani hai kisse milu,fees kam karwani hai kisse milu
+clean,R5c883d50,Sbda6fb0b,fees,devanagari,ऑनलाइन फीस कैसे भरें,ऑनलाइन फीस कैसे भरें,ऑनलाइन फीस कैसे भरें
+clean,R0e4c9202,S64e828c7,fees,devanagari,फीस माफी के लिए क्या करना होगा,फीस माफी के लिए क्या करना होगा,फीस माफी के लिए क्या करना होगा
+clean,Rc73df9e4,Sba1ab3b2,fees,devanagari,पेमेंट हो गया लेकिन रसीद नहीं आई,पेमेंट हो गया लेकिन रसीद नहीं आई,पेमेंट हो गया लेकिन रसीद नहीं आई
+clean,R2251f57c,Se56b8cef,fees,devanagari,मार्कशीट बनवाने का शुल्क कितना है,मार्कशीट बनवाने का शुल्क कितना है,मार्कशीट बनवाने का शुल्क कितना है
+clean,R478c6993,Saaa82c65,fees,devanagari,छूट के बाद कुल फीस कितनी रहेगी,छूट के बाद कुल फीस कितनी रहेगी,छूट के बाद कुल फीस कितनी रहेगी
+clean,Rf1ffbb19,Scd57a9d1,hostel,romanized,hostel mein visitors allowed hain?,hostel mein visitors allowed hain?,hostel mein visitors allowed hain
+clean,R86002491,S6415456b,hostel,romanized,mess mein veg aur non-veg dono milta hai?,mess mein veg aur non-veg dono milta hai?,mess mein veg aur non veg dono milta hai
+clean,R96a19eba,S19e18d77,hostel,romanized,Is there a gym in the hostel?,Is there a gym in the hostel?,is there a gym in the hostel
+clean,R1babdfdb,S70a9ddd3,hostel,romanized,late entry ke liye permission chahiye?,late entry ke liye permission chahiye?,late entry ke liye permission chahiye
+clean,Rcdc37931,Se14d31d9,hostel,romanized,gate band kab hota hai hostel ka,gate band kab hota hai hostel ka,gate band kab hota hai hostel ka
+clean,R5551c834,S70837c91,hostel,romanized,bijli chali jaye to generator hai?,bijli chali jaye to generator hai?,bijli chali jaye to generator hai
+clean,R303bfe72,Scadb4ab0,hostel,romanized,power backup hai kya hostel mein,power backup hai kya hostel mein,power backup hai kya hostel mein
+clean,Rcb143f33,Sf3278ac5,hostel,romanized,hostel mein pani ki problem hai,hostel mein pani ki problem hai,hostel mein pani ki problem hai
+clean,R18047369,S293852a8,hostel,romanized,maintenance request kaise daalein hostel ke liye,maintenance request kaise daalein hostel ke liye,maintenance request kaise daalein hostel ke liye
+clean,R9b82e5b2,S4c56df11,hostel,romanized,room size kitna hota hai,room size kitna hota hai,room size kitna hota hai
+clean,R68f9f086,S5883e647,hostel,romanized,"bed, mattress hostel provide karta hai ya khud laana hai","bed, mattress hostel provide karta hai ya khud laana hai",bed mattress hostel provide karta hai ya khud laana hai
+clean,R15ca7528,S5e373eae,hostel,romanized,hostel ka internet speed kaisa hai,hostel ka internet speed kaisa hai,hostel ka internet speed kaisa hai
+clean,R27b60668,S3fe37a3d,hostel,romanized,walking distance mein hai kya hostel,walking distance mein hai kya hostel,walking distance mein hai kya hostel
+clean,R2ed1bb75,S7d9da4f9,hostel,devanagari,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं
+clean,R27120013,Sd0ab95fd,hostel,romanized,smoking aur drinking hostel mein allowed hai?,smoking aur drinking hostel mein allowed hai?,smoking aur drinking hostel mein allowed hai
+clean,R574a0e1e,Sb06c8e1d,hostel,romanized,hostel mein party ya function ho sakta hai?,hostel mein party ya function ho sakta hai?,hostel mein party ya function ho sakta hai
+clean,Re9de77fe,S5b06429f,hostel,romanized,hostel application form kahan hai,hostel application form kahan hai,hostel application form kahan hai
+clean,Ra28a1b4b,S9b6bcb21,hostel,romanized,hostel ka area kaisa hai,hostel ka area kaisa hai,hostel ka area kaisa hai
+clean,Rafc510b4,S7056ada4,hostel,romanized,accommodation available?,accommodation available?,accommodation available
+clean,Rf861e869,S3a0daf15,hostel,romanized,need a room,need a room,need a room
+clean,R932a29cf,Sd13e1947,hostel,romanized,Rooms mein AC aur non-AC ka option milta hai?,Rooms mein AC aur non-AC ka option milta hai?,rooms mein ac aur non ac ka option milta hai
+clean,R00736c7c,Sae8cc1ca,hostel,devanagari,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल में वाई फाई मिलता है क्या
+clean,R27995cef,Sc3215b89,hostel,devanagari,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खाना कैसा मिलता है
+clean,Rbabc86aa,S8b74f734,hostel,devanagari,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें
+clean,R2d69cd6d,Secb86b85,hostel,devanagari,क्या हॉस्टल में गर्म पानी आता है,क्या हॉस्टल में गर्म पानी आता है,क्या हॉस्टल में गर्म पानी आता है
+clean,R57d4fcf6,S6a788d98,exams,devanagari,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रही है
+clean,Rd42a7e73,S5273f8bc,exams,romanized,admit card kahan se download karein,admit card kahan se download karein,admit card kahan se download karein
+clean,R4e9b0330,S2860c597,exams,devanagari,एडमिट कार्ड में फोटो गलत है,एडमिट कार्ड में फोटो गलत है,एडमिट कार्ड में फोटो गलत है
+clean,R96323bfa,Sb1199165,exams,romanized,Where can I check my result?,Where can I check my result?,where can i check my result
+clean,R2b52a1c3,S7bf8a288,exams,devanagari,रिजल्ट कब घोषित होगा,रिजल्ट कब घोषित होगा,रिजल्ट कब घोषित होगा
+clean,Rd9b4429f,Seb3371f3,exams,romanized,fail hone par kya karna hoga,fail hone par kya karna hoga,fail hone par kya karna hoga
+clean,R7b9386da,Se4b9b995,exams,romanized,CSE 3rd sem ka syllabus,CSE 3rd sem ka syllabus,cse 3rd sem ka syllabus
+clean,R5612a397,S5c561b6f,exams,romanized,paper kitne marks ka hota hai,paper kitne marks ka hota hai,paper kitne marks ka hota hai
+clean,Ra64d62d2,Sfdbcdf25,exams,romanized,viva ki date batao,viva ki date batao,viva ki date batao
+clean,Rbdebcc8e,S6838e7e2,exams,romanized,"two exams on the same day hain, what to do","two exams on the same day hain, what to do",two exams on the same day hain what to do
+clean,Rceedc076,S025752e6,exams,romanized,convocation kab hoga,convocation kab hoga,convocation kab hoga
+clean,R435ca09b,S1b93b836,exams,romanized,result mein galti hai marks kam dikh rahe hain,result mein galti hai marks kam dikh rahe hain,result mein galti hai marks kam dikh rahe hain
+clean,Re509e850,S5a6efc9b,exams,romanized,result pe objection kaise daalein,result pe objection kaise daalein,result pe objection kaise daalein
+clean,Rf41f57c9,S9d148fb3,exams,romanized,aaj ka exam postpone ho gaya?,aaj ka exam postpone ho gaya?,aaj ka exam postpone ho gaya
+clean,Re668d28f,S2fea02e1,exams,romanized,ID card nahi hai exam ke liye to?,ID card nahi hai exam ke liye to?,id card nahi hai exam ke liye to
+clean,R9388e02a,S86fde2c2,exams,romanized,exam in Hindi medium allowed hai?,exam in Hindi medium allowed hai?,exam in hindi medium allowed hai
+clean,R5bb5de9b,S5d36bc06,exams,romanized,detained ho gaya to kya hota hai,detained ho gaya to kya hota hai,detained ho gaya to kya hota hai
+clean,Rfbf3201e,S8bc89139,exams,romanized,ATKT jaisa kuch hai kya,ATKT jaisa kuch hai kya,atkt jaisa kuch hai kya
+clean,Rd83228b3,S48ed596b,exams,romanized,seminar presentation marks mein count hota hai?,seminar presentation marks mein count hota hai?,seminar presentation marks mein count hota hai
+clean,Rb839c9c5,S835ac827,exams,romanized,paper ke baare mein puchna tha,paper ke baare mein puchna tha,paper ke baare mein puchna tha
+clean,Rb8a8fd23,S18db9b91,exams,romanized,result?,result?,result
+clean,Rd9f61f52,S72775ca6,exams,romanized,"exam fee jama kar di, ab admit card kab milega","exam fee jama kar di, ab admit card kab milega",exam fee jama kar di ab admit card kab milega
+clean,R11b2b3b8,S290006cd,exams,devanagari,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा केंद्र कहाँ बनाया गया है
+clean,Rb5da8884,S46ed1f6c,exams,devanagari,मार्कशीट में नाम गलत छपा है,मार्कशीट में नाम गलत छपा है,मार्कशीट में नाम गलत छपा है
+clean,Rf6fe1656,S045e86ef,exams,devanagari,परीक्षा में नकल करने पर क्या सजा मिलती है,परीक्षा में नकल करने पर क्या सजा मिलती है,परीक्षा में नकल करने पर क्या सजा मिलती है
+clean,Rfa5f6137,S3f9d7656,placement,romanized,placement percentage kya hai,placement percentage kya hai,placement percentage kya hai
+clean,R80b790cf,S0788f02f,placement,romanized,placement officer kaun hai,placement officer kaun hai,placement officer kaun hai
+clean,Rbedfa824,S8f7e1a55,placement,devanagari,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा
+clean,R327d0fa3,S5e34d846,placement,romanized,active backlog ke saath company mein apply kar sakte hain,active backlog ke saath company mein apply kar sakte hain,active backlog ke saath company mein apply kar sakte hain
+clean,Rb75963c8,S4e28caa5,placement,romanized,placement training kab se shuru hoti hai,placement training kab se shuru hoti hai,placement training kab se shuru hoti hai
+clean,Radc9ffeb,S490f378d,placement,romanized,internship kab karni hoti hai,internship kab karni hoti hai,internship kab karni hoti hai
+clean,R99a22dda,S2bfd4914,placement,romanized,selection ke baad company wapas le sakti hai?,selection ke baad company wapas le sakti hai?,selection ke baad company wapas le sakti hai
+clean,R9ac6d07a,S545e17c2,placement,romanized,joining date company deti hai ya college,joining date company deti hai ya college,joining date company deti hai ya college
+clean,R38e43d2d,S8b86ef3b,placement,romanized,next campus drive kab hogi,next campus drive kab hogi,next campus drive kab hogi
+clean,Ra2efc336,S4ef325c4,placement,devanagari,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा
+clean,Rf44d5359,S91cffaf3,placement,romanized,placement portal pe password reset,placement portal pe password reset,placement portal pe password reset
+clean,Re0c7b1fd,Sa3d7318e,placement,romanized,higher studies ke liye guidance milti hai kya,higher studies ke liye guidance milti hai kya,higher studies ke liye guidance milti hai kya
+clean,R9eabf0d0,S74e15800,placement,romanized,dress code interview ke time,dress code interview ke time,dress code interview ke time
+clean,Ra9750d63,S81a57d1e,placement,romanized,placement mein relocation ka option?,placement mein relocation ka option?,placement mein relocation ka option
+clean,R25404abf,S4858055c,placement,romanized,placement ke liye kya skills seekhni chahiye,placement ke liye kya skills seekhni chahiye,placement ke liye kya skills seekhni chahiye
+clean,R92f18476,Se36c5dd3,placement,romanized,certifications se placement mein help milti hai?,certifications se placement mein help milti hai?,certifications se placement mein help milti hai
+clean,R3c9f8c4c,S5a8b4c80,placement,romanized,placement details,placement details,placement details
+clean,R306f66c8,S64e3566b,placement,devanagari,नौकरी,नौकरी,नौकरी
+clean,Raa24e876,S0a0497d0,placement,romanized,placement cell ka time,placement cell ka time,placement cell ka time
+clean,R2ef1abfc,Sed65562b,placement,romanized,cover letter ki zaroorat hai?,cover letter ki zaroorat hai?,cover letter ki zaroorat hai
+clean,Rc672e704,S124769a5,placement,devanagari,एक छात्र को कितने ऑफर मिल सकते हैं,एक छात्र को कितने ऑफर मिल सकते हैं,एक छात्र को कितने ऑफर मिल सकते हैं
+clean,R46056176,S04671c34,placement,devanagari,फ्रेशर की सैलरी कितनी होती है,फ्रेशर की सैलरी कितनी होती है,फ्रेशर की सैलरी कितनी होती है
+clean,Rc2005a1a,Sd4bee1f3,scholarships,devanagari,एससी एसटी छात्रों के लिए छात्रवृत्ति,एससी एसटी छात्रों के लिए छात्रवृत्ति,एससी एसटी छात्रों के लिए छात्रवृत्ति
+clean,R69bd1834,Sdbef9fcc,scholarships,romanized,minority scholarship ke liye eligibility,minority scholarship ke liye eligibility,minority scholarship ke liye eligibility
+clean,Rc50d7c0d,Sce4acc77,scholarships,romanized,girls ke liye koi scholarship hai,girls ke liye koi scholarship hai,girls ke liye koi scholarship hai
+clean,Ra07074e2,S8d371681,scholarships,romanized,scholarship portal login nahi ho raha,scholarship portal login nahi ho raha,scholarship portal login nahi ho raha
+clean,R604e41bb,S9cd94433,scholarships,romanized,income limit kitni hai scholarship ke liye,income limit kitni hai scholarship ke liye,income limit kitni hai scholarship ke liye
+clean,Rda971682,S28781959,scholarships,romanized,scholarship kitne saal tak milti hai,scholarship kitne saal tak milti hai,scholarship kitne saal tak milti hai
+clean,R40c4d82e,S9e566e59,scholarships,romanized,scholarship status kaise check karein,scholarship status kaise check karein,scholarship status kaise check karein
+clean,R05f43b18,Sc5bf335a,scholarships,romanized,scholarship disbursement kab hoga,scholarship disbursement kab hoga,scholarship disbursement kab hoga
+clean,R3a40f98b,S663b9d2b,scholarships,romanized,scholarship paisa account mein nahi aaya,scholarship paisa account mein nahi aaya,scholarship paisa account mein nahi aaya
+clean,R477d3d15,Sf2389d0f,scholarships,romanized,scholarship ki rashi kitni hai,scholarship ki rashi kitni hai,scholarship ki rashi kitni hai
+clean,Rbba76549,S913a9918,scholarships,romanized,scholarship ka paisa college ko jata hai ya mere account mein,scholarship ka paisa college ko jata hai ya mere account mein,scholarship ka paisa college ko jata hai ya mere account mein
+clean,R496f6d5d,S7040ba4b,scholarships,romanized,UGC NET fellowship ke liye college ki taraf se help,UGC NET fellowship ke liye college ki taraf se help,ugc net fellowship ke liye college ki taraf se help
+clean,Rc2f3d014,S596b3cf3,scholarships,romanized,college scholarship ke liye alag form hai?,college scholarship ke liye alag form hai?,college scholarship ke liye alag form hai
+clean,R2c657204,Sbaa7af00,scholarships,romanized,12th mein 90 percent aaye to scholarship?,12th mein 90 percent aaye to scholarship?,12th mein num percent aaye to scholarship
+clean,Ra1da3033,S2f40522a,scholarships,romanized,CGPA gir gaya to scholarship band ho jayegi?,CGPA gir gaya to scholarship band ho jayegi?,cgpa gir gaya to scholarship band ho jayegi
+clean,R42e9ef62,Scdbb2a97,scholarships,romanized,loan ka form kahan bharein,loan ka form kahan bharein,loan ka form kahan bharein
+clean,R2c12dbe0,S3aa7a18f,scholarships,romanized,construction worker ke bachchon ke liye yojana,construction worker ke bachchon ke liye yojana,construction worker ke bachchon ke liye yojana
+clean,R7dc0bbcb,Se03457c3,scholarships,romanized,scholarship verification kab hota hai,scholarship verification kab hota hai,scholarship verification kab hota hai
+clean,R9d15adff,S4b90926a,scholarships,devanagari,छात्रवृत्ति,छात्रवृत्ति,छात्रवृत्ति
+clean,Rec5d73f2,S24d02030,scholarships,devanagari,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए
+clean,R38a994f7,S91baf46f,scholarships,devanagari,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरशिप की अंतिम तारीख क्या है
+clean,R50a230af,Sae9e5518,scholarships,devanagari,खिलाड़ियों के लिए छात्रवृत्ति,खिलाड़ियों के लिए छात्रवृत्ति,खिलाड़ियों के लिए छात्रवृत्ति
+clean,R5e2ac190,S585f73ef,scholarships,devanagari,राज्य सरकार की छात्रवृत्ति योजना,राज्य सरकार की छात्रवृत्ति योजना,राज्य सरकार की छात्रवृत्ति योजना
+clean,Rb609dfec,Sd05717df,scholarships,devanagari,नई स्कॉलरशिप योजना की जानकारी,नई स्कॉलरशिप योजना की जानकारी,नई स्कॉलरशिप योजना की जानकारी
+clean,Redc2fb0f,Se7f652e3,out_of_scope,devanagari,आज का मौसम कैसा है,आज का मौसम कैसा है,आज का मौसम कैसा है
+clean,R1b0f3af9,S570805f9,out_of_scope,devanagari,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कौन हैं
+clean,R68181b0f,S994dca16,out_of_scope,devanagari,मुझे कुछ पूछना है,मुझे कुछ पूछना है,मुझे कुछ पूछना है
+clean,R177edbdb,S076e7ef3,out_of_scope,devanagari,जानकारी चाहिए,जानकारी चाहिए,जानकारी चाहिए
+clean,R3643a01d,S43c8404f,out_of_scope,devanagari,हैलो,हैलो,हैलो
+clean,Ra72c5add,S98c67597,out_of_scope,devanagari,खेल का मैदान कहाँ है,खेल का मैदान कहाँ है,खेल का मैदान कहाँ है
+clean,R452ff0b9,Sc0bac34b,out_of_scope,devanagari,सुनिए,सुनिए,सुनिए
+clean,Rf5cf5de0,S0997ae65,out_of_scope,romanized,hello bhai,hello bhai,hello bhai
+clean,Ra4de57ac,S79fe516d,out_of_scope,romanized,kya tum thak gaye,kya tum thak gaye,kya tum thak gaye
+clean,R1042f2f2,S994e22c6,out_of_scope,romanized,bus pass kaise banta hai,bus pass kaise banta hai,bus pass kaise banta hai
+clean,R61ba5b61,S5dfedbcd,out_of_scope,romanized,college ki bus ka route,college ki bus ka route,college ki bus ka route
+clean,R372ab5cb,S9268f1de,out_of_scope,romanized,campus mein doctor kab baithte hain,campus mein doctor kab baithte hain,campus mein doctor kab baithte hain
+clean,R5e369c24,S2e610f0e,out_of_scope,romanized,stationery ki shop hai kya,stationery ki shop hai kya,stationery ki shop hai kya
+clean,Rbc6376d7,Sac19d15b,out_of_scope,romanized,parking ki suvidha hai kya,parking ki suvidha hai kya,parking ki suvidha hai kya
+clean,R3fbda1ba,S87aa4250,out_of_scope,romanized,college ki website kya hai,college ki website kya hai,college ki website kya hai
+clean,R30b4c1e1,S78b1f50f,out_of_scope,romanized,canteen ka timing,canteen ka timing,canteen ka timing
+clean,Rea7d7a36,S77450dec,out_of_scope,romanized,sensex kitna hai,sensex kitna hai,sensex kitna hai
+clean,R1180d2d2,Se83360c0,out_of_scope,romanized,mere girlfriend se jhagda ho gaya,mere girlfriend se jhagda ho gaya,mere girlfriend se jhagda ho gaya
+clean,Re71b0501,S2a0b4fa6,out_of_scope,romanized,Delhi ka mausam,Delhi ka mausam,delhi ka mausam
+clean,Re65b4ea2,Sae5b234d,out_of_scope,romanized,ye kya hai,ye kya hai,ye kya hai
+clean,R68cc66ba,S6eead187,out_of_scope,romanized,haan,haan,haan
+clean,Rc25f7662,S4f1af42d,out_of_scope,romanized,urgent hai,urgent hai,urgent hai
+clean,R60ffdd35,S21e2ddd6,out_of_scope,romanized,info,info,info
+typos_mild_20pct,R63c328d0,S9530cc33,admission,devanagari,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,बी.टेक में एडमिशन के लिए क्या योग्यता ाचहिए,बी टेक में एडमिशन के लिए क्या योग्यता ाचहिए
+typos_mild_20pct,R33f4a2c4,S9ebd6eb7,admission,romanized,NRI quota hai kya,NRI quota hwi kya,nri quota hwi kya
+typos_mild_20pct,R429bcf83,Saa73c18d,admission,romanized,M.Tech admission ke liye GATE zaroori hai kya,M.Tech admission ke liye GATE zaroori haj kya,mtech admission ke liye gate zaroori haj kya
+typos_mild_20pct,R8aa4933a,Sc0b95162,admission,romanized,original documents verification kab hoga,original documents verification kab ohga,original documents verification kab ohga
+typos_mild_20pct,R4131cab9,S462f3f97,admission,romanized,mid session admission possible hai kya,mdi dession admission possible hai kya,mdi dession admission possible hai kya
+typos_mild_20pct,Rfb36f86c,Sebb343dd,admission,romanized,Do you accept direct admission under management quota?,Do you accept direct admission under management quota?,do you accept direct admission under management quota
+typos_mild_20pct,R73d851b9,Se3d5825f,admission,romanized,admission test ka syllabus kya hai,admission test ka syllabus kya hai,admission test ka syllabus kya hai
+typos_mild_20pct,R7b502e54,S0d54772a,admission,romanized,"hum dusre state se hain, domicile ka kya hoga","hum dusre state se hain, domicile ka kya hoga",hum dusre state se hain domicile ka kya hoga
+typos_mild_20pct,R6e1c6cd9,Se17c5c02,admission,romanized,How many rounds of counselling are there?,How many rounds of counselling are there?,how many rounds of counselling are there
+typos_mild_20pct,R441381bb,Sfde0e1c8,admission,romanized,bhai admission lena hai kya karna padega,bhai admission lena hai kya karna padega,bhai admission lena hai kya karna padega
+typos_mild_20pct,R37b1e34d,Sadcb8295,admission,romanized,Which entrance exam is accepted for M.Sc?,Whidh entrance exam is accepted for M.S?,whidh entrance exam is accepted for m s
+typos_mild_20pct,Re364914e,Se19fc58f,admission,romanized,admission ke liye bank account chahiye?,admission ke liye bank account chahiye?,admission ke liye bank account chahiye
+typos_mild_20pct,Rde2d4235,S38cbbc6b,admission,romanized,admission session 2027-28 ka prospectus kahan milega,admlssion session 2027-28 ka prospectus kahan milega,admlssion session num num ka prospectus kahan milega
+typos_mild_20pct,Rf4dda2c7,See619e71,admission,romanized,parents ka income proof zaroori hai admission mein?,parents ka income proof zaroori hai admission mein?,parents ka income proof zaroori hai admission mein
+typos_mild_20pct,Rb778e0e2,S0a7c0a08,admission,romanized,courses ki list bhej do,courses ki list bhej do,courses ki list bhej do
+typos_mild_20pct,R6af57b93,S6630eda0,admission,romanized,sports quota se admission kaise milega,sports uqota se adkission kaise milega,sports uqota se adkission kaise milega
+typos_mild_20pct,R24ddc8c1,S6ab4cc79,admission,devanagari,कोई डिप्लोमा कोर्स भी है क्या,कोई डिप्लोमा कोर्स भी है क्या,कोई डिप्लोमा कोर्स भी है क्या
+typos_mild_20pct,Rd9dd20fa,S035c13b3,admission,romanized,BTech lateral entry ki seats,Bech laterao entry ki seats,bech laterao entry ki seats
+typos_mild_20pct,Rc671ad59,S739abb74,admission,devanagari,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्या एडमिशन के लिए इंटरव्यू देना होगा
+typos_mild_20pct,R96bdd2ec,Sf7bf4e36,admission,romanized,documents ki photocopy kitni lagegi,documents ki photocopy kitni lagegi,documents ki photocopy kitni lagegi
+typos_mild_20pct,R7b0d32ca,S1a54d189,admission,devanagari,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्या मुझे प्रवेश परीक्षा से छूट मिेगी,क्या मुझे प्रवेश परीक्षा से छूट मिेगी
+typos_mild_20pct,R27b9b942,S19b99a07,admission,romanized,Do you offer integrated BTech-MTech?,Do you offer integrated BTech-MTech?,do you offer integrated btech mtech
+typos_mild_20pct,R47131cca,Scdfb6f55,admission,devanagari,"एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें","एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें",एडमिशन फॉर्म में गलती हो गई कैसे सुधारें
+typos_mild_20pct,R4bbc343f,S7eaa2fff,admission,devanagari,एडमिशन लेटर कब मिलेगा,एडमिशन लेरट कब मिलेगा,एडमिशन लेरट कब मिलेगा
+typos_mild_20pct,R8d7a823d,S30436792,fees,romanized,BTech ki fees kitni hai,BTech ki fees jitni hai,btech ki fees jitni hai
+typos_mild_20pct,R2fecad69,S9b969ca8,fees,romanized,Can I pay the fee through UPI?,Cna I pay the fee through UPI?,cna i pay the fee through upi
+typos_mild_20pct,R181255ee,Sdaf9f41a,fees,romanized,mera refund kab tak aayega,mera reund kab tak aaega,mera reund kab tak aaega
+typos_mild_20pct,Rec37e64e,Sc7a714ce,fees,romanized,hostel ki fees alag se deni hoti hai kya,hostel ki fees alag se edni hoti hai kya,hostel ki fees alag se edni hoti hai kya
+typos_mild_20pct,R05f56411,S64e35bfe,fees,romanized,backlog exam ka form fee kitna hai,backlog exam ka form fee kitan hai,backlog exam ka form fee kitan hai
+typos_mild_20pct,Rf5f2084c,Se6907c3f,fees,romanized,Is there any fee waiver for girls?,Is there any fee waiver for gilrs?,is there any fee waiver for gilrs
+typos_mild_20pct,R535d0585,See79e4f8,fees,devanagari,कुल खर्च कितना आएगा चार साल का,कुल खर्च कितना आएगा चार साल का,कुल खर्च कितना आएगा चार साल का
+typos_mild_20pct,R9b9fdca6,S97effc13,fees,romanized,Is GST charged on tuition fees?,Is FST charged on tuition efes?,is fst charged on tuition efes
+typos_mild_20pct,R16d92a02,S060a1c51,fees,romanized,bus fee kitni hai,bus efe kitni hai,bus efe kitni hai
+typos_mild_20pct,Rfd485e7b,Sd3dd1b55,fees,romanized,admission cancel karne par kitna paisa wapas milega,admission cancel karne par kitna paisa wapas milega,admission cancel karne par kitna paisa wapas milega
+typos_mild_20pct,Re68f1018,Sea46a0c4,fees,romanized,fees kitni,fees kitni,fees kitni
+typos_mild_20pct,Rce2f53b9,Sb791ddf4,fees,romanized,fees bharne ki date badh gayi?,fees bhaene ki adte abdh gayi?,fees bhaene ki adte abdh gayi
+typos_mild_20pct,R54129f09,S5aa9ca53,fees,romanized,fees mein se hostel ka paisa alag kaise dekhu,fees mein se hostfl ka pais alag kaise dekhu,fees mein se hostfl ka pais alag kaise dekhu
+typos_mild_20pct,R39529aa5,S179542d6,fees,romanized,fee payment ka deadline miss ho gaya,fee payment ka deadline miss ho gaya,fee payment ka deadline miss ho gaya
+typos_mild_20pct,R8478bbdd,S78b3a96e,fees,romanized,Which bank account should I transfer fees to?,Which bank account should I trnsfer fees to?,which bank account should i trnsfer fees to
+typos_mild_20pct,Rbf1af649,S8d11c75c,fees,romanized,fee deposit slip lost ho gayi,fee deposit slip lost ho gayi,fee deposit slip lost ho gayi
+typos_mild_20pct,R41dd1ad8,Sbb7b8c66,fees,romanized,revaluation ke liye paise kitne dene honge,revaluation ke liye paise kitne dene honge,revaluation ke liye paise kitne dene honge
+typos_mild_20pct,Rc5eb5950,Sca6845d3,fees,romanized,late fee waiver request kaise karein,late fee waiver rquest akise karein,late fee waiver rquest akise karein
+typos_mild_20pct,R2cd12a64,S7c3fcbdc,fees,romanized,is the fee same for all branches?,is the fee same fot all brajches?,is the fee same fot all brajches
+typos_mild_20pct,R94924acb,Scb36475b,fees,romanized,fees kam karwani hai kisse milu,fees kam karwani hai iksse milu,fees kam karwani hai iksse milu
+typos_mild_20pct,R5c883d50,Sbda6fb0b,fees,devanagari,ऑनलाइन फीस कैसे भरें,ऑनलाइन फीस कैसे भरें,ऑनलाइन फीस कैसे भरें
+typos_mild_20pct,R0e4c9202,S64e828c7,fees,devanagari,फीस माफी के लिए क्या करना होगा,फीस माफी के लिए क्या करना होगा,फीस माफी के लिए क्या करना होगा
+typos_mild_20pct,Rc73df9e4,Sba1ab3b2,fees,devanagari,पेमेंट हो गया लेकिन रसीद नहीं आई,ेमेंट हो गया लेकिन रसीद नहीं आई,ेमेंट हो गया लेकिन रसीद नहीं आई
+typos_mild_20pct,R2251f57c,Se56b8cef,fees,devanagari,मार्कशीट बनवाने का शुल्क कितना है,मार्कशीट नबवाने का शुल्क कितना है,मार्कशीट नबवाने का शुल्क कितना है
+typos_mild_20pct,R478c6993,Saaa82c65,fees,devanagari,छूट के बाद कुल फीस कितनी रहेगी,छूट के बाद कुल फीस कितनी रहेगी,छूट के बाद कुल फीस कितनी रहेगी
+typos_mild_20pct,Rf1ffbb19,Scd57a9d1,hostel,romanized,hostel mein visitors allowed hain?,hostel mein visitors alolwed hain?,hostel mein visitors alolwed hain
+typos_mild_20pct,R86002491,S6415456b,hostel,romanized,mess mein veg aur non-veg dono milta hai?,mess mrin veg ayr non-veg dono milta hai?,mess mrin veg ayr non veg dono milta hai
+typos_mild_20pct,R96a19eba,S19e18d77,hostel,romanized,Is there a gym in the hostel?,Is there a gym in the hostel?,is there a gym in the hostel
+typos_mild_20pct,R1babdfdb,S70a9ddd3,hostel,romanized,late entry ke liye permission chahiye?,late entry ke iye permission chahiye?,late entry ke iye permission chahiye
+typos_mild_20pct,Rcdc37931,Se14d31d9,hostel,romanized,gate band kab hota hai hostel ka,gate band kab hota hai hostel ka,gate band kab hota hai hostel ka
+typos_mild_20pct,R5551c834,S70837c91,hostel,romanized,bijli chali jaye to generator hai?,bijli chali jyae to generator hai?,bijli chali jyae to generator hai
+typos_mild_20pct,R303bfe72,Scadb4ab0,hostel,romanized,power backup hai kya hostel mein,power backup hai kya hostep mein,power backup hai kya hostep mein
+typos_mild_20pct,Rcb143f33,Sf3278ac5,hostel,romanized,hostel mein pani ki problem hai,hostel mein apni ki problem hai,hostel mein apni ki problem hai
+typos_mild_20pct,R18047369,S293852a8,hostel,romanized,maintenance request kaise daalein hostel ke liye,aintenance request kaise daalen hostel ke liey,aintenance request kaise daalen hostel ke liey
+typos_mild_20pct,R9b82e5b2,S4c56df11,hostel,romanized,room size kitna hota hai,rooj size kitna hota hak,rooj size kitna hota hak
+typos_mild_20pct,R68f9f086,S5883e647,hostel,romanized,"bed, mattress hostel provide karta hai ya khud laana hai","bed, mattress hostel provide karta hai ya khud laana hai",bed mattress hostel provide karta hai ya khud laana hai
+typos_mild_20pct,R15ca7528,S5e373eae,hostel,romanized,hostel ka internet speed kaisa hai,hostel ka internet speed kaisa hwi,hostel ka internet speed kaisa hwi
+typos_mild_20pct,R27b60668,S3fe37a3d,hostel,romanized,walking distance mein hai kya hostel,walking distance mein nai kya hosetl,walking distance mein nai kya hosetl
+typos_mild_20pct,R2ed1bb75,S7d9da4f9,hostel,devanagari,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं
+typos_mild_20pct,R27120013,Sd0ab95fd,hostel,romanized,smoking aur drinking hostel mein allowed hai?,smoking auf drinking hostel mein allowd hai?,smoking auf drinking hostel mein allowd hai
+typos_mild_20pct,R574a0e1e,Sb06c8e1d,hostel,romanized,hostel mein party ya function ho sakta hai?,ohstel mein party ya functon ho sakta hai?,ohstel mein party ya functon ho sakta hai
+typos_mild_20pct,Re9de77fe,S5b06429f,hostel,romanized,hostel application form kahan hai,hosfel application form kaha hai,hosfel application form kaha hai
+typos_mild_20pct,Ra28a1b4b,S9b6bcb21,hostel,romanized,hostel ka area kaisa hai,hostel ka area kaisa hai,hostel ka area kaisa hai
+typos_mild_20pct,Rafc510b4,S7056ada4,hostel,romanized,accommodation available?,accommodation avaklable?,accommodation avaklable
+typos_mild_20pct,Rf861e869,S3a0daf15,hostel,romanized,need a room,need a room,need a room
+typos_mild_20pct,R932a29cf,Sd13e1947,hostel,romanized,Rooms mein AC aur non-AC ka option milta hai?,Rooms mein AC auf non-A ka option milta hai?,rooms mein ac auf non a ka option milta hai
+typos_mild_20pct,R00736c7c,Sae8cc1ca,hostel,devanagari,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल में वाई-ाफई मिलता है क्या,हॉस्टल में वाई ाफई मिलता है क्या
+typos_mild_20pct,R27995cef,Sc3215b89,hostel,devanagari,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खाना कैसा मिलता है
+typos_mild_20pct,Rbabc86aa,S8b74f734,hostel,devanagari,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें
+typos_mild_20pct,R2d69cd6d,Secb86b85,hostel,devanagari,क्या हॉस्टल में गर्म पानी आता है,क्या हॉस्टल में गर्म पानी आता है,क्या हॉस्टल में गर्म पानी आता है
+typos_mild_20pct,R57d4fcf6,S6a788d98,exams,devanagari,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रही है
+typos_mild_20pct,Rd42a7e73,S5273f8bc,exams,romanized,admit card kahan se download karein,admit card kaha se download karein,admit card kaha se download karein
+typos_mild_20pct,R4e9b0330,S2860c597,exams,devanagari,एडमिट कार्ड में फोटो गलत है,एडमिट कार्ड में फोटो गलत है,एडमिट कार्ड में फोटो गलत है
+typos_mild_20pct,R96323bfa,Sb1199165,exams,romanized,Where can I check my result?,Where can I check my resut?,where can i check my resut
+typos_mild_20pct,R2b52a1c3,S7bf8a288,exams,devanagari,रिजल्ट कब घोषित होगा,रिजल्ट कब घोषित होगा,रिजल्ट कब घोषित होगा
+typos_mild_20pct,Rd9b4429f,Seb3371f3,exams,romanized,fail hone par kya karna hoga,fail hone par kya kanra boga,fail hone par kya kanra boga
+typos_mild_20pct,R7b9386da,Se4b9b995,exams,romanized,CSE 3rd sem ka syllabus,XSE 3rd sem ka syllabus,xse 3rd sem ka syllabus
+typos_mild_20pct,R5612a397,S5c561b6f,exams,romanized,paper kitne marks ka hota hai,paper kitne mark ka hota hai,paper kitne mark ka hota hai
+typos_mild_20pct,Ra64d62d2,Sfdbcdf25,exams,romanized,viva ki date batao,viva ki date btaao,viva ki date btaao
+typos_mild_20pct,Rbdebcc8e,S6838e7e2,exams,romanized,"two exams on the same day hain, what to do","two exams on the samd day ain, what to do",two exams on the samd day ain what to do
+typos_mild_20pct,Rceedc076,S025752e6,exams,romanized,convocation kab hoga,convocation kab hoga,convocation kab hoga
+typos_mild_20pct,R435ca09b,S1b93b836,exams,romanized,result mein galti hai marks kam dikh rahe hain,result mein galti hai marks kam dikh raeh hzin,result mein galti hai marks kam dikh raeh hzin
+typos_mild_20pct,Re509e850,S5a6efc9b,exams,romanized,result pe objection kaise daalein,result pe objection kiase daalein,result pe objection kiase daalein
+typos_mild_20pct,Rf41f57c9,S9d148fb3,exams,romanized,aaj ka exam postpone ho gaya?,aaj ka exam postpone ho gaya?,aaj ka exam postpone ho gaya
+typos_mild_20pct,Re668d28f,S2fea02e1,exams,romanized,ID card nahi hai exam ke liye to?,ID acrd nahi hai exam ke lyie to?,id acrd nahi hai exam ke lyie to
+typos_mild_20pct,R9388e02a,S86fde2c2,exams,romanized,exam in Hindi medium allowed hai?,exm in Hindi medimu allowed hai?,exm in hindi medimu allowed hai
+typos_mild_20pct,R5bb5de9b,S5d36bc06,exams,romanized,detained ho gaya to kya hota hai,detained ho gaya to kys hota hai,detained ho gaya to kys hota hai
+typos_mild_20pct,Rfbf3201e,S8bc89139,exams,romanized,ATKT jaisa kuch hai kya,ATKT jaisa ukch jai kya,atkt jaisa ukch jai kya
+typos_mild_20pct,Rd83228b3,S48ed596b,exams,romanized,seminar presentation marks mein count hota hai?,deminar presentation marks mein count hota ahi?,deminar presentation marks mein count hota ahi
+typos_mild_20pct,Rb839c9c5,S835ac827,exams,romanized,paper ke baare mein puchna tha,paper ke baare mein puchna tha,paper ke baare mein puchna tha
+typos_mild_20pct,Rb8a8fd23,S18db9b91,exams,romanized,result?,result?,result
+typos_mild_20pct,Rd9f61f52,S72775ca6,exams,romanized,"exam fee jama kar di, ab admit card kab milega","exam fee jamq kar di, ab admit czrd kab milega",exam fee jamq kar di ab admit czrd kab milega
+typos_mild_20pct,R11b2b3b8,S290006cd,exams,devanagari,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा केंद्र कहाँ बनाया गया है
+typos_mild_20pct,Rb5da8884,S46ed1f6c,exams,devanagari,मार्कशीट में नाम गलत छपा है,मार्कशीट में नाम गलत छपा है,मार्कशीट में नाम गलत छपा है
+typos_mild_20pct,Rf6fe1656,S045e86ef,exams,devanagari,परीक्षा में नकल करने पर क्या सजा मिलती है,परीक्षा में नकल करने पर क्या सजा मिलती है,परीक्षा में नकल करने पर क्या सजा मिलती है
+typos_mild_20pct,Rfa5f6137,S3f9d7656,placement,romanized,placement percentage kya hai,placement percentage kya hai,placement percentage kya hai
+typos_mild_20pct,R80b790cf,S0788f02f,placement,romanized,placement officer kaun hai,placement officer kaun hai,placement officer kaun hai
+typos_mild_20pct,Rbedfa824,S8f7e1a55,placement,devanagari,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा
+typos_mild_20pct,R327d0fa3,S5e34d846,placement,romanized,active backlog ke saath company mein apply kar sakte hain,active backlog ke sath company mein aply kaf sakte hain,active backlog ke sath company mein aply kaf sakte hain
+typos_mild_20pct,Rb75963c8,S4e28caa5,placement,romanized,placement training kab se shuru hoti hai,lacement training kab se shuru hoti hai,lacement training kab se shuru hoti hai
+typos_mild_20pct,Radc9ffeb,S490f378d,placement,romanized,internship kab karni hoti hai,internship kba karni hoti hai,internship kba karni hoti hai
+typos_mild_20pct,R99a22dda,S2bfd4914,placement,romanized,selection ke baad company wapas le sakti hai?,selection ke baad company wapas le sakt hai?,selection ke baad company wapas le sakt hai
+typos_mild_20pct,R9ac6d07a,S545e17c2,placement,romanized,joining date company deti hai ya college,joining dat company deti hai ya college,joining dat company deti hai ya college
+typos_mild_20pct,R38e43d2d,S8b86ef3b,placement,romanized,next campus drive kab hogi,next campus drive kab hogi,next campus drive kab hogi
+typos_mild_20pct,Ra2efc336,S4ef325c4,placement,devanagari,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा
+typos_mild_20pct,Rf44d5359,S91cffaf3,placement,romanized,placement portal pe password reset,placement portal pe password reset,placement portal pe password reset
+typos_mild_20pct,Re0c7b1fd,Sa3d7318e,placement,romanized,higher studies ke liye guidance milti hai kya,higher studies ke liye guidance milti hai kya,higher studies ke liye guidance milti hai kya
+typos_mild_20pct,R9eabf0d0,S74e15800,placement,romanized,dress code interview ke time,dress code interview ke time,dress code interview ke time
+typos_mild_20pct,Ra9750d63,S81a57d1e,placement,romanized,placement mein relocation ka option?,placement mein relocatino ka option?,placement mein relocatino ka option
+typos_mild_20pct,R25404abf,S4858055c,placement,romanized,placement ke liye kya skills seekhni chahiye,placement ke liye kya skills seekhin hahiye,placement ke liye kya skills seekhin hahiye
+typos_mild_20pct,R92f18476,Se36c5dd3,placement,romanized,certifications se placement mein help milti hai?,certifications se placement mein help mili hai?,certifications se placement mein help mili hai
+typos_mild_20pct,R3c9f8c4c,S5a8b4c80,placement,romanized,placement details,placement details,placement details
+typos_mild_20pct,R306f66c8,S64e3566b,placement,devanagari,नौकरी,ौनकरी,ौनकरी
+typos_mild_20pct,Raa24e876,S0a0497d0,placement,romanized,placement cell ka time,placement clel ka time,placement clel ka time
+typos_mild_20pct,R2ef1abfc,Sed65562b,placement,romanized,cover letter ki zaroorat hai?,cover letter ki zaroorat hai?,cover letter ki zaroorat hai
+typos_mild_20pct,Rc672e704,S124769a5,placement,devanagari,एक छात्र को कितने ऑफर मिल सकते हैं,एक छात्र को कितने ऑफर मिल सकते हैं,एक छात्र को कितने ऑफर मिल सकते हैं
+typos_mild_20pct,R46056176,S04671c34,placement,devanagari,फ्रेशर की सैलरी कितनी होती है,फ्रेशर की सैलरी कितनी होती है,फ्रेशर की सैलरी कितनी होती है
+typos_mild_20pct,Rc2005a1a,Sd4bee1f3,scholarships,devanagari,एससी एसटी छात्रों के लिए छात्रवृत्ति,एससी एसटी छात्रों के लिए छात्रवृत्ति,एससी एसटी छात्रों के लिए छात्रवृत्ति
+typos_mild_20pct,R69bd1834,Sdbef9fcc,scholarships,romanized,minority scholarship ke liye eligibility,minrity scholarship ke liye eligibikity,minrity scholarship ke liye eligibikity
+typos_mild_20pct,Rc50d7c0d,Sce4acc77,scholarships,romanized,girls ke liye koi scholarship hai,girls ke liye koi scholarship hai,girls ke liye koi scholarship hai
+typos_mild_20pct,Ra07074e2,S8d371681,scholarships,romanized,scholarship portal login nahi ho raha,scholarshpi portl login nahi ho raha,scholarshpi portl login nahi ho raha
+typos_mild_20pct,R604e41bb,S9cd94433,scholarships,romanized,income limit kitni hai scholarship ke liye,income imit kitni hai scholarship ke liye,income imit kitni hai scholarship ke liye
+typos_mild_20pct,Rda971682,S28781959,scholarships,romanized,scholarship kitne saal tak milti hai,acholarship kitne aal tak milti hai,acholarship kitne aal tak milti hai
+typos_mild_20pct,R40c4d82e,S9e566e59,scholarships,romanized,scholarship status kaise check karein,scholarzhip status kaise chec karin,scholarzhip status kaise chec karin
+typos_mild_20pct,R05f43b18,Sc5bf335a,scholarships,romanized,scholarship disbursement kab hoga,scholarship disbursement kab hoga,scholarship disbursement kab hoga
+typos_mild_20pct,R3a40f98b,S663b9d2b,scholarships,romanized,scholarship paisa account mein nahi aaya,scholarship paisa account mein nahi asya,scholarship paisa account mein nahi asya
+typos_mild_20pct,R477d3d15,Sf2389d0f,scholarships,romanized,scholarship ki rashi kitni hai,scholarship ki rashi kitni hai,scholarship ki rashi kitni hai
+typos_mild_20pct,Rbba76549,S913a9918,scholarships,romanized,scholarship ka paisa college ko jata hai ya mere account mein,scholarship ka paisa collgee ko jata hai ya mere account mein,scholarship ka paisa collgee ko jata hai ya mere account mein
+typos_mild_20pct,R496f6d5d,S7040ba4b,scholarships,romanized,UGC NET fellowship ke liye college ki taraf se help,UCG NET fellowship ke liye college ki taraf se help,ucg net fellowship ke liye college ki taraf se help
+typos_mild_20pct,Rc2f3d014,S596b3cf3,scholarships,romanized,college scholarship ke liye alag form hai?,colleg sxholarship ke kiye alag form hai?,colleg sxholarship ke kiye alag form hai
+typos_mild_20pct,R2c657204,Sbaa7af00,scholarships,romanized,12th mein 90 percent aaye to scholarship?,12th mein 90 percent aayf to scbolarship?,12th mein num percent aayf to scbolarship
+typos_mild_20pct,Ra1da3033,S2f40522a,scholarships,romanized,CGPA gir gaya to scholarship band ho jayegi?,CGPA gir gaya to scholarship band ho jayegi?,cgpa gir gaya to scholarship band ho jayegi
+typos_mild_20pct,R42e9ef62,Scdbb2a97,scholarships,romanized,loan ka form kahan bharein,loan ka form kahan bharein,loan ka form kahan bharein
+typos_mild_20pct,R2c12dbe0,S3aa7a18f,scholarships,romanized,construction worker ke bachchon ke liye yojana,construction wirker ke bachchon ke liye yojana,construction wirker ke bachchon ke liye yojana
+typos_mild_20pct,R7dc0bbcb,Se03457c3,scholarships,romanized,scholarship verification kab hota hai,scholarship verification kab hota hai,scholarship verification kab hota hai
+typos_mild_20pct,R9d15adff,S4b90926a,scholarships,devanagari,छात्रवृत्ति,ाछत्रवृत्ति,ाछत्रवृत्ति
+typos_mild_20pct,Rec5d73f2,S24d02030,scholarships,devanagari,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए
+typos_mild_20pct,R38a994f7,S91baf46f,scholarships,devanagari,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरशिप की अंति तारीख क्या है,स्कॉलरशिप की अंति तारीख क्या है
+typos_mild_20pct,R50a230af,Sae9e5518,scholarships,devanagari,खिलाड़ियों के लिए छात्रवृत्ति,खिलाड़ियों के लिए ाछत्रवृत्ति,खिलाड़ियों के लिए ाछत्रवृत्ति
+typos_mild_20pct,R5e2ac190,S585f73ef,scholarships,devanagari,राज्य सरकार की छात्रवृत्ति योजना,राज्य सरकार की छात्रवृत्ति योनजा,राज्य सरकार की छात्रवृत्ति योनजा
+typos_mild_20pct,Rb609dfec,Sd05717df,scholarships,devanagari,नई स्कॉलरशिप योजना की जानकारी,नई स्कॉलरशिप योजना की ाजनकारी,नई स्कॉलरशिप योजना की ाजनकारी
+typos_mild_20pct,Redc2fb0f,Se7f652e3,out_of_scope,devanagari,आज का मौसम कैसा है,आज का मौसम कैसा है,आज का मौसम कैसा है
+typos_mild_20pct,R1b0f3af9,S570805f9,out_of_scope,devanagari,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कौन हैं
+typos_mild_20pct,R68181b0f,S994dca16,out_of_scope,devanagari,मुझे कुछ पूछना है,मुझे कुछ पूछना है,मुझे कुछ पूछना है
+typos_mild_20pct,R177edbdb,S076e7ef3,out_of_scope,devanagari,जानकारी चाहिए,जानकारी चाहिए,जानकारी चाहिए
+typos_mild_20pct,R3643a01d,S43c8404f,out_of_scope,devanagari,हैलो,हैलो,हैलो
+typos_mild_20pct,Ra72c5add,S98c67597,out_of_scope,devanagari,खेल का मैदान कहाँ है,खेल का मैदान कहाँ है,खेल का मैदान कहाँ है
+typos_mild_20pct,R452ff0b9,Sc0bac34b,out_of_scope,devanagari,सुनिए,सुनिए,सुनिए
+typos_mild_20pct,Rf5cf5de0,S0997ae65,out_of_scope,romanized,hello bhai,hello bhai,hello bhai
+typos_mild_20pct,Ra4de57ac,S79fe516d,out_of_scope,romanized,kya tum thak gaye,kya tum thak gaye,kya tum thak gaye
+typos_mild_20pct,R1042f2f2,S994e22c6,out_of_scope,romanized,bus pass kaise banta hai,bus pass kaise banta hai,bus pass kaise banta hai
+typos_mild_20pct,R61ba5b61,S5dfedbcd,out_of_scope,romanized,college ki bus ka route,college ki bus ka route,college ki bus ka route
+typos_mild_20pct,R372ab5cb,S9268f1de,out_of_scope,romanized,campus mein doctor kab baithte hain,ampus mein doctor kab baithts hain,ampus mein doctor kab baithts hain
+typos_mild_20pct,R5e369c24,S2e610f0e,out_of_scope,romanized,stationery ki shop hai kya,stationey ki shop hai kya,stationey ki shop hai kya
+typos_mild_20pct,Rbc6376d7,Sac19d15b,out_of_scope,romanized,parking ki suvidha hai kya,parking ki suvidha hai kya,parking ki suvidha hai kya
+typos_mild_20pct,R3fbda1ba,S87aa4250,out_of_scope,romanized,college ki website kya hai,college ki website kya hai,college ki website kya hai
+typos_mild_20pct,R30b4c1e1,S78b1f50f,out_of_scope,romanized,canteen ka timing,canteen ka timong,canteen ka timong
+typos_mild_20pct,Rea7d7a36,S77450dec,out_of_scope,romanized,sensex kitna hai,sensex kktna hai,sensex kktna hai
+typos_mild_20pct,R1180d2d2,Se83360c0,out_of_scope,romanized,mere girlfriend se jhagda ho gaya,mere girlfriend se jhagda ho gaya,mere girlfriend se jhagda ho gaya
+typos_mild_20pct,Re71b0501,S2a0b4fa6,out_of_scope,romanized,Delhi ka mausam,Delhi ka mausam,delhi ka mausam
+typos_mild_20pct,Re65b4ea2,Sae5b234d,out_of_scope,romanized,ye kya hai,ye kya hia,ye kya hia
+typos_mild_20pct,R68cc66ba,S6eead187,out_of_scope,romanized,haan,haan,haan
+typos_mild_20pct,Rc25f7662,S4f1af42d,out_of_scope,romanized,urgent hai,urgent hai,urgent hai
+typos_mild_20pct,R60ffdd35,S21e2ddd6,out_of_scope,romanized,info,info,info
+typos_strong_40pct,R63c328d0,S9530cc33,admission,devanagari,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,बी टेक में एडमिशन के लिए क्या योग्यता चाहिए
+typos_strong_40pct,R33f4a2c4,S9ebd6eb7,admission,romanized,NRI quota hai kya,NRI quota hai mya,nri quota hai mya
+typos_strong_40pct,R429bcf83,Saa73c18d,admission,romanized,M.Tech admission ke liye GATE zaroori hai kya,M.ech admissiob ke iye GATE zaroori hai kyw,mech admissiob ke iye gate zaroori hai kyw
+typos_strong_40pct,R8aa4933a,Sc0b95162,admission,romanized,original documents verification kab hoga,original documents verification kab hoga,original documents verification kab hoga
+typos_strong_40pct,R4131cab9,S462f3f97,admission,romanized,mid session admission possible hai kya,mid session admission possibe hai kya,mid session admission possibe hai kya
+typos_strong_40pct,Rfb36f86c,Sebb343dd,admission,romanized,Do you accept direct admission under management quota?,Do yku accept direct admision nuder management quora?,do yku accept direct admision nuder management quora
+typos_strong_40pct,R73d851b9,Se3d5825f,admission,romanized,admission test ka syllabus kya hai,admissjon tdst ka syllabus kay hak,admissjon tdst ka syllabus kay hak
+typos_strong_40pct,R7b502e54,S0d54772a,admission,romanized,"hum dusre state se hain, domicile ka kya hoga","hum dusre wtate se hain, domicile ka lya hoga",hum dusre wtate se hain domicile ka lya hoga
+typos_strong_40pct,R6e1c6cd9,Se17c5c02,admission,romanized,How many rounds of counselling are there?,How many rounds of counselling aer there?,how many rounds of counselling aer there
+typos_strong_40pct,R441381bb,Sfde0e1c8,admission,romanized,bhai admission lena hai kya karna padega,hbai admixsion lena hai kya karna padega,hbai admixsion lena hai kya karna padega
+typos_strong_40pct,R37b1e34d,Sadcb8295,admission,romanized,Which entrance exam is accepted for M.Sc?,Which entrance xam is accepted for M.Sc?,which entrance xam is accepted for msc
+typos_strong_40pct,Re364914e,Se19fc58f,admission,romanized,admission ke liye bank account chahiye?,admission ke liye ban accoung chahiye?,admission ke liye ban accoung chahiye
+typos_strong_40pct,Rde2d4235,S38cbbc6b,admission,romanized,admission session 2027-28 ka prospectus kahan milega,admisison session 2027-28 ka prospectus kahan ilega,admisison session num num ka prospectus kahan ilega
+typos_strong_40pct,Rf4dda2c7,See619e71,admission,romanized,parents ka income proof zaroori hai admission mein?,oarents ka incoke proof zraoori hai admission mein?,oarents ka incoke proof zraoori hai admission mein
+typos_strong_40pct,Rb778e0e2,S0a7c0a08,admission,romanized,courses ki list bhej do,courses ki list bhej do,courses ki list bhej do
+typos_strong_40pct,R6af57b93,S6630eda0,admission,romanized,sports quota se admission kaise milega,spots quoa se admission kaise mklega,spots quoa se admission kaise mklega
+typos_strong_40pct,R24ddc8c1,S6ab4cc79,admission,devanagari,कोई डिप्लोमा कोर्स भी है क्या,कोई डिप्लोमा ोकर्स भी है क्या,कोई डिप्लोमा ोकर्स भी है क्या
+typos_strong_40pct,Rd9dd20fa,S035c13b3,admission,romanized,BTech lateral entry ki seats,BTech lateral entry ki seat,btech lateral entry ki seat
+typos_strong_40pct,Rc671ad59,S739abb74,admission,devanagari,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्या एडमिशन के लिए इंटरव्यू देना होगा
+typos_strong_40pct,R96bdd2ec,Sf7bf4e36,admission,romanized,documents ki photocopy kitni lagegi,documents ki hpotocopy kitni lagegi,documents ki hpotocopy kitni lagegi
+typos_strong_40pct,R7b0d32ca,S1a54d189,admission,devanagari,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी
+typos_strong_40pct,R27b9b942,S19b99a07,admission,romanized,Do you offer integrated BTech-MTech?,Do you ffer integrated BTech-MTech?,do you ffer integrated btech mtech
+typos_strong_40pct,R47131cca,Scdfb6f55,admission,devanagari,"एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें","डमिशन फॉर्म में गली हो गई, कैसे सुधारें",डमिशन फॉर्म में गली हो गई कैसे सुधारें
+typos_strong_40pct,R4bbc343f,S7eaa2fff,admission,devanagari,एडमिशन लेटर कब मिलेगा,डमिशन लेटर कब मिलेाग,डमिशन लेटर कब मिलेाग
+typos_strong_40pct,R8d7a823d,S30436792,fees,romanized,BTech ki fees kitni hai,BTrch ki fee kitin hzi,btrch ki fee kitin hzi
+typos_strong_40pct,R2fecad69,S9b969ca8,fees,romanized,Can I pay the fee through UPI?,Can I apy thf fee thrugh UPI?,can i apy thf fee thrugh upi
+typos_strong_40pct,R181255ee,Sdaf9f41a,fees,romanized,mera refund kab tak aayega,mera refund iab tak aayega,mera refund iab tak aayega
+typos_strong_40pct,Rec37e64e,Sc7a714ce,fees,romanized,hostel ki fees alag se deni hoti hai kya,hostel ki fees wlag se eni hoti hai kya,hostel ki fees wlag se eni hoti hai kya
+typos_strong_40pct,R05f56411,S64e35bfe,fees,romanized,backlog exam ka form fee kitna hai,backlog exam ka form fee kitna hai,backlog exam ka form fee kitna hai
+typos_strong_40pct,Rf5f2084c,Se6907c3f,fees,romanized,Is there any fee waiver for girls?,Is rhere any fee waiver for girls?,is rhere any fee waiver for girls
+typos_strong_40pct,R535d0585,See79e4f8,fees,devanagari,कुल खर्च कितना आएगा चार साल का,कुल खर्च किना आएगा चार साल का,कुल खर्च किना आएगा चार साल का
+typos_strong_40pct,R9b9fdca6,S97effc13,fees,romanized,Is GST charged on tuition fees?,Is GST charged on tuitoin fees?,is gst charged on tuitoin fees
+typos_strong_40pct,R16d92a02,S060a1c51,fees,romanized,bus fee kitni hai,bus fee kitnk uai,bus fee kitnk uai
+typos_strong_40pct,Rfd485e7b,Sd3dd1b55,fees,romanized,admission cancel karne par kitna paisa wapas milega,admission cancel karne pzr kitna pasa waps milega,admission cancel karne pzr kitna pasa waps milega
+typos_strong_40pct,Re68f1018,Sea46a0c4,fees,romanized,fees kitni,fees kitni,fees kitni
+typos_strong_40pct,Rce2f53b9,Sb791ddf4,fees,romanized,fees bharne ki date badh gayi?,feez bharne ki sate bdah gai?,feez bharne ki sate bdah gai
+typos_strong_40pct,R54129f09,S5aa9ca53,fees,romanized,fees mein se hostel ka paisa alag kaise dekhu,fews mein se hostel ka paisa aalg kise sekhu,fews mein se hostel ka paisa aalg kise sekhu
+typos_strong_40pct,R39529aa5,S179542d6,fees,romanized,fee payment ka deadline miss ho gaya,efe payment ka deadline miss ho gyaa,efe payment ka deadline miss ho gyaa
+typos_strong_40pct,R8478bbdd,S78b3a96e,fees,romanized,Which bank account should I transfer fees to?,Which bank account shoudl I transfer fews to?,which bank account shoudl i transfer fews to
+typos_strong_40pct,Rbf1af649,S8d11c75c,fees,romanized,fee deposit slip lost ho gayi,fse deosit wlip lozt ho gayi,fse deosit wlip lozt ho gayi
+typos_strong_40pct,R41dd1ad8,Sbb7b8c66,fees,romanized,revaluation ke liye paise kitne dene honge,revaouation ke liye pasie kitne dene hknge,revaouation ke liye pasie kitne dene hknge
+typos_strong_40pct,Rc5eb5950,Sca6845d3,fees,romanized,late fee waiver request kaise karein,late fee waiver rfquest kaise karein,late fee waiver rfquest kaise karein
+typos_strong_40pct,R2cd12a64,S7c3fcbdc,fees,romanized,is the fee same for all branches?,is tbe fee same for all branches?,is tbe fee same for all branches
+typos_strong_40pct,R94924acb,Scb36475b,fees,romanized,fees kam karwani hai kisse milu,fee kam krwani hia klsse milu,fee kam krwani hia klsse milu
+typos_strong_40pct,R5c883d50,Sbda6fb0b,fees,devanagari,ऑनलाइन फीस कैसे भरें,ऑनलाइन फीस कैसे भरें,ऑनलाइन फीस कैसे भरें
+typos_strong_40pct,R0e4c9202,S64e828c7,fees,devanagari,फीस माफी के लिए क्या करना होगा,फीस माफी के लिए क्या करना होगा,फीस माफी के लिए क्या करना होगा
+typos_strong_40pct,Rc73df9e4,Sba1ab3b2,fees,devanagari,पेमेंट हो गया लेकिन रसीद नहीं आई,ेपमेंट हो गया लेकिन रसीद नहीं आई,ेपमेंट हो गया लेकिन रसीद नहीं आई
+typos_strong_40pct,R2251f57c,Se56b8cef,fees,devanagari,मार्कशीट बनवाने का शुल्क कितना है,मार्कशीट बनवाेन का शुल्क कितान है,मार्कशीट बनवाेन का शुल्क कितान है
+typos_strong_40pct,R478c6993,Saaa82c65,fees,devanagari,छूट के बाद कुल फीस कितनी रहेगी,छूट के बाद कुल फीस कितीन रहेीग,छूट के बाद कुल फीस कितीन रहेीग
+typos_strong_40pct,Rf1ffbb19,Scd57a9d1,hostel,romanized,hostel mein visitors allowed hain?,hotel mein visitors alloewd ain?,hotel mein visitors alloewd ain
+typos_strong_40pct,R86002491,S6415456b,hostel,romanized,mess mein veg aur non-veg dono milta hai?,mess ein veg aur non-veg dnoo milta hai?,mess ein veg aur non veg dnoo milta hai
+typos_strong_40pct,R96a19eba,S19e18d77,hostel,romanized,Is there a gym in the hostel?,Is there a gym in the hostel?,is there a gym in the hostel
+typos_strong_40pct,R1babdfdb,S70a9ddd3,hostel,romanized,late entry ke liye permission chahiye?,late entr ke liyd pemission hahiye?,late entr ke liyd pemission hahiye
+typos_strong_40pct,Rcdc37931,Se14d31d9,hostel,romanized,gate band kab hota hai hostel ka,gafe ban kab hotz hau hostle ka,gafe ban kab hotz hau hostle ka
+typos_strong_40pct,R5551c834,S70837c91,hostel,romanized,bijli chali jaye to generator hai?,bijli chali jaye to generator hai?,bijli chali jaye to generator hai
+typos_strong_40pct,R303bfe72,Scadb4ab0,hostel,romanized,power backup hai kya hostel mein,power backup hai kya hosfel mfin,power backup hai kya hosfel mfin
+typos_strong_40pct,Rcb143f33,Sf3278ac5,hostel,romanized,hostel mein pani ki problem hai,hsotel meij pani ki problme hai,hsotel meij pani ki problme hai
+typos_strong_40pct,R18047369,S293852a8,hostel,romanized,maintenance request kaise daalein hostel ke liye,maintenane erquest kaise daalein hosteo ke ljye,maintenane erquest kaise daalein hosteo ke ljye
+typos_strong_40pct,R9b82e5b2,S4c56df11,hostel,romanized,room size kitna hota hai,orom size kitna hoat hai,orom size kitna hoat hai
+typos_strong_40pct,R68f9f086,S5883e647,hostel,romanized,"bed, mattress hostel provide karta hai ya khud laana hai","bed, mattress hostel procide karta hai ya khud laana hai",bed mattress hostel procide karta hai ya khud laana hai
+typos_strong_40pct,R15ca7528,S5e373eae,hostel,romanized,hostel ka internet speed kaisa hai,hostel ka interner speed kasa hai,hostel ka interner speed kasa hai
+typos_strong_40pct,R27b60668,S3fe37a3d,hostel,romanized,walking distance mein hai kya hostel,walkign distqnce mein hai yka hostep,walkign distqnce mein hai yka hostep
+typos_strong_40pct,R2ed1bb75,S7d9da4f9,hostel,devanagari,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्या डल़के लड़िकयों के हॉस्टल में जा सकेत हैं,क्या डल़के लड़िकयों के हॉस्टल में जा सकेत हैं
+typos_strong_40pct,R27120013,Sd0ab95fd,hostel,romanized,smoking aur drinking hostel mein allowed hai?,smoing aur drinkin ohstel emin allowed ahi?,smoing aur drinkin ohstel emin allowed ahi
+typos_strong_40pct,R574a0e1e,Sb06c8e1d,hostel,romanized,hostel mein party ya function ho sakta hai?,hostel mein paryt ya funvtion ho sakta hai?,hostel mein paryt ya funvtion ho sakta hai
+typos_strong_40pct,Re9de77fe,S5b06429f,hostel,romanized,hostel application form kahan hai,hostel application form kahan hai,hostel application form kahan hai
+typos_strong_40pct,Ra28a1b4b,S9b6bcb21,hostel,romanized,hostel ka area kaisa hai,hostel ka arew ksisa ahi,hostel ka arew ksisa ahi
+typos_strong_40pct,Rafc510b4,S7056ada4,hostel,romanized,accommodation available?,accommodation availabel?,accommodation availabel
+typos_strong_40pct,Rf861e869,S3a0daf15,hostel,romanized,need a room,need a room,need a room
+typos_strong_40pct,R932a29cf,Sd13e1947,hostel,romanized,Rooms mein AC aur non-AC ka option milta hai?,Rooms mein AC aue on-AC ka option mita ha?,rooms mein ac aue on ac ka option mita ha
+typos_strong_40pct,R00736c7c,Sae8cc1ca,hostel,devanagari,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल में वाई-फा मितला है क्या,हॉस्टल में वाई फा मितला है क्या
+typos_strong_40pct,R27995cef,Sc3215b89,hostel,devanagari,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खाना कैसा मिलता है
+typos_strong_40pct,Rbabc86aa,S8b74f734,hostel,devanagari,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें
+typos_strong_40pct,R2d69cd6d,Secb86b85,hostel,devanagari,क्या हॉस्टल में गर्म पानी आता है,क्या हॉस्टल में ग्रम पानी आता है,क्या हॉस्टल में ग्रम पानी आता है
+typos_strong_40pct,R57d4fcf6,S6a788d98,exams,devanagari,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रही है
+typos_strong_40pct,Rd42a7e73,S5273f8bc,exams,romanized,admit card kahan se download karein,admit cadd akhan se download karein,admit cadd akhan se download karein
+typos_strong_40pct,R4e9b0330,S2860c597,exams,devanagari,एडमिट कार्ड में फोटो गलत है,एडमिट कार्ड में फोटो गलत है,एडमिट कार्ड में फोटो गलत है
+typos_strong_40pct,R96323bfa,Sb1199165,exams,romanized,Where can I check my result?,Whers can I heck my result?,whers can i heck my result
+typos_strong_40pct,R2b52a1c3,S7bf8a288,exams,devanagari,रिजल्ट कब घोषित होगा,रिजल्ट कब घोषित होगा,रिजल्ट कब घोषित होगा
+typos_strong_40pct,Rd9b4429f,Seb3371f3,exams,romanized,fail hone par kya karna hoga,fail hoe paf kya karns hgoa,fail hoe paf kya karns hgoa
+typos_strong_40pct,R7b9386da,Se4b9b995,exams,romanized,CSE 3rd sem ka syllabus,CSE 3rd sem ka syllabus,cse 3rd sem ka syllabus
+typos_strong_40pct,R5612a397,S5c561b6f,exams,romanized,paper kitne marks ka hota hai,paper kitne marks ka hota ahi,paper kitne marks ka hota ahi
+typos_strong_40pct,Ra64d62d2,Sfdbcdf25,exams,romanized,viva ki date batao,viva ki dte batao,viva ki dte batao
+typos_strong_40pct,Rbdebcc8e,S6838e7e2,exams,romanized,"two exams on the same day hain, what to do","two exams on yhe same day hin, wat to do",two exams on yhe same day hin wat to do
+typos_strong_40pct,Rceedc076,S025752e6,exams,romanized,convocation kab hoga,convocation kab hoga,convocation kab hoga
+typos_strong_40pct,R435ca09b,S1b93b836,exams,romanized,result mein galti hai marks kam dikh rahe hain,result mein halti hai marks oam dikh rahe hin,result mein halti hai marks oam dikh rahe hin
+typos_strong_40pct,Re509e850,S5a6efc9b,exams,romanized,result pe objection kaise daalein,result pe objectio akise daaein,result pe objectio akise daaein
+typos_strong_40pct,Rf41f57c9,S9d148fb3,exams,romanized,aaj ka exam postpone ho gaya?,aau ka dxam postpone ho gayz?,aau ka dxam postpone ho gayz
+typos_strong_40pct,Re668d28f,S2fea02e1,exams,romanized,ID card nahi hai exam ke liye to?,ID card nahi hai exma ke liye to?,id card nahi hai exma ke liye to
+typos_strong_40pct,R9388e02a,S86fde2c2,exams,romanized,exam in Hindi medium allowed hai?,exam in Hinid medium allowed hi?,exam in hinid medium allowed hi
+typos_strong_40pct,R5bb5de9b,S5d36bc06,exams,romanized,detained ho gaya to kya hota hai,detained ho gaa to kua hota hal,detained ho gaa to kua hota hal
+typos_strong_40pct,Rfbf3201e,S8bc89139,exams,romanized,ATKT jaisa kuch hai kya,ATKT jiasa kuch hai kya,atkt jiasa kuch hai kya
+typos_strong_40pct,Rd83228b3,S48ed596b,exams,romanized,seminar presentation marks mein count hota hai?,seminar presentation marks mein count hot hai?,seminar presentation marks mein count hot hai
+typos_strong_40pct,Rb839c9c5,S835ac827,exams,romanized,paper ke baare mein puchna tha,paer ke baars ein puchna tha,paer ke baars ein puchna tha
+typos_strong_40pct,Rb8a8fd23,S18db9b91,exams,romanized,result?,reslut?,reslut
+typos_strong_40pct,Rd9f61f52,S72775ca6,exams,romanized,"exam fee jama kar di, ab admit card kab milega","exam fed jama kar di, ab amit crad kab kilega",exam fed jama kar di ab amit crad kab kilega
+typos_strong_40pct,R11b2b3b8,S290006cd,exams,devanagari,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा केंद्र कहाँ बाया गया है,परीक्षा केंद्र कहाँ बाया गया है
+typos_strong_40pct,Rb5da8884,S46ed1f6c,exams,devanagari,मार्कशीट में नाम गलत छपा है,मार्कशीट में नाम लगत छपा है,मार्कशीट में नाम लगत छपा है
+typos_strong_40pct,Rf6fe1656,S045e86ef,exams,devanagari,परीक्षा में नकल करने पर क्या सजा मिलती है,परीक्षा में नकल करने पर क्या सजा मिलती है,परीक्षा में नकल करने पर क्या सजा मिलती है
+typos_strong_40pct,Rfa5f6137,S3f9d7656,placement,romanized,placement percentage kya hai,placement ercentage kya hai,placement ercentage kya hai
+typos_strong_40pct,R80b790cf,S0788f02f,placement,romanized,placement officer kaun hai,placmeent officer kaun hai,placmeent officer kaun hai
+typos_strong_40pct,Rbedfa824,S8f7e1a55,placement,devanagari,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा
+typos_strong_40pct,R327d0fa3,S5e34d846,placement,romanized,active backlog ke saath company mein apply kar sakte hain,activd backlog ke swath company mein apply kwr sakte hwin,activd backlog ke swath company mein apply kwr sakte hwin
+typos_strong_40pct,Rb75963c8,S4e28caa5,placement,romanized,placement training kab se shuru hoti hai,placement training kab se shuru hoti hau,placement training kab se shuru hoti hau
+typos_strong_40pct,Radc9ffeb,S490f378d,placement,romanized,internship kab karni hoti hai,internship akb karni hoti gai,internship akb karni hoti gai
+typos_strong_40pct,R99a22dda,S2bfd4914,placement,romanized,selection ke baad company wapas le sakti hai?,selection ke baa company awpas le sakti hai?,selection ke baa company awpas le sakti hai
+typos_strong_40pct,R9ac6d07a,S545e17c2,placement,romanized,joining date company deti hai ya college,jioning adte company deti hai ya coplege,jioning adte company deti hai ya coplege
+typos_strong_40pct,R38e43d2d,S8b86ef3b,placement,romanized,next campus drive kab hogi,next campus dive kba hogi,next campus dive kba hogi
+typos_strong_40pct,Ra2efc336,S4ef325c4,placement,devanagari,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंनपी ड्ारइव का शेड्यूल कहाँ मिलेगा,कंनपी ड्ारइव का शेड्यूल कहाँ मिलेगा
+typos_strong_40pct,Rf44d5359,S91cffaf3,placement,romanized,placement portal pe password reset,placement portal pe password reset,placement portal pe password reset
+typos_strong_40pct,Re0c7b1fd,Sa3d7318e,placement,romanized,higher studies ke liye guidance milti hai kya,higher studies ke liye guidance milti uai kya,higher studies ke liye guidance milti uai kya
+typos_strong_40pct,R9eabf0d0,S74e15800,placement,romanized,dress code interview ke time,dress vode interview ke time,dress vode interview ke time
+typos_strong_40pct,Ra9750d63,S81a57d1e,placement,romanized,placement mein relocation ka option?,placemnt nein rlocation ka optioh?,placemnt nein rlocation ka optioh
+typos_strong_40pct,R25404abf,S4858055c,placement,romanized,placement ke liye kya skills seekhni chahiye,placement ke lie kya skills seekhni chahiye,placement ke lie kya skills seekhni chahiye
+typos_strong_40pct,R92f18476,Se36c5dd3,placement,romanized,certifications se placement mein help milti hai?,certifications se placement mein help milti hai?,certifications se placement mein help milti hai
+typos_strong_40pct,R3c9f8c4c,S5a8b4c80,placement,romanized,placement details,placement details,placement details
+typos_strong_40pct,R306f66c8,S64e3566b,placement,devanagari,नौकरी,नौकरी,नौकरी
+typos_strong_40pct,Raa24e876,S0a0497d0,placement,romanized,placement cell ka time,placement cel ka time,placement cel ka time
+typos_strong_40pct,R2ef1abfc,Sed65562b,placement,romanized,cover letter ki zaroorat hai?,cover lerter ki zaeoorat hai?,cover lerter ki zaeoorat hai
+typos_strong_40pct,Rc672e704,S124769a5,placement,devanagari,एक छात्र को कितने ऑफर मिल सकते हैं,एक छा्तर को कितने ऑफर मिल सकते हैं,एक छा्तर को कितने ऑफर मिल सकते हैं
+typos_strong_40pct,R46056176,S04671c34,placement,devanagari,फ्रेशर की सैलरी कितनी होती है,फ्रेशर की सैरली कितनी होती है,फ्रेशर की सैरली कितनी होती है
+typos_strong_40pct,Rc2005a1a,Sd4bee1f3,scholarships,devanagari,एससी एसटी छात्रों के लिए छात्रवृत्ति,एससी एसटी छात्ोरं के लिए छात्रवृत्ति,एससी एसटी छात्ोरं के लिए छात्रवृत्ति
+typos_strong_40pct,R69bd1834,Sdbef9fcc,scholarships,romanized,minority scholarship ke liye eligibility,minrity scholarship ke liye eligibility,minrity scholarship ke liye eligibility
+typos_strong_40pct,Rc50d7c0d,Sce4acc77,scholarships,romanized,girls ke liye koi scholarship hai,girls ke lige koi scholarhip hai,girls ke lige koi scholarhip hai
+typos_strong_40pct,Ra07074e2,S8d371681,scholarships,romanized,scholarship portal login nahi ho raha,scholarship portak ogin ahi ho raha,scholarship portak ogin ahi ho raha
+typos_strong_40pct,R604e41bb,S9cd94433,scholarships,romanized,income limit kitni hai scholarship ke liye,incme limit kitn hai scholarship ke lye,incme limit kitn hai scholarship ke lye
+typos_strong_40pct,Rda971682,S28781959,scholarships,romanized,scholarship kitne saal tak milti hai,scholarship kitne saal tzk jilti hai,scholarship kitne saal tzk jilti hai
+typos_strong_40pct,R40c4d82e,S9e566e59,scholarships,romanized,scholarship status kaise check karein,sfholarship sttus kaiae hceck karwin,sfholarship sttus kaiae hceck karwin
+typos_strong_40pct,R05f43b18,Sc5bf335a,scholarships,romanized,scholarship disbursement kab hoga,scholarship disbursemnet kab hoba,scholarship disbursemnet kab hoba
+typos_strong_40pct,R3a40f98b,S663b9d2b,scholarships,romanized,scholarship paisa account mein nahi aaya,scholarship laisa account kein ahi aqya,scholarship laisa account kein ahi aqya
+typos_strong_40pct,R477d3d15,Sf2389d0f,scholarships,romanized,scholarship ki rashi kitni hai,scholarship ki rashi kitni hai,scholarship ki rashi kitni hai
+typos_strong_40pct,Rbba76549,S913a9918,scholarships,romanized,scholarship ka paisa college ko jata hai ya mere account mein,scholarship ka paida college ko jata yai ya merd account mein,scholarship ka paida college ko jata yai ya merd account mein
+typos_strong_40pct,R496f6d5d,S7040ba4b,scholarships,romanized,UGC NET fellowship ke liye college ki taraf se help,UGC NET fellowship ke liy college ki taraf se elp,ugc net fellowship ke liy college ki taraf se elp
+typos_strong_40pct,Rc2f3d014,S596b3cf3,scholarships,romanized,college scholarship ke liye alag form hai?,college scholarshio ke liye alag form ha?,college scholarshio ke liye alag form ha
+typos_strong_40pct,R2c657204,Sbaa7af00,scholarships,romanized,12th mein 90 percent aaye to scholarship?,12th ein 90 percent aahe to scholarship?,12th ein num percent aahe to scholarship
+typos_strong_40pct,Ra1da3033,S2f40522a,scholarships,romanized,CGPA gir gaya to scholarship band ho jayegi?,CGPA vir aya to scholarship ban ho jayegi?,cgpa vir aya to scholarship ban ho jayegi
+typos_strong_40pct,R42e9ef62,Scdbb2a97,scholarships,romanized,loan ka form kahan bharein,loan ka form kahan bhareih,loan ka form kahan bhareih
+typos_strong_40pct,R2c12dbe0,S3aa7a18f,scholarships,romanized,construction worker ke bachchon ke liye yojana,construction worker ke bchchon ke liey yojana,construction worker ke bchchon ke liey yojana
+typos_strong_40pct,R7dc0bbcb,Se03457c3,scholarships,romanized,scholarship verification kab hota hai,shcolarship veridication kab hota hai,shcolarship veridication kab hota hai
+typos_strong_40pct,R9d15adff,S4b90926a,scholarships,devanagari,छात्रवृत्ति,छात्रवृत्ति,छात्रवृत्ति
+typos_strong_40pct,Rec5d73f2,S24d02030,scholarships,devanagari,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,ेमरिट स्कॉलरशिप के लिए िकतने अंक चाहिए,ेमरिट स्कॉलरशिप के लिए िकतने अंक चाहिए
+typos_strong_40pct,R38a994f7,S91baf46f,scholarships,devanagari,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरिशप की अंतिम तारीख क्या है,स्कॉलरिशप की अंतिम तारीख क्या है
+typos_strong_40pct,R50a230af,Sae9e5518,scholarships,devanagari,खिलाड़ियों के लिए छात्रवृत्ति,खिला़डियों के लिए छात्रवृत्ति,खिला़डियों के लिए छात्रवृत्ति
+typos_strong_40pct,R5e2ac190,S585f73ef,scholarships,devanagari,राज्य सरकार की छात्रवृत्ति योजना,रा्य सरकार की ाछत्रवृत्ति योजना,रा्य सरकार की ाछत्रवृत्ति योजना
+typos_strong_40pct,Rb609dfec,Sd05717df,scholarships,devanagari,नई स्कॉलरशिप योजना की जानकारी,नई स्कॉलरशिप योजान की जानकाी,नई स्कॉलरशिप योजान की जानकाी
+typos_strong_40pct,Redc2fb0f,Se7f652e3,out_of_scope,devanagari,आज का मौसम कैसा है,आज का मौसम कैसा है,आज का मौसम कैसा है
+typos_strong_40pct,R1b0f3af9,S570805f9,out_of_scope,devanagari,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कौन हैं
+typos_strong_40pct,R68181b0f,S994dca16,out_of_scope,devanagari,मुझे कुछ पूछना है,मुझे कुछ पूछान है,मुझे कुछ पूछान है
+typos_strong_40pct,R177edbdb,S076e7ef3,out_of_scope,devanagari,जानकारी चाहिए,जानकाीर चािहए,जानकाीर चािहए
+typos_strong_40pct,R3643a01d,S43c8404f,out_of_scope,devanagari,हैलो,हैलो,हैलो
+typos_strong_40pct,Ra72c5add,S98c67597,out_of_scope,devanagari,खेल का मैदान कहाँ है,खेल का मैदान कहाँ है,खेल का मैदान कहाँ है
+typos_strong_40pct,R452ff0b9,Sc0bac34b,out_of_scope,devanagari,सुनिए,सुनिए,सुनिए
+typos_strong_40pct,Rf5cf5de0,S0997ae65,out_of_scope,romanized,hello bhai,hello bhai,hello bhai
+typos_strong_40pct,Ra4de57ac,S79fe516d,out_of_scope,romanized,kya tum thak gaye,kya tum thak gaye,kya tum thak gaye
+typos_strong_40pct,R1042f2f2,S994e22c6,out_of_scope,romanized,bus pass kaise banta hai,bus pass kise bahta ahi,bus pass kise bahta ahi
+typos_strong_40pct,R61ba5b61,S5dfedbcd,out_of_scope,romanized,college ki bus ka route,cllege ki bus ka route,cllege ki bus ka route
+typos_strong_40pct,R372ab5cb,S9268f1de,out_of_scope,romanized,campus mein doctor kab baithte hain,campus mein doctor iab baihte han,campus mein doctor iab baihte han
+typos_strong_40pct,R5e369c24,S2e610f0e,out_of_scope,romanized,stationery ki shop hai kya,statuonery ki shop hai lya,statuonery ki shop hai lya
+typos_strong_40pct,Rbc6376d7,Sac19d15b,out_of_scope,romanized,parking ki suvidha hai kya,parkin ki suvidha hai kya,parkin ki suvidha hai kya
+typos_strong_40pct,R3fbda1ba,S87aa4250,out_of_scope,romanized,college ki website kya hai,collegw ki website kya hai,collegw ki website kya hai
+typos_strong_40pct,R30b4c1e1,S78b1f50f,out_of_scope,romanized,canteen ka timing,canteen ka timng,canteen ka timng
+typos_strong_40pct,Rea7d7a36,S77450dec,out_of_scope,romanized,sensex kitna hai,sensdx iktna hai,sensdx iktna hai
+typos_strong_40pct,R1180d2d2,Se83360c0,out_of_scope,romanized,mere girlfriend se jhagda ho gaya,ere girlfriend se jhagda ho gaa,ere girlfriend se jhagda ho gaa
+typos_strong_40pct,Re71b0501,S2a0b4fa6,out_of_scope,romanized,Delhi ka mausam,Delih ka mausqm,delih ka mausqm
+typos_strong_40pct,Re65b4ea2,Sae5b234d,out_of_scope,romanized,ye kya hai,ye kya hai,ye kya hai
+typos_strong_40pct,R68cc66ba,S6eead187,out_of_scope,romanized,haan,haan,haan
+typos_strong_40pct,Rc25f7662,S4f1af42d,out_of_scope,romanized,urgent hai,urgnet hai,urgnet hai
+typos_strong_40pct,R60ffdd35,S21e2ddd6,out_of_scope,romanized,info,info,info
+vowel_drop_50pct,R63c328d0,S9530cc33,admission,devanagari,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,ब.टक मं एडमशन के लए क्या यग्यत चहए,ब टक मं एडमशन के लए क्या यग्यत चहए
+vowel_drop_50pct,R33f4a2c4,S9ebd6eb7,admission,romanized,NRI quota hai kya,NRI qt hai kya,nri qt hai kya
+vowel_drop_50pct,R429bcf83,Saa73c18d,admission,romanized,M.Tech admission ke liye GATE zaroori hai kya,M.Tch admission ke liye GATE zrr hai kya,mtch admission ke liye gate zrr hai kya
+vowel_drop_50pct,R8aa4933a,Sc0b95162,admission,romanized,original documents verification kab hoga,original documents vrfctn kab hoga,original documents vrfctn kab hoga
+vowel_drop_50pct,R4131cab9,S462f3f97,admission,romanized,mid session admission possible hai kya,mid session admssn possible hai kya,mid session admssn possible hai kya
+vowel_drop_50pct,Rfb36f86c,Sebb343dd,admission,romanized,Do you accept direct admission under management quota?,Do you accpt drct admssn undr mngmnt qt?,do you accpt drct admssn undr mngmnt qt
+vowel_drop_50pct,R73d851b9,Se3d5825f,admission,romanized,admission test ka syllabus kya hai,admission test ka syllbs kya hai,admission test ka syllbs kya hai
+vowel_drop_50pct,R7b502e54,S0d54772a,admission,romanized,"hum dusre state se hain, domicile ka kya hoga","hum dsr stt se hain, domicile ka kya hg",hum dsr stt se hain domicile ka kya hg
+vowel_drop_50pct,R6e1c6cd9,Se17c5c02,admission,romanized,How many rounds of counselling are there?,How many rounds of cnsllng are thr?,how many rounds of cnsllng are thr
+vowel_drop_50pct,R441381bb,Sfde0e1c8,admission,romanized,bhai admission lena hai kya karna padega,bh admission ln hai kya krn padega,bh admission ln hai kya krn padega
+vowel_drop_50pct,R37b1e34d,Sadcb8295,admission,romanized,Which entrance exam is accepted for M.Sc?,Whch entrance exam is accepted for M.Sc?,whch entrance exam is accepted for msc
+vowel_drop_50pct,Re364914e,Se19fc58f,admission,romanized,admission ke liye bank account chahiye?,admission ke liye bank accnt chhy?,admission ke liye bank accnt chhy
+vowel_drop_50pct,Rde2d4235,S38cbbc6b,admission,romanized,admission session 2027-28 ka prospectus kahan milega,admssn session 2027-28 ka prspcts khn milega,admssn session num num ka prspcts khn milega
+vowel_drop_50pct,Rf4dda2c7,See619e71,admission,romanized,parents ka income proof zaroori hai admission mein?,prnts ka incm prf zrr hai admission mn?,prnts ka incm prf zrr hai admission mn
+vowel_drop_50pct,Rb778e0e2,S0a7c0a08,admission,romanized,courses ki list bhej do,crss ki list bhej do,crss ki list bhej do
+vowel_drop_50pct,R6af57b93,S6630eda0,admission,romanized,sports quota se admission kaise milega,sports qt se admission ks mlg,sports qt se admission ks mlg
+vowel_drop_50pct,R24ddc8c1,S6ab4cc79,admission,devanagari,कोई डिप्लोमा कोर्स भी है क्या,कोई डिप्लोमा कर्स भी है क्या,कोई डिप्लोमा कर्स भी है क्या
+vowel_drop_50pct,Rd9dd20fa,S035c13b3,admission,romanized,BTech lateral entry ki seats,BTch ltrl entry ki seats,btch ltrl entry ki seats
+vowel_drop_50pct,Rc671ad59,S739abb74,admission,devanagari,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्य एडमिशन के लए इंटरव्यू दन होगा,क्य एडमिशन के लए इंटरव्यू दन होगा
+vowel_drop_50pct,R96bdd2ec,Sf7bf4e36,admission,romanized,documents ki photocopy kitni lagegi,dcmnts ki phtcpy ktn lgg,dcmnts ki phtcpy ktn lgg
+vowel_drop_50pct,R7b0d32ca,S1a54d189,admission,devanagari,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्या मुझे प्रवश परीक्षा से छट मिलेगी,क्या मुझे प्रवश परीक्षा से छट मिलेगी
+vowel_drop_50pct,R27b9b942,S19b99a07,admission,romanized,Do you offer integrated BTech-MTech?,Do you offr intgrtd BTch-MTch?,do you offr intgrtd btch mtch
+vowel_drop_50pct,R47131cca,Scdfb6f55,admission,devanagari,"एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें","एडमशन फॉर्म में गलती हो गई, कस सुधारें",एडमशन फॉर्म में गलती हो गई कस सुधारें
+vowel_drop_50pct,R4bbc343f,S7eaa2fff,admission,devanagari,एडमिशन लेटर कब मिलेगा,एडमशन लटर कब मलग,एडमशन लटर कब मलग
+vowel_drop_50pct,R8d7a823d,S30436792,fees,romanized,BTech ki fees kitni hai,BTch ki fs kitni hai,btch ki fs kitni hai
+vowel_drop_50pct,R2fecad69,S9b969ca8,fees,romanized,Can I pay the fee through UPI?,Can I pay the fee through UP?,can i pay the fee through up
+vowel_drop_50pct,R181255ee,Sdaf9f41a,fees,romanized,mera refund kab tak aayega,mera rfnd kab tak ayg,mera rfnd kab tak ayg
+vowel_drop_50pct,Rec37e64e,Sc7a714ce,fees,romanized,hostel ki fees alag se deni hoti hai kya,hostel ki fs alg se dn hoti hai kya,hostel ki fs alg se dn hoti hai kya
+vowel_drop_50pct,R05f56411,S64e35bfe,fees,romanized,backlog exam ka form fee kitna hai,bcklg exm ka form fee ktn hai,bcklg exm ka form fee ktn hai
+vowel_drop_50pct,Rf5f2084c,Se6907c3f,fees,romanized,Is there any fee waiver for girls?,Is there any fee waiver for grls?,is there any fee waiver for grls
+vowel_drop_50pct,R535d0585,See79e4f8,fees,devanagari,कुल खर्च कितना आएगा चार साल का,कल खर्च कितना आएगा चार साल का,कल खर्च कितना आएगा चार साल का
+vowel_drop_50pct,R9b9fdca6,S97effc13,fees,romanized,Is GST charged on tuition fees?,Is GST chrgd on ttn fees?,is gst chrgd on ttn fees
+vowel_drop_50pct,R16d92a02,S060a1c51,fees,romanized,bus fee kitni hai,bus fee ktn hai,bus fee ktn hai
+vowel_drop_50pct,Rfd485e7b,Sd3dd1b55,fees,romanized,admission cancel karne par kitna paisa wapas milega,admssn cancel krn par kitna ps wps milega,admssn cancel krn par kitna ps wps milega
+vowel_drop_50pct,Re68f1018,Sea46a0c4,fees,romanized,fees kitni,fees ktn,fees ktn
+vowel_drop_50pct,Rce2f53b9,Sb791ddf4,fees,romanized,fees bharne ki date badh gayi?,fs bhrn ki date bdh gy?,fs bhrn ki date bdh gy
+vowel_drop_50pct,R54129f09,S5aa9ca53,fees,romanized,fees mein se hostel ka paisa alag kaise dekhu,fs mn se hostel ka ps alag kaise dkh,fs mn se hostel ka ps alag kaise dkh
+vowel_drop_50pct,R39529aa5,S179542d6,fees,romanized,fee payment ka deadline miss ho gaya,fee payment ka ddln mss ho gy,fee payment ka ddln mss ho gy
+vowel_drop_50pct,R8478bbdd,S78b3a96e,fees,romanized,Which bank account should I transfer fees to?,Whch bank account should I trnsfr fees to?,whch bank account should i trnsfr fees to
+vowel_drop_50pct,Rbf1af649,S8d11c75c,fees,romanized,fee deposit slip lost ho gayi,fee deposit slip lst ho gayi,fee deposit slip lst ho gayi
+vowel_drop_50pct,R41dd1ad8,Sbb7b8c66,fees,romanized,revaluation ke liye paise kitne dene honge,rvltn ke liye ps ktn dene honge,rvltn ke liye ps ktn dene honge
+vowel_drop_50pct,Rc5eb5950,Sca6845d3,fees,romanized,late fee waiver request kaise karein,late fee wvr request kaise krn,late fee wvr request kaise krn
+vowel_drop_50pct,R2cd12a64,S7c3fcbdc,fees,romanized,is the fee same for all branches?,is the fee same for all branches?,is the fee same for all branches
+vowel_drop_50pct,R94924acb,Scb36475b,fees,romanized,fees kam karwani hai kisse milu,fs kam karwani hai kss milu,fs kam karwani hai kss milu
+vowel_drop_50pct,R5c883d50,Sbda6fb0b,fees,devanagari,ऑनलाइन फीस कैसे भरें,ऑनलइन फीस कैसे भरें,ऑनलइन फीस कैसे भरें
+vowel_drop_50pct,R0e4c9202,S64e828c7,fees,devanagari,फीस माफी के लिए क्या करना होगा,फीस मफ के लए क्य करन होगा,फीस मफ के लए क्य करन होगा
+vowel_drop_50pct,Rc73df9e4,Sba1ab3b2,fees,devanagari,पेमेंट हो गया लेकिन रसीद नहीं आई,पेमेंट हो गया लेकिन रसद नहं आई,पेमेंट हो गया लेकिन रसद नहं आई
+vowel_drop_50pct,R2251f57c,Se56b8cef,fees,devanagari,मार्कशीट बनवाने का शुल्क कितना है,मर्कशट बनवाने का शुल्क कितना है,मर्कशट बनवाने का शुल्क कितना है
+vowel_drop_50pct,R478c6993,Saaa82c65,fees,devanagari,छूट के बाद कुल फीस कितनी रहेगी,छूट के बद कल फस कितनी रहेगी,छूट के बद कल फस कितनी रहेगी
+vowel_drop_50pct,Rf1ffbb19,Scd57a9d1,hostel,romanized,hostel mein visitors allowed hain?,hostel mn vstrs allwd hain?,hostel mn vstrs allwd hain
+vowel_drop_50pct,R86002491,S6415456b,hostel,romanized,mess mein veg aur non-veg dono milta hai?,mss mein veg aur non-veg dono mlt h?,mss mein veg aur non veg dono mlt h
+vowel_drop_50pct,R96a19eba,S19e18d77,hostel,romanized,Is there a gym in the hostel?,Is there a gym in the hstl?,is there a gym in the hstl
+vowel_drop_50pct,R1babdfdb,S70a9ddd3,hostel,romanized,late entry ke liye permission chahiye?,lt entry ke liye prmssn chhy?,lt entry ke liye prmssn chhy
+vowel_drop_50pct,Rcdc37931,Se14d31d9,hostel,romanized,gate band kab hota hai hostel ka,gt bnd kab hota hai hostel ka,gt bnd kab hota hai hostel ka
+vowel_drop_50pct,R5551c834,S70837c91,hostel,romanized,bijli chali jaye to generator hai?,bijli chali jy to gnrtr h?,bijli chali jy to gnrtr h
+vowel_drop_50pct,R303bfe72,Scadb4ab0,hostel,romanized,power backup hai kya hostel mein,power backup hai kya hstl mn,power backup hai kya hstl mn
+vowel_drop_50pct,Rcb143f33,Sf3278ac5,hostel,romanized,hostel mein pani ki problem hai,hstl mein pani ki problem hai,hstl mein pani ki problem hai
+vowel_drop_50pct,R18047369,S293852a8,hostel,romanized,maintenance request kaise daalein hostel ke liye,maintenance rqst ks daalein hostel ke ly,maintenance rqst ks daalein hostel ke ly
+vowel_drop_50pct,R9b82e5b2,S4c56df11,hostel,romanized,room size kitna hota hai,rm size kitna ht hai,rm size kitna ht hai
+vowel_drop_50pct,R68f9f086,S5883e647,hostel,romanized,"bed, mattress hostel provide karta hai ya khud laana hai","bd, mttrss hostel prvd krt hai ya khud laana hai",bd mttrss hostel prvd krt hai ya khud laana hai
+vowel_drop_50pct,R15ca7528,S5e373eae,hostel,romanized,hostel ka internet speed kaisa hai,hstl ka internet spd ks hai,hstl ka internet spd ks hai
+vowel_drop_50pct,R27b60668,S3fe37a3d,hostel,romanized,walking distance mein hai kya hostel,walking dstnc mn hai kya hostel,walking dstnc mn hai kya hostel
+vowel_drop_50pct,R2ed1bb75,S7d9da4f9,hostel,devanagari,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्या लड़क लड़कियों के हॉस्टल मं जा सकत हैं,क्या लड़क लड़कियों के हॉस्टल मं जा सकत हैं
+vowel_drop_50pct,R27120013,Sd0ab95fd,hostel,romanized,smoking aur drinking hostel mein allowed hai?,smkng aur drinking hostel mein allowed h?,smkng aur drinking hostel mein allowed h
+vowel_drop_50pct,R574a0e1e,Sb06c8e1d,hostel,romanized,hostel mein party ya function ho sakta hai?,hostel mn party ya fnctn ho skt hai?,hostel mn party ya fnctn ho skt hai
+vowel_drop_50pct,Re9de77fe,S5b06429f,hostel,romanized,hostel application form kahan hai,hostel applctn form khn hai,hostel applctn form khn hai
+vowel_drop_50pct,Ra28a1b4b,S9b6bcb21,hostel,romanized,hostel ka area kaisa hai,hostel ka ar kaisa hai,hostel ka ar kaisa hai
+vowel_drop_50pct,Rafc510b4,S7056ada4,hostel,romanized,accommodation available?,accmmdtn available?,accmmdtn available
+vowel_drop_50pct,Rf861e869,S3a0daf15,hostel,romanized,need a room,need a room,need a room
+vowel_drop_50pct,R932a29cf,Sd13e1947,hostel,romanized,Rooms mein AC aur non-AC ka option milta hai?,Rooms mein AC aur nn-C ka option mlt hai?,rooms mein ac aur nn c ka option mlt hai
+vowel_drop_50pct,R00736c7c,Sae8cc1ca,hostel,devanagari,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल मं वई-फई मिलता है क्या,हॉस्टल मं वई फई मिलता है क्या
+vowel_drop_50pct,R27995cef,Sc3215b89,hostel,devanagari,हॉस्टल में खाना कैसा मिलता है,हॉस्टल मं खाना कस मिलता है,हॉस्टल मं खाना कस मिलता है
+vowel_drop_50pct,Rbabc86aa,S8b74f734,hostel,devanagari,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें
+vowel_drop_50pct,R2d69cd6d,Secb86b85,hostel,devanagari,क्या हॉस्टल में गर्म पानी आता है,क्या हॉस्टल मं गर्म पन आत है,क्या हॉस्टल मं गर्म पन आत है
+vowel_drop_50pct,R57d4fcf6,S6a788d98,exams,devanagari,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रह है,परीक्षा कब से शुरू हो रह है
+vowel_drop_50pct,Rd42a7e73,S5273f8bc,exams,romanized,admit card kahan se download karein,admit card kahan se dwnld karein,admit card kahan se dwnld karein
+vowel_drop_50pct,R4e9b0330,S2860c597,exams,devanagari,एडमिट कार्ड में फोटो गलत है,एडमिट कर्ड मं फोटो गलत है,एडमिट कर्ड मं फोटो गलत है
+vowel_drop_50pct,R96323bfa,Sb1199165,exams,romanized,Where can I check my result?,Whr can I chck my rslt?,whr can i chck my rslt
+vowel_drop_50pct,R2b52a1c3,S7bf8a288,exams,devanagari,रिजल्ट कब घोषित होगा,रिजल्ट कब घषत होगा,रिजल्ट कब घषत होगा
+vowel_drop_50pct,Rd9b4429f,Seb3371f3,exams,romanized,fail hone par kya karna hoga,fl hone par kya krn hg,fl hone par kya krn hg
+vowel_drop_50pct,R7b9386da,Se4b9b995,exams,romanized,CSE 3rd sem ka syllabus,CSE 3rd sem ka syllabus,cse 3rd sem ka syllabus
+vowel_drop_50pct,R5612a397,S5c561b6f,exams,romanized,paper kitne marks ka hota hai,ppr kitne marks ka ht hai,ppr kitne marks ka ht hai
+vowel_drop_50pct,Ra64d62d2,Sfdbcdf25,exams,romanized,viva ki date batao,vv ki dt batao,vv ki dt batao
+vowel_drop_50pct,Rbdebcc8e,S6838e7e2,exams,romanized,"two exams on the same day hain, what to do","two exms on the same day hain, wht to do",two exms on the same day hain wht to do
+vowel_drop_50pct,Rceedc076,S025752e6,exams,romanized,convocation kab hoga,convocation kab hg,convocation kab hg
+vowel_drop_50pct,R435ca09b,S1b93b836,exams,romanized,result mein galti hai marks kam dikh rahe hain,result mein glt hai marks kam dikh rh hain,result mein glt hai marks kam dikh rh hain
+vowel_drop_50pct,Re509e850,S5a6efc9b,exams,romanized,result pe objection kaise daalein,result pe objection kaise daalein,result pe objection kaise daalein
+vowel_drop_50pct,Rf41f57c9,S9d148fb3,exams,romanized,aaj ka exam postpone ho gaya?,aaj ka exam postpone ho gaya?,aaj ka exam postpone ho gaya
+vowel_drop_50pct,Re668d28f,S2fea02e1,exams,romanized,ID card nahi hai exam ke liye to?,ID crd nahi hai exam ke ly to?,id crd nahi hai exam ke ly to
+vowel_drop_50pct,R9388e02a,S86fde2c2,exams,romanized,exam in Hindi medium allowed hai?,exam in Hindi mdm allowed hai?,exam in hindi mdm allowed hai
+vowel_drop_50pct,R5bb5de9b,S5d36bc06,exams,romanized,detained ho gaya to kya hota hai,detained ho gaya to kya ht hai,detained ho gaya to kya ht hai
+vowel_drop_50pct,Rfbf3201e,S8bc89139,exams,romanized,ATKT jaisa kuch hai kya,ATKT js kuch hai kya,atkt js kuch hai kya
+vowel_drop_50pct,Rd83228b3,S48ed596b,exams,romanized,seminar presentation marks mein count hota hai?,seminar prsnttn marks mein count hota h?,seminar prsnttn marks mein count hota h
+vowel_drop_50pct,Rb839c9c5,S835ac827,exams,romanized,paper ke baare mein puchna tha,paper ke baare mein puchna tha,paper ke baare mein puchna tha
+vowel_drop_50pct,Rb8a8fd23,S18db9b91,exams,romanized,result?,result?,result
+vowel_drop_50pct,Rd9f61f52,S72775ca6,exams,romanized,"exam fee jama kar di, ab admit card kab milega","exam fee jama kar di, ab admit crd kab milega",exam fee jama kar di ab admit crd kab milega
+vowel_drop_50pct,R11b2b3b8,S290006cd,exams,devanagari,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा कंद्र कहँ बनाया गया है,परीक्षा कंद्र कहँ बनाया गया है
+vowel_drop_50pct,Rb5da8884,S46ed1f6c,exams,devanagari,मार्कशीट में नाम गलत छपा है,मार्कशीट मं नाम गलत छपा है,मार्कशीट मं नाम गलत छपा है
+vowel_drop_50pct,Rf6fe1656,S045e86ef,exams,devanagari,परीक्षा में नकल करने पर क्या सजा मिलती है,परक्ष में नकल करने पर क्य सजा मिलती है,परक्ष में नकल करने पर क्य सजा मिलती है
+vowel_drop_50pct,Rfa5f6137,S3f9d7656,placement,romanized,placement percentage kya hai,plcmnt prcntg kya hai,plcmnt prcntg kya hai
+vowel_drop_50pct,R80b790cf,S0788f02f,placement,romanized,placement officer kaun hai,placement officer kaun hai,placement officer kaun hai
+vowel_drop_50pct,Rbedfa824,S8f7e1a55,placement,devanagari,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लसमंट के लिए रजस्ट्रशन कब होगा,प्लसमंट के लिए रजस्ट्रशन कब होगा
+vowel_drop_50pct,R327d0fa3,S5e34d846,placement,romanized,active backlog ke saath company mein apply kar sakte hain,actv backlog ke saath cmpny mn apply kar sakte hn,actv backlog ke saath cmpny mn apply kar sakte hn
+vowel_drop_50pct,Rb75963c8,S4e28caa5,placement,romanized,placement training kab se shuru hoti hai,plcmnt training kab se shr hoti hai,plcmnt training kab se shr hoti hai
+vowel_drop_50pct,Radc9ffeb,S490f378d,placement,romanized,internship kab karni hoti hai,intrnshp kab krn hoti hai,intrnshp kab krn hoti hai
+vowel_drop_50pct,R99a22dda,S2bfd4914,placement,romanized,selection ke baad company wapas le sakti hai?,slctn ke bd company wps le sakti hai?,slctn ke bd company wps le sakti hai
+vowel_drop_50pct,R9ac6d07a,S545e17c2,placement,romanized,joining date company deti hai ya college,joining date cmpny dt hai ya cllg,joining date cmpny dt hai ya cllg
+vowel_drop_50pct,R38e43d2d,S8b86ef3b,placement,romanized,next campus drive kab hogi,nxt cmps drive kab hogi,nxt cmps drive kab hogi
+vowel_drop_50pct,Ra2efc336,S4ef325c4,placement,devanagari,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपनी ड्रइव का शेड्यूल कहँ मलग,कंपनी ड्रइव का शेड्यूल कहँ मलग
+vowel_drop_50pct,Rf44d5359,S91cffaf3,placement,romanized,placement portal pe password reset,plcmnt portal pe psswrd reset,plcmnt portal pe psswrd reset
+vowel_drop_50pct,Re0c7b1fd,Sa3d7318e,placement,romanized,higher studies ke liye guidance milti hai kya,higher studies ke liye guidance milti hai kya,higher studies ke liye guidance milti hai kya
+vowel_drop_50pct,R9eabf0d0,S74e15800,placement,romanized,dress code interview ke time,dress code interview ke time,dress code interview ke time
+vowel_drop_50pct,Ra9750d63,S81a57d1e,placement,romanized,placement mein relocation ka option?,plcmnt mn relocation ka option?,plcmnt mn relocation ka option
+vowel_drop_50pct,R25404abf,S4858055c,placement,romanized,placement ke liye kya skills seekhni chahiye,placement ke liye kya skills skhn chahiye,placement ke liye kya skills skhn chahiye
+vowel_drop_50pct,R92f18476,Se36c5dd3,placement,romanized,certifications se placement mein help milti hai?,crtfctns se plcmnt mn help milti h?,crtfctns se plcmnt mn help milti h
+vowel_drop_50pct,R3c9f8c4c,S5a8b4c80,placement,romanized,placement details,placement details,placement details
+vowel_drop_50pct,R306f66c8,S64e3566b,placement,devanagari,नौकरी,नकर,नकर
+vowel_drop_50pct,Raa24e876,S0a0497d0,placement,romanized,placement cell ka time,plcmnt cll ka tm,plcmnt cll ka tm
+vowel_drop_50pct,R2ef1abfc,Sed65562b,placement,romanized,cover letter ki zaroorat hai?,cover letter ki zaroorat hai?,cover letter ki zaroorat hai
+vowel_drop_50pct,Rc672e704,S124769a5,placement,devanagari,एक छात्र को कितने ऑफर मिल सकते हैं,एक छात्र को कतन ऑफर मिल सकते हं,एक छात्र को कतन ऑफर मिल सकते हं
+vowel_drop_50pct,R46056176,S04671c34,placement,devanagari,फ्रेशर की सैलरी कितनी होती है,फ्रशर की सैलरी कितनी हत है,फ्रशर की सैलरी कितनी हत है
+vowel_drop_50pct,Rc2005a1a,Sd4bee1f3,scholarships,devanagari,एससी एसटी छात्रों के लिए छात्रवृत्ति,एसस एसट छात्रों के लए छात्रवृत्ति,एसस एसट छात्रों के लए छात्रवृत्ति
+vowel_drop_50pct,R69bd1834,Sdbef9fcc,scholarships,romanized,minority scholarship ke liye eligibility,minority scholarship ke liye elgblty,minority scholarship ke liye elgblty
+vowel_drop_50pct,Rc50d7c0d,Sce4acc77,scholarships,romanized,girls ke liye koi scholarship hai,girls ke ly koi scholarship hai,girls ke ly koi scholarship hai
+vowel_drop_50pct,Ra07074e2,S8d371681,scholarships,romanized,scholarship portal login nahi ho raha,schlrshp prtl login nahi ho raha,schlrshp prtl login nahi ho raha
+vowel_drop_50pct,R604e41bb,S9cd94433,scholarships,romanized,income limit kitni hai scholarship ke liye,income lmt ktn hai scholarship ke ly,income lmt ktn hai scholarship ke ly
+vowel_drop_50pct,Rda971682,S28781959,scholarships,romanized,scholarship kitne saal tak milti hai,scholarship ktn sl tak milti hai,scholarship ktn sl tak milti hai
+vowel_drop_50pct,R40c4d82e,S9e566e59,scholarships,romanized,scholarship status kaise check karein,scholarship status kaise check karein,scholarship status kaise check karein
+vowel_drop_50pct,R05f43b18,Sc5bf335a,scholarships,romanized,scholarship disbursement kab hoga,schlrshp disbursement kab hg,schlrshp disbursement kab hg
+vowel_drop_50pct,R3a40f98b,S663b9d2b,scholarships,romanized,scholarship paisa account mein nahi aaya,scholarship ps accnt mn nh aaya,scholarship ps accnt mn nh aaya
+vowel_drop_50pct,R477d3d15,Sf2389d0f,scholarships,romanized,scholarship ki rashi kitni hai,schlrshp ki rashi kitni hai,schlrshp ki rashi kitni hai
+vowel_drop_50pct,Rbba76549,S913a9918,scholarships,romanized,scholarship ka paisa college ko jata hai ya mere account mein,scholarship ka ps cllg ko jt hai ya mr accnt mn,scholarship ka ps cllg ko jt hai ya mr accnt mn
+vowel_drop_50pct,R496f6d5d,S7040ba4b,scholarships,romanized,UGC NET fellowship ke liye college ki taraf se help,UGC NET fllwshp ke ly college ki trf se help,ugc net fllwshp ke ly college ki trf se help
+vowel_drop_50pct,Rc2f3d014,S596b3cf3,scholarships,romanized,college scholarship ke liye alag form hai?,cllg schlrshp ke ly alag frm hai?,cllg schlrshp ke ly alag frm hai
+vowel_drop_50pct,R2c657204,Sbaa7af00,scholarships,romanized,12th mein 90 percent aaye to scholarship?,12th mn 90 percent ay to scholarship?,12th mn num percent ay to scholarship
+vowel_drop_50pct,Ra1da3033,S2f40522a,scholarships,romanized,CGPA gir gaya to scholarship band ho jayegi?,CGP gir gy to schlrshp band ho jayegi?,cgp gir gy to schlrshp band ho jayegi
+vowel_drop_50pct,R42e9ef62,Scdbb2a97,scholarships,romanized,loan ka form kahan bharein,ln ka form khn bharein,ln ka form khn bharein
+vowel_drop_50pct,R2c12dbe0,S3aa7a18f,scholarships,romanized,construction worker ke bachchon ke liye yojana,cnstrctn wrkr ke bachchon ke liye yjn,cnstrctn wrkr ke bachchon ke liye yjn
+vowel_drop_50pct,R7dc0bbcb,Se03457c3,scholarships,romanized,scholarship verification kab hota hai,scholarship vrfctn kab ht hai,scholarship vrfctn kab ht hai
+vowel_drop_50pct,R9d15adff,S4b90926a,scholarships,devanagari,छात्रवृत्ति,छात्रवृत्ति,छात्रवृत्ति
+vowel_drop_50pct,Rec5d73f2,S24d02030,scholarships,devanagari,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मरट स्कॉलरशप के लए कतन अंक चहए,मरट स्कॉलरशप के लए कतन अंक चहए
+vowel_drop_50pct,R38a994f7,S91baf46f,scholarships,devanagari,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरशिप की अंतम तरख क्य है,स्कॉलरशिप की अंतम तरख क्य है
+vowel_drop_50pct,R50a230af,Sae9e5518,scholarships,devanagari,खिलाड़ियों के लिए छात्रवृत्ति,खिलाड़ियों के लिए छत्रवृत्त,खिलाड़ियों के लिए छत्रवृत्त
+vowel_drop_50pct,R5e2ac190,S585f73ef,scholarships,devanagari,राज्य सरकार की छात्रवृत्ति योजना,रज्य सरकर की छत्रवृत्त यजन,रज्य सरकर की छत्रवृत्त यजन
+vowel_drop_50pct,Rb609dfec,Sd05717df,scholarships,devanagari,नई स्कॉलरशिप योजना की जानकारी,नई स्कॉलरशिप यजन की जानकारी,नई स्कॉलरशिप यजन की जानकारी
+vowel_drop_50pct,Redc2fb0f,Se7f652e3,out_of_scope,devanagari,आज का मौसम कैसा है,आज का मौसम कैसा है,आज का मौसम कैसा है
+vowel_drop_50pct,R1b0f3af9,S570805f9,out_of_scope,devanagari,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कन हैं,सचिन तेंदुलकर कन हैं
+vowel_drop_50pct,R68181b0f,S994dca16,out_of_scope,devanagari,मुझे कुछ पूछना है,मुझे कुछ पूछना है,मुझे कुछ पूछना है
+vowel_drop_50pct,R177edbdb,S076e7ef3,out_of_scope,devanagari,जानकारी चाहिए,जानकारी चाहिए,जानकारी चाहिए
+vowel_drop_50pct,R3643a01d,S43c8404f,out_of_scope,devanagari,हैलो,हल,हल
+vowel_drop_50pct,Ra72c5add,S98c67597,out_of_scope,devanagari,खेल का मैदान कहाँ है,खल का मदन कहाँ है,खल का मदन कहाँ है
+vowel_drop_50pct,R452ff0b9,Sc0bac34b,out_of_scope,devanagari,सुनिए,सुनिए,सुनिए
+vowel_drop_50pct,Rf5cf5de0,S0997ae65,out_of_scope,romanized,hello bhai,hll bh,hll bh
+vowel_drop_50pct,Ra4de57ac,S79fe516d,out_of_scope,romanized,kya tum thak gaye,kya tum thk gaye,kya tum thk gaye
+vowel_drop_50pct,R1042f2f2,S994e22c6,out_of_scope,romanized,bus pass kaise banta hai,bus pss kaise banta hai,bus pss kaise banta hai
+vowel_drop_50pct,R61ba5b61,S5dfedbcd,out_of_scope,romanized,college ki bus ka route,cllg ki bus ka rt,cllg ki bus ka rt
+vowel_drop_50pct,R372ab5cb,S9268f1de,out_of_scope,romanized,campus mein doctor kab baithte hain,campus mein doctor kab btht hain,campus mein doctor kab btht hain
+vowel_drop_50pct,R5e369c24,S2e610f0e,out_of_scope,romanized,stationery ki shop hai kya,stationery ki shp hai kya,stationery ki shp hai kya
+vowel_drop_50pct,Rbc6376d7,Sac19d15b,out_of_scope,romanized,parking ki suvidha hai kya,prkng ki svdh hai kya,prkng ki svdh hai kya
+vowel_drop_50pct,R3fbda1ba,S87aa4250,out_of_scope,romanized,college ki website kya hai,college ki wbst kya hai,college ki wbst kya hai
+vowel_drop_50pct,R30b4c1e1,S78b1f50f,out_of_scope,romanized,canteen ka timing,cntn ka tmng,cntn ka tmng
+vowel_drop_50pct,Rea7d7a36,S77450dec,out_of_scope,romanized,sensex kitna hai,sensex ktn hai,sensex ktn hai
+vowel_drop_50pct,R1180d2d2,Se83360c0,out_of_scope,romanized,mere girlfriend se jhagda ho gaya,mr grlfrnd se jhgd ho gy,mr grlfrnd se jhgd ho gy
+vowel_drop_50pct,Re71b0501,S2a0b4fa6,out_of_scope,romanized,Delhi ka mausam,Dlh ka msm,dlh ka msm
+vowel_drop_50pct,Re65b4ea2,Sae5b234d,out_of_scope,romanized,ye kya hai,ye kya hai,ye kya hai
+vowel_drop_50pct,R68cc66ba,S6eead187,out_of_scope,romanized,haan,hn,hn
+vowel_drop_50pct,Rc25f7662,S4f1af42d,out_of_scope,romanized,urgent hai,urgent hai,urgent hai
+vowel_drop_50pct,R60ffdd35,S21e2ddd6,out_of_scope,romanized,info,inf,inf
+vowel_drop_100pct,R63c328d0,S9530cc33,admission,devanagari,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,ब.टक मं एडमशन के लए क्य यग्यत चहए,ब टक मं एडमशन के लए क्य यग्यत चहए
+vowel_drop_100pct,R33f4a2c4,S9ebd6eb7,admission,romanized,NRI quota hai kya,NRI qt hai kya,nri qt hai kya
+vowel_drop_100pct,R429bcf83,Saa73c18d,admission,romanized,M.Tech admission ke liye GATE zaroori hai kya,M.Tch admssn ke ly GT zrr hai kya,mtch admssn ke ly gt zrr hai kya
+vowel_drop_100pct,R8aa4933a,Sc0b95162,admission,romanized,original documents verification kab hoga,orgnl dcmnts vrfctn kab hg,orgnl dcmnts vrfctn kab hg
+vowel_drop_100pct,R4131cab9,S462f3f97,admission,romanized,mid session admission possible hai kya,mid sssn admssn pssbl hai kya,mid ssn admssn pssbl hai kya
+vowel_drop_100pct,Rfb36f86c,Sebb343dd,admission,romanized,Do you accept direct admission under management quota?,Do you accpt drct admssn undr mngmnt qt?,do you accpt drct admssn undr mngmnt qt
+vowel_drop_100pct,R73d851b9,Se3d5825f,admission,romanized,admission test ka syllabus kya hai,admssn tst ka syllbs kya hai,admssn tst ka syllbs kya hai
+vowel_drop_100pct,R7b502e54,S0d54772a,admission,romanized,"hum dusre state se hain, domicile ka kya hoga","hum dsr stt se hn, dmcl ka kya hg",hum dsr stt se hn dmcl ka kya hg
+vowel_drop_100pct,R6e1c6cd9,Se17c5c02,admission,romanized,How many rounds of counselling are there?,How mny rnds of cnsllng are thr?,how mny rnds of cnsllng are thr
+vowel_drop_100pct,R441381bb,Sfde0e1c8,admission,romanized,bhai admission lena hai kya karna padega,bh admssn ln hai kya krn pdg,bh admssn ln hai kya krn pdg
+vowel_drop_100pct,R37b1e34d,Sadcb8295,admission,romanized,Which entrance exam is accepted for M.Sc?,Whch entrnc exm is accptd for M.Sc?,whch entrnc exm is accptd for msc
+vowel_drop_100pct,Re364914e,Se19fc58f,admission,romanized,admission ke liye bank account chahiye?,admssn ke ly bnk accnt chhy?,admssn ke ly bnk accnt chhy
+vowel_drop_100pct,Rde2d4235,S38cbbc6b,admission,romanized,admission session 2027-28 ka prospectus kahan milega,admssn sssn 2027-28 ka prspcts khn mlg,admssn ssn num num ka prspcts khn mlg
+vowel_drop_100pct,Rf4dda2c7,See619e71,admission,romanized,parents ka income proof zaroori hai admission mein?,prnts ka incm prf zrr hai admssn mn?,prnts ka incm prf zrr hai admssn mn
+vowel_drop_100pct,Rb778e0e2,S0a7c0a08,admission,romanized,courses ki list bhej do,crss ki lst bhj do,crss ki lst bhj do
+vowel_drop_100pct,R6af57b93,S6630eda0,admission,romanized,sports quota se admission kaise milega,sprts qt se admssn ks mlg,sprts qt se admssn ks mlg
+vowel_drop_100pct,R24ddc8c1,S6ab4cc79,admission,devanagari,कोई डिप्लोमा कोर्स भी है क्या,कई डप्लम कर्स भी है क्य,कई डप्लम कर्स भी है क्य
+vowel_drop_100pct,Rd9dd20fa,S035c13b3,admission,romanized,BTech lateral entry ki seats,BTch ltrl entry ki sts,btch ltrl entry ki sts
+vowel_drop_100pct,Rc671ad59,S739abb74,admission,devanagari,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्य एडमशन के लए इंटरव्य दन हग,क्य एडमशन के लए इंटरव्य दन हग
+vowel_drop_100pct,R96bdd2ec,Sf7bf4e36,admission,romanized,documents ki photocopy kitni lagegi,dcmnts ki phtcpy ktn lgg,dcmnts ki phtcpy ktn lgg
+vowel_drop_100pct,R7b0d32ca,S1a54d189,admission,devanagari,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्य मझ प्रवश परक्ष से छट मलग,क्य मझ प्रवश परक्ष से छट मलग
+vowel_drop_100pct,R27b9b942,S19b99a07,admission,romanized,Do you offer integrated BTech-MTech?,Do you offr intgrtd BTch-MTch?,do you offr intgrtd btch mtch
+vowel_drop_100pct,R47131cca,Scdfb6f55,admission,devanagari,"एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें","एडमशन फॉर्म मं गलत हो गई, कस सधरं",एडमशन फॉर्म मं गलत हो गई कस सधरं
+vowel_drop_100pct,R4bbc343f,S7eaa2fff,admission,devanagari,एडमिशन लेटर कब मिलेगा,एडमशन लटर कब मलग,एडमशन लटर कब मलग
+vowel_drop_100pct,R8d7a823d,S30436792,fees,romanized,BTech ki fees kitni hai,BTch ki fs ktn hai,btch ki fs ktn hai
+vowel_drop_100pct,R2fecad69,S9b969ca8,fees,romanized,Can I pay the fee through UPI?,Can I pay the fee thrgh UP?,can i pay the fee thrgh up
+vowel_drop_100pct,R181255ee,Sdaf9f41a,fees,romanized,mera refund kab tak aayega,mr rfnd kab tak ayg,mr rfnd kab tak ayg
+vowel_drop_100pct,Rec37e64e,Sc7a714ce,fees,romanized,hostel ki fees alag se deni hoti hai kya,hstl ki fs alg se dn ht hai kya,hstl ki fs alg se dn ht hai kya
+vowel_drop_100pct,R05f56411,S64e35bfe,fees,romanized,backlog exam ka form fee kitna hai,bcklg exm ka frm fee ktn hai,bcklg exm ka frm fee ktn hai
+vowel_drop_100pct,Rf5f2084c,Se6907c3f,fees,romanized,Is there any fee waiver for girls?,Is thr any fee wvr for grls?,is thr any fee wvr for grls
+vowel_drop_100pct,R535d0585,See79e4f8,fees,devanagari,कुल खर्च कितना आएगा चार साल का,कल खर्च कतन आएग चर सल का,कल खर्च कतन आएग चर सल का
+vowel_drop_100pct,R9b9fdca6,S97effc13,fees,romanized,Is GST charged on tuition fees?,Is GST chrgd on ttn fs?,is gst chrgd on ttn fs
+vowel_drop_100pct,R16d92a02,S060a1c51,fees,romanized,bus fee kitni hai,bus fee ktn hai,bus fee ktn hai
+vowel_drop_100pct,Rfd485e7b,Sd3dd1b55,fees,romanized,admission cancel karne par kitna paisa wapas milega,admssn cncl krn par ktn ps wps mlg,admssn cncl krn par ktn ps wps mlg
+vowel_drop_100pct,Re68f1018,Sea46a0c4,fees,romanized,fees kitni,fs ktn,fs ktn
+vowel_drop_100pct,Rce2f53b9,Sb791ddf4,fees,romanized,fees bharne ki date badh gayi?,fs bhrn ki dt bdh gy?,fs bhrn ki dt bdh gy
+vowel_drop_100pct,R54129f09,S5aa9ca53,fees,romanized,fees mein se hostel ka paisa alag kaise dekhu,fs mn se hstl ka ps alg ks dkh,fs mn se hstl ka ps alg ks dkh
+vowel_drop_100pct,R39529aa5,S179542d6,fees,romanized,fee payment ka deadline miss ho gaya,fee pymnt ka ddln mss ho gy,fee pymnt ka ddln mss ho gy
+vowel_drop_100pct,R8478bbdd,S78b3a96e,fees,romanized,Which bank account should I transfer fees to?,Whch bnk accnt shld I trnsfr fs to?,whch bnk accnt shld i trnsfr fs to
+vowel_drop_100pct,Rbf1af649,S8d11c75c,fees,romanized,fee deposit slip lost ho gayi,fee dpst slp lst ho gy,fee dpst slp lst ho gy
+vowel_drop_100pct,R41dd1ad8,Sbb7b8c66,fees,romanized,revaluation ke liye paise kitne dene honge,rvltn ke ly ps ktn dn hng,rvltn ke ly ps ktn dn hng
+vowel_drop_100pct,Rc5eb5950,Sca6845d3,fees,romanized,late fee waiver request kaise karein,lt fee wvr rqst ks krn,lt fee wvr rqst ks krn
+vowel_drop_100pct,R2cd12a64,S7c3fcbdc,fees,romanized,is the fee same for all branches?,is the fee sm for all brnchs?,is the fee sm for all brnchs
+vowel_drop_100pct,R94924acb,Scb36475b,fees,romanized,fees kam karwani hai kisse milu,fs kam krwn hai kss ml,fs kam krwn hai kss ml
+vowel_drop_100pct,R5c883d50,Sbda6fb0b,fees,devanagari,ऑनलाइन फीस कैसे भरें,ऑनलइन फस कस भरं,ऑनलइन फस कस भरं
+vowel_drop_100pct,R0e4c9202,S64e828c7,fees,devanagari,फीस माफी के लिए क्या करना होगा,फस मफ के लए क्य करन हग,फस मफ के लए क्य करन हग
+vowel_drop_100pct,Rc73df9e4,Sba1ab3b2,fees,devanagari,पेमेंट हो गया लेकिन रसीद नहीं आई,पमंट हो गय लकन रसद नहं आई,पमंट हो गय लकन रसद नहं आई
+vowel_drop_100pct,R2251f57c,Se56b8cef,fees,devanagari,मार्कशीट बनवाने का शुल्क कितना है,मर्कशट बनवन का शल्क कतन है,मर्कशट बनवन का शल्क कतन है
+vowel_drop_100pct,R478c6993,Saaa82c65,fees,devanagari,छूट के बाद कुल फीस कितनी रहेगी,छट के बद कल फस कतन रहग,छट के बद कल फस कतन रहग
+vowel_drop_100pct,Rf1ffbb19,Scd57a9d1,hostel,romanized,hostel mein visitors allowed hain?,hstl mn vstrs allwd hn?,hstl mn vstrs allwd hn
+vowel_drop_100pct,R86002491,S6415456b,hostel,romanized,mess mein veg aur non-veg dono milta hai?,mss mn veg aur nn-vg dn mlt h?,mss mn veg aur nn vg dn mlt h
+vowel_drop_100pct,R96a19eba,S19e18d77,hostel,romanized,Is there a gym in the hostel?,Is thr a gym in the hstl?,is thr a gym in the hstl
+vowel_drop_100pct,R1babdfdb,S70a9ddd3,hostel,romanized,late entry ke liye permission chahiye?,lt entry ke ly prmssn chhy?,lt entry ke ly prmssn chhy
+vowel_drop_100pct,Rcdc37931,Se14d31d9,hostel,romanized,gate band kab hota hai hostel ka,gt bnd kab ht hai hstl ka,gt bnd kab ht hai hstl ka
+vowel_drop_100pct,R5551c834,S70837c91,hostel,romanized,bijli chali jaye to generator hai?,bjl chl jy to gnrtr h?,bjl chl jy to gnrtr h
+vowel_drop_100pct,R303bfe72,Scadb4ab0,hostel,romanized,power backup hai kya hostel mein,pwr bckp hai kya hstl mn,pwr bckp hai kya hstl mn
+vowel_drop_100pct,Rcb143f33,Sf3278ac5,hostel,romanized,hostel mein pani ki problem hai,hstl mn pn ki prblm hai,hstl mn pn ki prblm hai
+vowel_drop_100pct,R18047369,S293852a8,hostel,romanized,maintenance request kaise daalein hostel ke liye,mntnnc rqst ks dln hstl ke ly,mntnnc rqst ks dln hstl ke ly
+vowel_drop_100pct,R9b82e5b2,S4c56df11,hostel,romanized,room size kitna hota hai,rm sz ktn ht hai,rm sz ktn ht hai
+vowel_drop_100pct,R68f9f086,S5883e647,hostel,romanized,"bed, mattress hostel provide karta hai ya khud laana hai","bd, mttrss hstl prvd krt hai ya khd ln hai",bd mttrss hstl prvd krt hai ya khd ln hai
+vowel_drop_100pct,R15ca7528,S5e373eae,hostel,romanized,hostel ka internet speed kaisa hai,hstl ka intrnt spd ks hai,hstl ka intrnt spd ks hai
+vowel_drop_100pct,R27b60668,S3fe37a3d,hostel,romanized,walking distance mein hai kya hostel,wlkng dstnc mn hai kya hstl,wlkng dstnc mn hai kya hstl
+vowel_drop_100pct,R2ed1bb75,S7d9da4f9,hostel,devanagari,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्य लड़क लड़कयं के हॉस्टल मं जा सकत हं,क्य लड़क लड़कयं के हॉस्टल मं जा सकत हं
+vowel_drop_100pct,R27120013,Sd0ab95fd,hostel,romanized,smoking aur drinking hostel mein allowed hai?,smkng aur drnkng hstl mn allwd h?,smkng aur drnkng hstl mn allwd h
+vowel_drop_100pct,R574a0e1e,Sb06c8e1d,hostel,romanized,hostel mein party ya function ho sakta hai?,hstl mn prty ya fnctn ho skt h?,hstl mn prty ya fnctn ho skt h
+vowel_drop_100pct,Re9de77fe,S5b06429f,hostel,romanized,hostel application form kahan hai,hstl applctn frm khn hai,hstl applctn frm khn hai
+vowel_drop_100pct,Ra28a1b4b,S9b6bcb21,hostel,romanized,hostel ka area kaisa hai,hstl ka ar ks hai,hstl ka ar ks hai
+vowel_drop_100pct,Rafc510b4,S7056ada4,hostel,romanized,accommodation available?,accmmdtn avlbl?,accmmdtn avlbl
+vowel_drop_100pct,Rf861e869,S3a0daf15,hostel,romanized,need a room,nd a rm,nd a rm
+vowel_drop_100pct,R932a29cf,Sd13e1947,hostel,romanized,Rooms mein AC aur non-AC ka option milta hai?,Rms mn AC aur nn-C ka optn mlt h?,rms mn ac aur nn c ka optn mlt h
+vowel_drop_100pct,R00736c7c,Sae8cc1ca,hostel,devanagari,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल मं वई-फई मलत है क्य,हॉस्टल मं वई फई मलत है क्य
+vowel_drop_100pct,R27995cef,Sc3215b89,hostel,devanagari,हॉस्टल में खाना कैसा मिलता है,हॉस्टल मं खन कस मलत है,हॉस्टल मं खन कस मलत है
+vowel_drop_100pct,Rbabc86aa,S8b74f734,hostel,devanagari,वार्डन से कैसे मिलें,वर्डन से कस मलं,वर्डन से कस मलं
+vowel_drop_100pct,R2d69cd6d,Secb86b85,hostel,devanagari,क्या हॉस्टल में गर्म पानी आता है,क्य हॉस्टल मं गर्म पन आत है,क्य हॉस्टल मं गर्म पन आत है
+vowel_drop_100pct,R57d4fcf6,S6a788d98,exams,devanagari,परीक्षा कब से शुरू हो रही है,परक्ष कब से शर हो रह है,परक्ष कब से शर हो रह है
+vowel_drop_100pct,Rd42a7e73,S5273f8bc,exams,romanized,admit card kahan se download karein,admt crd khn se dwnld krn,admt crd khn se dwnld krn
+vowel_drop_100pct,R4e9b0330,S2860c597,exams,devanagari,एडमिट कार्ड में फोटो गलत है,एडमट कर्ड मं फट गलत है,एडमट कर्ड मं फट गलत है
+vowel_drop_100pct,R96323bfa,Sb1199165,exams,romanized,Where can I check my result?,Whr can I chck my rslt?,whr can i chck my rslt
+vowel_drop_100pct,R2b52a1c3,S7bf8a288,exams,devanagari,रिजल्ट कब घोषित होगा,रजल्ट कब घषत हग,रजल्ट कब घषत हग
+vowel_drop_100pct,Rd9b4429f,Seb3371f3,exams,romanized,fail hone par kya karna hoga,fl hn par kya krn hg,fl hn par kya krn hg
+vowel_drop_100pct,R7b9386da,Se4b9b995,exams,romanized,CSE 3rd sem ka syllabus,CSE 3rd sem ka syllbs,cse 3rd sem ka syllbs
+vowel_drop_100pct,R5612a397,S5c561b6f,exams,romanized,paper kitne marks ka hota hai,ppr ktn mrks ka ht hai,ppr ktn mrks ka ht hai
+vowel_drop_100pct,Ra64d62d2,Sfdbcdf25,exams,romanized,viva ki date batao,vv ki dt bt,vv ki dt bt
+vowel_drop_100pct,Rbdebcc8e,S6838e7e2,exams,romanized,"two exams on the same day hain, what to do","two exms on the sm day hn, wht to do",two exms on the sm day hn wht to do
+vowel_drop_100pct,Rceedc076,S025752e6,exams,romanized,convocation kab hoga,cnvctn kab hg,cnvctn kab hg
+vowel_drop_100pct,R435ca09b,S1b93b836,exams,romanized,result mein galti hai marks kam dikh rahe hain,rslt mn glt hai mrks kam dkh rh hn,rslt mn glt hai mrks kam dkh rh hn
+vowel_drop_100pct,Re509e850,S5a6efc9b,exams,romanized,result pe objection kaise daalein,rslt pe objctn ks dln,rslt pe objctn ks dln
+vowel_drop_100pct,Rf41f57c9,S9d148fb3,exams,romanized,aaj ka exam postpone ho gaya?,aaj ka exm pstpn ho gy?,aaj ka exm pstpn ho gy
+vowel_drop_100pct,Re668d28f,S2fea02e1,exams,romanized,ID card nahi hai exam ke liye to?,ID crd nh hai exm ke ly to?,id crd nh hai exm ke ly to
+vowel_drop_100pct,R9388e02a,S86fde2c2,exams,romanized,exam in Hindi medium allowed hai?,exm in Hnd mdm allwd h?,exm in hnd mdm allwd h
+vowel_drop_100pct,R5bb5de9b,S5d36bc06,exams,romanized,detained ho gaya to kya hota hai,dtnd ho gy to kya ht hai,dtnd ho gy to kya ht hai
+vowel_drop_100pct,Rfbf3201e,S8bc89139,exams,romanized,ATKT jaisa kuch hai kya,ATKT js kch hai kya,atkt js kch hai kya
+vowel_drop_100pct,Rd83228b3,S48ed596b,exams,romanized,seminar presentation marks mein count hota hai?,smnr prsnttn mrks mn cnt ht h?,smnr prsnttn mrks mn cnt ht h
+vowel_drop_100pct,Rb839c9c5,S835ac827,exams,romanized,paper ke baare mein puchna tha,ppr ke br mn pchn tha,ppr ke br mn pchn tha
+vowel_drop_100pct,Rb8a8fd23,S18db9b91,exams,romanized,result?,rslt?,rslt
+vowel_drop_100pct,Rd9f61f52,S72775ca6,exams,romanized,"exam fee jama kar di, ab admit card kab milega","exm fee jm kar di, ab admt crd kab mlg",exm fee jm kar di ab admt crd kab mlg
+vowel_drop_100pct,R11b2b3b8,S290006cd,exams,devanagari,परीक्षा केंद्र कहाँ बनाया गया है,परक्ष कंद्र कहँ बनय गय है,परक्ष कंद्र कहँ बनय गय है
+vowel_drop_100pct,Rb5da8884,S46ed1f6c,exams,devanagari,मार्कशीट में नाम गलत छपा है,मर्कशट मं नम गलत छप है,मर्कशट मं नम गलत छप है
+vowel_drop_100pct,Rf6fe1656,S045e86ef,exams,devanagari,परीक्षा में नकल करने पर क्या सजा मिलती है,परक्ष मं नकल करन पर क्य सज मलत है,परक्ष मं नकल करन पर क्य सज मलत है
+vowel_drop_100pct,Rfa5f6137,S3f9d7656,placement,romanized,placement percentage kya hai,plcmnt prcntg kya hai,plcmnt prcntg kya hai
+vowel_drop_100pct,R80b790cf,S0788f02f,placement,romanized,placement officer kaun hai,plcmnt offcr kn hai,plcmnt offcr kn hai
+vowel_drop_100pct,Rbedfa824,S8f7e1a55,placement,devanagari,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लसमंट के लए रजस्ट्रशन कब हग,प्लसमंट के लए रजस्ट्रशन कब हग
+vowel_drop_100pct,R327d0fa3,S5e34d846,placement,romanized,active backlog ke saath company mein apply kar sakte hain,actv bcklg ke sth cmpny mn apply kar skt hn,actv bcklg ke sth cmpny mn apply kar skt hn
+vowel_drop_100pct,Rb75963c8,S4e28caa5,placement,romanized,placement training kab se shuru hoti hai,plcmnt trnng kab se shr ht hai,plcmnt trnng kab se shr ht hai
+vowel_drop_100pct,Radc9ffeb,S490f378d,placement,romanized,internship kab karni hoti hai,intrnshp kab krn ht hai,intrnshp kab krn ht hai
+vowel_drop_100pct,R99a22dda,S2bfd4914,placement,romanized,selection ke baad company wapas le sakti hai?,slctn ke bd cmpny wps le skt h?,slctn ke bd cmpny wps le skt h
+vowel_drop_100pct,R9ac6d07a,S545e17c2,placement,romanized,joining date company deti hai ya college,jnng dt cmpny dt hai ya cllg,jnng dt cmpny dt hai ya cllg
+vowel_drop_100pct,R38e43d2d,S8b86ef3b,placement,romanized,next campus drive kab hogi,nxt cmps drv kab hg,nxt cmps drv kab hg
+vowel_drop_100pct,Ra2efc336,S4ef325c4,placement,devanagari,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपन ड्रइव का शड्यल कहँ मलग,कंपन ड्रइव का शड्यल कहँ मलग
+vowel_drop_100pct,Rf44d5359,S91cffaf3,placement,romanized,placement portal pe password reset,plcmnt prtl pe psswrd rst,plcmnt prtl pe psswrd rst
+vowel_drop_100pct,Re0c7b1fd,Sa3d7318e,placement,romanized,higher studies ke liye guidance milti hai kya,hghr stds ke ly gdnc mlt hai kya,hghr stds ke ly gdnc mlt hai kya
+vowel_drop_100pct,R9eabf0d0,S74e15800,placement,romanized,dress code interview ke time,drss cd intrvw ke tm,drss cd intrvw ke tm
+vowel_drop_100pct,Ra9750d63,S81a57d1e,placement,romanized,placement mein relocation ka option?,plcmnt mn rlctn ka optn?,plcmnt mn rlctn ka optn
+vowel_drop_100pct,R25404abf,S4858055c,placement,romanized,placement ke liye kya skills seekhni chahiye,plcmnt ke ly kya sklls skhn chhy,plcmnt ke ly kya sklls skhn chhy
+vowel_drop_100pct,R92f18476,Se36c5dd3,placement,romanized,certifications se placement mein help milti hai?,crtfctns se plcmnt mn hlp mlt h?,crtfctns se plcmnt mn hlp mlt h
+vowel_drop_100pct,R3c9f8c4c,S5a8b4c80,placement,romanized,placement details,plcmnt dtls,plcmnt dtls
+vowel_drop_100pct,R306f66c8,S64e3566b,placement,devanagari,नौकरी,नकर,नकर
+vowel_drop_100pct,Raa24e876,S0a0497d0,placement,romanized,placement cell ka time,plcmnt cll ka tm,plcmnt cll ka tm
+vowel_drop_100pct,R2ef1abfc,Sed65562b,placement,romanized,cover letter ki zaroorat hai?,cvr lttr ki zrrt h?,cvr lttr ki zrrt h
+vowel_drop_100pct,Rc672e704,S124769a5,placement,devanagari,एक छात्र को कितने ऑफर मिल सकते हैं,एक छत्र को कतन ऑफर मल सकत हं,एक छत्र को कतन ऑफर मल सकत हं
+vowel_drop_100pct,R46056176,S04671c34,placement,devanagari,फ्रेशर की सैलरी कितनी होती है,फ्रशर की सलर कतन हत है,फ्रशर की सलर कतन हत है
+vowel_drop_100pct,Rc2005a1a,Sd4bee1f3,scholarships,devanagari,एससी एसटी छात्रों के लिए छात्रवृत्ति,एसस एसट छत्रं के लए छत्रवृत्त,एसस एसट छत्रं के लए छत्रवृत्त
+vowel_drop_100pct,R69bd1834,Sdbef9fcc,scholarships,romanized,minority scholarship ke liye eligibility,mnrty schlrshp ke ly elgblty,mnrty schlrshp ke ly elgblty
+vowel_drop_100pct,Rc50d7c0d,Sce4acc77,scholarships,romanized,girls ke liye koi scholarship hai,grls ke ly koi schlrshp hai,grls ke ly koi schlrshp hai
+vowel_drop_100pct,Ra07074e2,S8d371681,scholarships,romanized,scholarship portal login nahi ho raha,schlrshp prtl lgn nh ho rh,schlrshp prtl lgn nh ho rh
+vowel_drop_100pct,R604e41bb,S9cd94433,scholarships,romanized,income limit kitni hai scholarship ke liye,incm lmt ktn hai schlrshp ke ly,incm lmt ktn hai schlrshp ke ly
+vowel_drop_100pct,Rda971682,S28781959,scholarships,romanized,scholarship kitne saal tak milti hai,schlrshp ktn sl tak mlt hai,schlrshp ktn sl tak mlt hai
+vowel_drop_100pct,R40c4d82e,S9e566e59,scholarships,romanized,scholarship status kaise check karein,schlrshp stts ks chck krn,schlrshp stts ks chck krn
+vowel_drop_100pct,R05f43b18,Sc5bf335a,scholarships,romanized,scholarship disbursement kab hoga,schlrshp dsbrsmnt kab hg,schlrshp dsbrsmnt kab hg
+vowel_drop_100pct,R3a40f98b,S663b9d2b,scholarships,romanized,scholarship paisa account mein nahi aaya,schlrshp ps accnt mn nh ay,schlrshp ps accnt mn nh ay
+vowel_drop_100pct,R477d3d15,Sf2389d0f,scholarships,romanized,scholarship ki rashi kitni hai,schlrshp ki rsh ktn hai,schlrshp ki rsh ktn hai
+vowel_drop_100pct,Rbba76549,S913a9918,scholarships,romanized,scholarship ka paisa college ko jata hai ya mere account mein,schlrshp ka ps cllg ko jt hai ya mr accnt mn,schlrshp ka ps cllg ko jt hai ya mr accnt mn
+vowel_drop_100pct,R496f6d5d,S7040ba4b,scholarships,romanized,UGC NET fellowship ke liye college ki taraf se help,UGC NET fllwshp ke ly cllg ki trf se hlp,ugc net fllwshp ke ly cllg ki trf se hlp
+vowel_drop_100pct,Rc2f3d014,S596b3cf3,scholarships,romanized,college scholarship ke liye alag form hai?,cllg schlrshp ke ly alg frm h?,cllg schlrshp ke ly alg frm h
+vowel_drop_100pct,R2c657204,Sbaa7af00,scholarships,romanized,12th mein 90 percent aaye to scholarship?,12th mn 90 prcnt ay to schlrshp?,12th mn num prcnt ay to schlrshp
+vowel_drop_100pct,Ra1da3033,S2f40522a,scholarships,romanized,CGPA gir gaya to scholarship band ho jayegi?,CGP gir gy to schlrshp bnd ho jyg?,cgp gir gy to schlrshp bnd ho jyg
+vowel_drop_100pct,R42e9ef62,Scdbb2a97,scholarships,romanized,loan ka form kahan bharein,ln ka frm khn bhrn,ln ka frm khn bhrn
+vowel_drop_100pct,R2c12dbe0,S3aa7a18f,scholarships,romanized,construction worker ke bachchon ke liye yojana,cnstrctn wrkr ke bchchn ke ly yjn,cnstrctn wrkr ke bchchn ke ly yjn
+vowel_drop_100pct,R7dc0bbcb,Se03457c3,scholarships,romanized,scholarship verification kab hota hai,schlrshp vrfctn kab ht hai,schlrshp vrfctn kab ht hai
+vowel_drop_100pct,R9d15adff,S4b90926a,scholarships,devanagari,छात्रवृत्ति,छत्रवृत्त,छत्रवृत्त
+vowel_drop_100pct,Rec5d73f2,S24d02030,scholarships,devanagari,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मरट स्कॉलरशप के लए कतन अंक चहए,मरट स्कॉलरशप के लए कतन अंक चहए
+vowel_drop_100pct,R38a994f7,S91baf46f,scholarships,devanagari,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरशप की अंतम तरख क्य है,स्कॉलरशप की अंतम तरख क्य है
+vowel_drop_100pct,R50a230af,Sae9e5518,scholarships,devanagari,खिलाड़ियों के लिए छात्रवृत्ति,खलड़यं के लए छत्रवृत्त,खलड़यं के लए छत्रवृत्त
+vowel_drop_100pct,R5e2ac190,S585f73ef,scholarships,devanagari,राज्य सरकार की छात्रवृत्ति योजना,रज्य सरकर की छत्रवृत्त यजन,रज्य सरकर की छत्रवृत्त यजन
+vowel_drop_100pct,Rb609dfec,Sd05717df,scholarships,devanagari,नई स्कॉलरशिप योजना की जानकारी,नई स्कॉलरशप यजन की जनकर,नई स्कॉलरशप यजन की जनकर
+vowel_drop_100pct,Redc2fb0f,Se7f652e3,out_of_scope,devanagari,आज का मौसम कैसा है,आज का मसम कस है,आज का मसम कस है
+vowel_drop_100pct,R1b0f3af9,S570805f9,out_of_scope,devanagari,सचिन तेंदुलकर कौन हैं,सचन तंदलकर कन हं,सचन तंदलकर कन हं
+vowel_drop_100pct,R68181b0f,S994dca16,out_of_scope,devanagari,मुझे कुछ पूछना है,मझ कछ पछन है,मझ कछ पछन है
+vowel_drop_100pct,R177edbdb,S076e7ef3,out_of_scope,devanagari,जानकारी चाहिए,जनकर चहए,जनकर चहए
+vowel_drop_100pct,R3643a01d,S43c8404f,out_of_scope,devanagari,हैलो,हल,हल
+vowel_drop_100pct,Ra72c5add,S98c67597,out_of_scope,devanagari,खेल का मैदान कहाँ है,खल का मदन कहँ है,खल का मदन कहँ है
+vowel_drop_100pct,R452ff0b9,Sc0bac34b,out_of_scope,devanagari,सुनिए,सनए,सनए
+vowel_drop_100pct,Rf5cf5de0,S0997ae65,out_of_scope,romanized,hello bhai,hll bh,hll bh
+vowel_drop_100pct,Ra4de57ac,S79fe516d,out_of_scope,romanized,kya tum thak gaye,kya tum thk gy,kya tum thk gy
+vowel_drop_100pct,R1042f2f2,S994e22c6,out_of_scope,romanized,bus pass kaise banta hai,bus pss ks bnt hai,bus pss ks bnt hai
+vowel_drop_100pct,R61ba5b61,S5dfedbcd,out_of_scope,romanized,college ki bus ka route,cllg ki bus ka rt,cllg ki bus ka rt
+vowel_drop_100pct,R372ab5cb,S9268f1de,out_of_scope,romanized,campus mein doctor kab baithte hain,cmps mn dctr kab btht hn,cmps mn dctr kab btht hn
+vowel_drop_100pct,R5e369c24,S2e610f0e,out_of_scope,romanized,stationery ki shop hai kya,sttnry ki shp hai kya,sttnry ki shp hai kya
+vowel_drop_100pct,Rbc6376d7,Sac19d15b,out_of_scope,romanized,parking ki suvidha hai kya,prkng ki svdh hai kya,prkng ki svdh hai kya
+vowel_drop_100pct,R3fbda1ba,S87aa4250,out_of_scope,romanized,college ki website kya hai,cllg ki wbst kya hai,cllg ki wbst kya hai
+vowel_drop_100pct,R30b4c1e1,S78b1f50f,out_of_scope,romanized,canteen ka timing,cntn ka tmng,cntn ka tmng
+vowel_drop_100pct,Rea7d7a36,S77450dec,out_of_scope,romanized,sensex kitna hai,snsx ktn hai,snsx ktn hai
+vowel_drop_100pct,R1180d2d2,Se83360c0,out_of_scope,romanized,mere girlfriend se jhagda ho gaya,mr grlfrnd se jhgd ho gy,mr grlfrnd se jhgd ho gy
+vowel_drop_100pct,Re71b0501,S2a0b4fa6,out_of_scope,romanized,Delhi ka mausam,Dlh ka msm,dlh ka msm
+vowel_drop_100pct,Re65b4ea2,Sae5b234d,out_of_scope,romanized,ye kya hai,ye kya hai,ye kya hai
+vowel_drop_100pct,R68cc66ba,S6eead187,out_of_scope,romanized,haan,hn,hn
+vowel_drop_100pct,Rc25f7662,S4f1af42d,out_of_scope,romanized,urgent hai,urgnt hai,urgnt hai
+vowel_drop_100pct,R60ffdd35,S21e2ddd6,out_of_scope,romanized,info,inf,inf
+random_casing,R63c328d0,S9530cc33,admission,devanagari,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,बी टेक में एडमिशन के लिए क्या योग्यता चाहिए
+random_casing,R33f4a2c4,S9ebd6eb7,admission,romanized,NRI quota hai kya,Nri qUoTa hAI kya,nri quota hai kya
+random_casing,R429bcf83,Saa73c18d,admission,romanized,M.Tech admission ke liye GATE zaroori hai kya,m.tECH aDmisSion Ke Liye GaTe ZarOoRI hAi kyA,mtech admission ke liye gate zaroori hai kya
+random_casing,R8aa4933a,Sc0b95162,admission,romanized,original documents verification kab hoga,ORiGINal dOcuMeNts vEriFICATion KAb HogA,original documents verification kab hoga
+random_casing,R4131cab9,S462f3f97,admission,romanized,mid session admission possible hai kya,miD sessIoN AdMIsSion possible HaI Kya,mid session admission possible hai kya
+random_casing,Rfb36f86c,Sebb343dd,admission,romanized,Do you accept direct admission under management quota?,do yoU aCcePt DiREct AdMISsiOn UndeR MaNAgeMenT quoTA?,do you accept direct admission under management quota
+random_casing,R73d851b9,Se3d5825f,admission,romanized,admission test ka syllabus kya hai,admISsION tESt KA sylLaBUs KYA hAI,admission test ka syllabus kya hai
+random_casing,R7b502e54,S0d54772a,admission,romanized,"hum dusre state se hain, domicile ka kya hoga","hUM dUsre StatE SE HAin, dOMiCilE Ka Kya hOGa",hum dusre state se hain domicile ka kya hoga
+random_casing,R6e1c6cd9,Se17c5c02,admission,romanized,How many rounds of counselling are there?,HOw MANY rOuNdS of cOUnSElling arE thErE?,how many rounds of counselling are there
+random_casing,R441381bb,Sfde0e1c8,admission,romanized,bhai admission lena hai kya karna padega,bhAI ADmissIOn LENa HAi kyA KArnA PaDEgA,bhai admission lena hai kya karna padega
+random_casing,R37b1e34d,Sadcb8295,admission,romanized,Which entrance exam is accepted for M.Sc?,whIch entRanCe eXAm Is ACcEPteD FOR m.Sc?,which entrance exam is accepted for msc
+random_casing,Re364914e,Se19fc58f,admission,romanized,admission ke liye bank account chahiye?,aDmIssiON KE lIYE Bank aCCOunt cHAhiYe?,admission ke liye bank account chahiye
+random_casing,Rde2d4235,S38cbbc6b,admission,romanized,admission session 2027-28 ka prospectus kahan milega,admissION SEsSion 2027-28 KA ProSPEcTUS KAhan miLEGa,admission session num num ka prospectus kahan milega
+random_casing,Rf4dda2c7,See619e71,admission,romanized,parents ka income proof zaroori hai admission mein?,PaReNts kA iNCome PrOOf ZarOORI HaI ADmiSsIoN MEIn?,parents ka income proof zaroori hai admission mein
+random_casing,Rb778e0e2,S0a7c0a08,admission,romanized,courses ki list bhej do,cOURsEs kI lisT bhEj do,courses ki list bhej do
+random_casing,R6af57b93,S6630eda0,admission,romanized,sports quota se admission kaise milega,SpoRTS qUoTA SE admisSIOn KAISe milEGA,sports quota se admission kaise milega
+random_casing,R24ddc8c1,S6ab4cc79,admission,devanagari,कोई डिप्लोमा कोर्स भी है क्या,कोई डिप्लोमा कोर्स भी है क्या,कोई डिप्लोमा कोर्स भी है क्या
+random_casing,Rd9dd20fa,S035c13b3,admission,romanized,BTech lateral entry ki seats,Btech LATErAL eNtry Ki sEAts,btech lateral entry ki seats
+random_casing,Rc671ad59,S739abb74,admission,devanagari,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्या एडमिशन के लिए इंटरव्यू देना होगा
+random_casing,R96bdd2ec,Sf7bf4e36,admission,romanized,documents ki photocopy kitni lagegi,docUmenTs kI PHotocOpY KitNi LagegI,documents ki photocopy kitni lagegi
+random_casing,R7b0d32ca,S1a54d189,admission,devanagari,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी
+random_casing,R27b9b942,S19b99a07,admission,romanized,Do you offer integrated BTech-MTech?,do yOu OfFER IntEGrAtEd BTecH-mtech?,do you offer integrated btech mtech
+random_casing,R47131cca,Scdfb6f55,admission,devanagari,"एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें","एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें",एडमिशन फॉर्म में गलती हो गई कैसे सुधारें
+random_casing,R4bbc343f,S7eaa2fff,admission,devanagari,एडमिशन लेटर कब मिलेगा,एडमिशन लेटर कब मिलेगा,एडमिशन लेटर कब मिलेगा
+random_casing,R8d7a823d,S30436792,fees,romanized,BTech ki fees kitni hai,bteCh kI feEs KITNI HAi,btech ki fees kitni hai
+random_casing,R2fecad69,S9b969ca8,fees,romanized,Can I pay the fee through UPI?,CAN I pAY THe FEE THrOUgh UPi?,can i pay the fee through upi
+random_casing,R181255ee,Sdaf9f41a,fees,romanized,mera refund kab tak aayega,meRa REfUnD kAb tak aayegA,mera refund kab tak aayega
+random_casing,Rec37e64e,Sc7a714ce,fees,romanized,hostel ki fees alag se deni hoti hai kya,HOstEl ki feeS ALAg sE DEni HOTi hai kYa,hostel ki fees alag se deni hoti hai kya
+random_casing,R05f56411,S64e35bfe,fees,romanized,backlog exam ka form fee kitna hai,bACklog ExAM ka fORM feE KItna HaI,backlog exam ka form fee kitna hai
+random_casing,Rf5f2084c,Se6907c3f,fees,romanized,Is there any fee waiver for girls?,is tHERe ANY FEE WaIveR for GIrlS?,is there any fee waiver for girls
+random_casing,R535d0585,See79e4f8,fees,devanagari,कुल खर्च कितना आएगा चार साल का,कुल खर्च कितना आएगा चार साल का,कुल खर्च कितना आएगा चार साल का
+random_casing,R9b9fdca6,S97effc13,fees,romanized,Is GST charged on tuition fees?,Is gst charGED ON TuITiOn fEeS?,is gst charged on tuition fees
+random_casing,R16d92a02,S060a1c51,fees,romanized,bus fee kitni hai,bUS FEe KItni HAi,bus fee kitni hai
+random_casing,Rfd485e7b,Sd3dd1b55,fees,romanized,admission cancel karne par kitna paisa wapas milega,AdMIsSION cANcEL KARNE par KITna PAiSA waPAs miLegA,admission cancel karne par kitna paisa wapas milega
+random_casing,Re68f1018,Sea46a0c4,fees,romanized,fees kitni,feeS KitNI,fees kitni
+random_casing,Rce2f53b9,Sb791ddf4,fees,romanized,fees bharne ki date badh gayi?,feEs bharne ki dAtE badH gAYi?,fees bharne ki date badh gayi
+random_casing,R54129f09,S5aa9ca53,fees,romanized,fees mein se hostel ka paisa alag kaise dekhu,FeEs meIN se hoSTEL ka paISA alag KAISE deKhU,fees mein se hostel ka paisa alag kaise dekhu
+random_casing,R39529aa5,S179542d6,fees,romanized,fee payment ka deadline miss ho gaya,FeE PayMENt KA DeADlINe mISs hO gAYA,fee payment ka deadline miss ho gaya
+random_casing,R8478bbdd,S78b3a96e,fees,romanized,Which bank account should I transfer fees to?,WhiCH BANK AcCouNt shouLd i transFER fees to?,which bank account should i transfer fees to
+random_casing,Rbf1af649,S8d11c75c,fees,romanized,fee deposit slip lost ho gayi,fEE dePoSIt SLIp lOST hO GAyI,fee deposit slip lost ho gayi
+random_casing,R41dd1ad8,Sbb7b8c66,fees,romanized,revaluation ke liye paise kitne dene honge,revALUAtioN KE lIye PaiSE Kitne DENE Honge,revaluation ke liye paise kitne dene honge
+random_casing,Rc5eb5950,Sca6845d3,fees,romanized,late fee waiver request kaise karein,laTe FEe WAIVER ReQUESt kaISE KaREIn,late fee waiver request kaise karein
+random_casing,R2cd12a64,S7c3fcbdc,fees,romanized,is the fee same for all branches?,IS THE Fee SAMe for ALl BrAncHES?,is the fee same for all branches
+random_casing,R94924acb,Scb36475b,fees,romanized,fees kam karwani hai kisse milu,FEEs kAM kARwaNI hAi kisSe MilU,fees kam karwani hai kisse milu
+random_casing,R5c883d50,Sbda6fb0b,fees,devanagari,ऑनलाइन फीस कैसे भरें,ऑनलाइन फीस कैसे भरें,ऑनलाइन फीस कैसे भरें
+random_casing,R0e4c9202,S64e828c7,fees,devanagari,फीस माफी के लिए क्या करना होगा,फीस माफी के लिए क्या करना होगा,फीस माफी के लिए क्या करना होगा
+random_casing,Rc73df9e4,Sba1ab3b2,fees,devanagari,पेमेंट हो गया लेकिन रसीद नहीं आई,पेमेंट हो गया लेकिन रसीद नहीं आई,पेमेंट हो गया लेकिन रसीद नहीं आई
+random_casing,R2251f57c,Se56b8cef,fees,devanagari,मार्कशीट बनवाने का शुल्क कितना है,मार्कशीट बनवाने का शुल्क कितना है,मार्कशीट बनवाने का शुल्क कितना है
+random_casing,R478c6993,Saaa82c65,fees,devanagari,छूट के बाद कुल फीस कितनी रहेगी,छूट के बाद कुल फीस कितनी रहेगी,छूट के बाद कुल फीस कितनी रहेगी
+random_casing,Rf1ffbb19,Scd57a9d1,hostel,romanized,hostel mein visitors allowed hain?,hoStEl mein VisiTOrs aLloWeD HAIn?,hostel mein visitors allowed hain
+random_casing,R86002491,S6415456b,hostel,romanized,mess mein veg aur non-veg dono milta hai?,MESS MeIN Veg AUr NoN-veG Dono miLTa HAi?,mess mein veg aur non veg dono milta hai
+random_casing,R96a19eba,S19e18d77,hostel,romanized,Is there a gym in the hostel?,iS TheRE a GYM in THE HOSTEL?,is there a gym in the hostel
+random_casing,R1babdfdb,S70a9ddd3,hostel,romanized,late entry ke liye permission chahiye?,LaTE entry Ke liYE pERmiSsioN cHAHiyE?,late entry ke liye permission chahiye
+random_casing,Rcdc37931,Se14d31d9,hostel,romanized,gate band kab hota hai hostel ka,gATE banD KAb hOta hai HOsTEl KA,gate band kab hota hai hostel ka
+random_casing,R5551c834,S70837c91,hostel,romanized,bijli chali jaye to generator hai?,bIjLi ChaLI jAYe To gEnEratoR HAI?,bijli chali jaye to generator hai
+random_casing,R303bfe72,Scadb4ab0,hostel,romanized,power backup hai kya hostel mein,POwER baCkup haI KyA HoSTel MeIN,power backup hai kya hostel mein
+random_casing,Rcb143f33,Sf3278ac5,hostel,romanized,hostel mein pani ki problem hai,hosTeL mEiN PanI ki prOBLeM hAi,hostel mein pani ki problem hai
+random_casing,R18047369,S293852a8,hostel,romanized,maintenance request kaise daalein hostel ke liye,mAINTeNanCe ReQueSt KAISE daAlein HOSteL kE liyE,maintenance request kaise daalein hostel ke liye
+random_casing,R9b82e5b2,S4c56df11,hostel,romanized,room size kitna hota hai,rOoM SIze kiTnA hOtA haI,room size kitna hota hai
+random_casing,R68f9f086,S5883e647,hostel,romanized,"bed, mattress hostel provide karta hai ya khud laana hai","BeD, mAttresS hoSteL PrOvIDe kaRTa hai yA KHUD LaANa haI",bed mattress hostel provide karta hai ya khud laana hai
+random_casing,R15ca7528,S5e373eae,hostel,romanized,hostel ka internet speed kaisa hai,HOstEL KA IntErNEt SPeeD kaIsA haI,hostel ka internet speed kaisa hai
+random_casing,R27b60668,S3fe37a3d,hostel,romanized,walking distance mein hai kya hostel,WalkiNG DIsTAnCe mEIn HAI KYA HOsteL,walking distance mein hai kya hostel
+random_casing,R2ed1bb75,S7d9da4f9,hostel,devanagari,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं
+random_casing,R27120013,Sd0ab95fd,hostel,romanized,smoking aur drinking hostel mein allowed hai?,sMOkinG auR dRiNKiNg Hostel mEIn alLOWed HaI?,smoking aur drinking hostel mein allowed hai
+random_casing,R574a0e1e,Sb06c8e1d,hostel,romanized,hostel mein party ya function ho sakta hai?,hoSTeL meIN PARTy Ya fUnCTiON hO saKTa HaI?,hostel mein party ya function ho sakta hai
+random_casing,Re9de77fe,S5b06429f,hostel,romanized,hostel application form kahan hai,hOSTEl applicaTion fORM KahAN hAi,hostel application form kahan hai
+random_casing,Ra28a1b4b,S9b6bcb21,hostel,romanized,hostel ka area kaisa hai,HostEL Ka Area kAIsa HaI,hostel ka area kaisa hai
+random_casing,Rafc510b4,S7056ada4,hostel,romanized,accommodation available?,AcCOMmodaTion AvaIlAbLE?,accommodation available
+random_casing,Rf861e869,S3a0daf15,hostel,romanized,need a room,neEd A rOoM,need a room
+random_casing,R932a29cf,Sd13e1947,hostel,romanized,Rooms mein AC aur non-AC ka option milta hai?,RoOMs mEin Ac AuR NOn-Ac KA OPTIoN mIlTa Hai?,rooms mein ac aur non ac ka option milta hai
+random_casing,R00736c7c,Sae8cc1ca,hostel,devanagari,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल में वाई फाई मिलता है क्या
+random_casing,R27995cef,Sc3215b89,hostel,devanagari,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खाना कैसा मिलता है
+random_casing,Rbabc86aa,S8b74f734,hostel,devanagari,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें,वार्डन से कैसे मिलें
+random_casing,R2d69cd6d,Secb86b85,hostel,devanagari,क्या हॉस्टल में गर्म पानी आता है,क्या हॉस्टल में गर्म पानी आता है,क्या हॉस्टल में गर्म पानी आता है
+random_casing,R57d4fcf6,S6a788d98,exams,devanagari,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शुरू हो रही है
+random_casing,Rd42a7e73,S5273f8bc,exams,romanized,admit card kahan se download karein,AdMIT cARd KAhAn SE DoWNlOad KAreIN,admit card kahan se download karein
+random_casing,R4e9b0330,S2860c597,exams,devanagari,एडमिट कार्ड में फोटो गलत है,एडमिट कार्ड में फोटो गलत है,एडमिट कार्ड में फोटो गलत है
+random_casing,R96323bfa,Sb1199165,exams,romanized,Where can I check my result?,wHeRe CAN i chECk MY RESuLT?,where can i check my result
+random_casing,R2b52a1c3,S7bf8a288,exams,devanagari,रिजल्ट कब घोषित होगा,रिजल्ट कब घोषित होगा,रिजल्ट कब घोषित होगा
+random_casing,Rd9b4429f,Seb3371f3,exams,romanized,fail hone par kya karna hoga,FaIl hoNe Par KyA KARna hoGA,fail hone par kya karna hoga
+random_casing,R7b9386da,Se4b9b995,exams,romanized,CSE 3rd sem ka syllabus,CsE 3RD sEM kA SyLlAbuS,cse 3rd sem ka syllabus
+random_casing,R5612a397,S5c561b6f,exams,romanized,paper kitne marks ka hota hai,PAPeR kitnE marKS ka HOta hAi,paper kitne marks ka hota hai
+random_casing,Ra64d62d2,Sfdbcdf25,exams,romanized,viva ki date batao,vIVa Ki daTE BaTao,viva ki date batao
+random_casing,Rbdebcc8e,S6838e7e2,exams,romanized,"two exams on the same day hain, what to do","two EXaMs ON The SamE DaY HaIN, wHat To DO",two exams on the same day hain what to do
+random_casing,Rceedc076,S025752e6,exams,romanized,convocation kab hoga,CoNvOCatiON kab HoGA,convocation kab hoga
+random_casing,R435ca09b,S1b93b836,exams,romanized,result mein galti hai marks kam dikh rahe hain,REsuLt mEIN gaLTI haI MaRKs KAm dIKH rAHe HAin,result mein galti hai marks kam dikh rahe hain
+random_casing,Re509e850,S5a6efc9b,exams,romanized,result pe objection kaise daalein,resuLt Pe OBJectIOn KAISe DAAlEiN,result pe objection kaise daalein
+random_casing,Rf41f57c9,S9d148fb3,exams,romanized,aaj ka exam postpone ho gaya?,AAj kA eXam POStPOnE HO Gaya?,aaj ka exam postpone ho gaya
+random_casing,Re668d28f,S2fea02e1,exams,romanized,ID card nahi hai exam ke liye to?,ID caRd NAHI hai ExAM ke LiyE To?,id card nahi hai exam ke liye to
+random_casing,R9388e02a,S86fde2c2,exams,romanized,exam in Hindi medium allowed hai?,eXAm In HiNdi MeDiUm aLLoWeD haI?,exam in hindi medium allowed hai
+random_casing,R5bb5de9b,S5d36bc06,exams,romanized,detained ho gaya to kya hota hai,dETAiNED ho gAya to KYa hOtA hAi,detained ho gaya to kya hota hai
+random_casing,Rfbf3201e,S8bc89139,exams,romanized,ATKT jaisa kuch hai kya,AtkT JaisA KucH haI kyA,atkt jaisa kuch hai kya
+random_casing,Rd83228b3,S48ed596b,exams,romanized,seminar presentation marks mein count hota hai?,SeminAR PREsEntaTiON MArKs MeIN COUnt hOta Hai?,seminar presentation marks mein count hota hai
+random_casing,Rb839c9c5,S835ac827,exams,romanized,paper ke baare mein puchna tha,pAPER ke Baare mEiN pUCHnA thA,paper ke baare mein puchna tha
+random_casing,Rb8a8fd23,S18db9b91,exams,romanized,result?,REsulT?,result
+random_casing,Rd9f61f52,S72775ca6,exams,romanized,"exam fee jama kar di, ab admit card kab milega","ExAM fEE jAMa KaR DI, AB AdmIt cARd kAB MileGa",exam fee jama kar di ab admit card kab milega
+random_casing,R11b2b3b8,S290006cd,exams,devanagari,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा केंद्र कहाँ बनाया गया है
+random_casing,Rb5da8884,S46ed1f6c,exams,devanagari,मार्कशीट में नाम गलत छपा है,मार्कशीट में नाम गलत छपा है,मार्कशीट में नाम गलत छपा है
+random_casing,Rf6fe1656,S045e86ef,exams,devanagari,परीक्षा में नकल करने पर क्या सजा मिलती है,परीक्षा में नकल करने पर क्या सजा मिलती है,परीक्षा में नकल करने पर क्या सजा मिलती है
+random_casing,Rfa5f6137,S3f9d7656,placement,romanized,placement percentage kya hai,PlAcemEnT PercEntage kYa Hai,placement percentage kya hai
+random_casing,R80b790cf,S0788f02f,placement,romanized,placement officer kaun hai,pLACEmEnT oFfIceR Kaun hAI,placement officer kaun hai
+random_casing,Rbedfa824,S8f7e1a55,placement,devanagari,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा
+random_casing,R327d0fa3,S5e34d846,placement,romanized,active backlog ke saath company mein apply kar sakte hain,ACtIve bacKLog Ke SaAtH COMPanY MEiN aPPLy kar SakTe hain,active backlog ke saath company mein apply kar sakte hain
+random_casing,Rb75963c8,S4e28caa5,placement,romanized,placement training kab se shuru hoti hai,plaCemEnt tRAINIng kaB Se SHuRU HOTI HAI,placement training kab se shuru hoti hai
+random_casing,Radc9ffeb,S490f378d,placement,romanized,internship kab karni hoti hai,iNTeRnshiP KAB karni hoTi HAI,internship kab karni hoti hai
+random_casing,R99a22dda,S2bfd4914,placement,romanized,selection ke baad company wapas le sakti hai?,SelectiON ke BaaD cOMPany WApAS lE sAKTI haI?,selection ke baad company wapas le sakti hai
+random_casing,R9ac6d07a,S545e17c2,placement,romanized,joining date company deti hai ya college,joIniNg DatE COMpAnY DEti HaI yA COllEgE,joining date company deti hai ya college
+random_casing,R38e43d2d,S8b86ef3b,placement,romanized,next campus drive kab hogi,neXT cAMpuS driVE KaB hOGi,next campus drive kab hogi
+random_casing,Ra2efc336,S4ef325c4,placement,devanagari,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा
+random_casing,Rf44d5359,S91cffaf3,placement,romanized,placement portal pe password reset,pLacemENt pOrTal pe PasswOrD rESET,placement portal pe password reset
+random_casing,Re0c7b1fd,Sa3d7318e,placement,romanized,higher studies ke liye guidance milti hai kya,HIGhER StudIeS kE liYe GuiDAnCE miLTI HAi Kya,higher studies ke liye guidance milti hai kya
+random_casing,R9eabf0d0,S74e15800,placement,romanized,dress code interview ke time,drESS CODE iNTervieW KE TiME,dress code interview ke time
+random_casing,Ra9750d63,S81a57d1e,placement,romanized,placement mein relocation ka option?,pLACEMent Mein rELOcATIoN KA optIOn?,placement mein relocation ka option
+random_casing,R25404abf,S4858055c,placement,romanized,placement ke liye kya skills seekhni chahiye,PlaCement ke lIYe kYa SkILlS SEeKhni CHAHIYE,placement ke liye kya skills seekhni chahiye
+random_casing,R92f18476,Se36c5dd3,placement,romanized,certifications se placement mein help milti hai?,cerTIfIcAtIonS sE plaCeMENt meiN HelP MiLtI HAi?,certifications se placement mein help milti hai
+random_casing,R3c9f8c4c,S5a8b4c80,placement,romanized,placement details,pLAcemEnt DetaIlS,placement details
+random_casing,R306f66c8,S64e3566b,placement,devanagari,नौकरी,नौकरी,नौकरी
+random_casing,Raa24e876,S0a0497d0,placement,romanized,placement cell ka time,PLacemeNT celL KA TIME,placement cell ka time
+random_casing,R2ef1abfc,Sed65562b,placement,romanized,cover letter ki zaroorat hai?,CoVEr LEtteR Ki ZARoorat HaI?,cover letter ki zaroorat hai
+random_casing,Rc672e704,S124769a5,placement,devanagari,एक छात्र को कितने ऑफर मिल सकते हैं,एक छात्र को कितने ऑफर मिल सकते हैं,एक छात्र को कितने ऑफर मिल सकते हैं
+random_casing,R46056176,S04671c34,placement,devanagari,फ्रेशर की सैलरी कितनी होती है,फ्रेशर की सैलरी कितनी होती है,फ्रेशर की सैलरी कितनी होती है
+random_casing,Rc2005a1a,Sd4bee1f3,scholarships,devanagari,एससी एसटी छात्रों के लिए छात्रवृत्ति,एससी एसटी छात्रों के लिए छात्रवृत्ति,एससी एसटी छात्रों के लिए छात्रवृत्ति
+random_casing,R69bd1834,Sdbef9fcc,scholarships,romanized,minority scholarship ke liye eligibility,MinOrIty ScHoLaRsHIP ke Liye eligIBiliTY,minority scholarship ke liye eligibility
+random_casing,Rc50d7c0d,Sce4acc77,scholarships,romanized,girls ke liye koi scholarship hai,girLS ke LiYE koI ScholarsHIp haI,girls ke liye koi scholarship hai
+random_casing,Ra07074e2,S8d371681,scholarships,romanized,scholarship portal login nahi ho raha,scHolarSHIp POrTal lOGIN nAhI HO RaHA,scholarship portal login nahi ho raha
+random_casing,R604e41bb,S9cd94433,scholarships,romanized,income limit kitni hai scholarship ke liye,INcome lIMiT kItNi hai SChOlaRsHIP Ke lIye,income limit kitni hai scholarship ke liye
+random_casing,Rda971682,S28781959,scholarships,romanized,scholarship kitne saal tak milti hai,SCholArsHiP kiTnE SAAL taK MilTI haI,scholarship kitne saal tak milti hai
+random_casing,R40c4d82e,S9e566e59,scholarships,romanized,scholarship status kaise check karein,scHOlArsHip STATUS KAiSe CHECK kareIn,scholarship status kaise check karein
+random_casing,R05f43b18,Sc5bf335a,scholarships,romanized,scholarship disbursement kab hoga,sCHOlARsHip dISbUrseMent kAB HoGA,scholarship disbursement kab hoga
+random_casing,R3a40f98b,S663b9d2b,scholarships,romanized,scholarship paisa account mein nahi aaya,sCHOLaRSHiP pAIsA acCOunT MeIN NAhi AAyA,scholarship paisa account mein nahi aaya
+random_casing,R477d3d15,Sf2389d0f,scholarships,romanized,scholarship ki rashi kitni hai,sCHolaRSHip kI rAshi KITNi HAI,scholarship ki rashi kitni hai
+random_casing,Rbba76549,S913a9918,scholarships,romanized,scholarship ka paisa college ko jata hai ya mere account mein,ScHolarSHip KA pAISA cOLleGe ko JatA Hai ya merE accOUNT MeiN,scholarship ka paisa college ko jata hai ya mere account mein
+random_casing,R496f6d5d,S7040ba4b,scholarships,romanized,UGC NET fellowship ke liye college ki taraf se help,UGC NEt FeLloWsHiP Ke LIyE COLLEGe kI TAraf SE hELp,ugc net fellowship ke liye college ki taraf se help
+random_casing,Rc2f3d014,S596b3cf3,scholarships,romanized,college scholarship ke liye alag form hai?,CollEGe sCHolArsHiP ke LiYe ALAg FoRm HAi?,college scholarship ke liye alag form hai
+random_casing,R2c657204,Sbaa7af00,scholarships,romanized,12th mein 90 percent aaye to scholarship?,12th MeiN 90 peRcEnt aayE tO sCHolaRShip?,12th mein num percent aaye to scholarship
+random_casing,Ra1da3033,S2f40522a,scholarships,romanized,CGPA gir gaya to scholarship band ho jayegi?,CGPA gIr gaYA TO schOlarshiP BANd ho jAyEgI?,cgpa gir gaya to scholarship band ho jayegi
+random_casing,R42e9ef62,Scdbb2a97,scholarships,romanized,loan ka form kahan bharein,loaN Ka FORm kaHaN BharEIn,loan ka form kahan bharein
+random_casing,R2c12dbe0,S3aa7a18f,scholarships,romanized,construction worker ke bachchon ke liye yojana,conStRuction wORkER KE BAchChon kE LIye yOjaNA,construction worker ke bachchon ke liye yojana
+random_casing,R7dc0bbcb,Se03457c3,scholarships,romanized,scholarship verification kab hota hai,scHolaRShip veRIfIcaTioN kAB HotA hai,scholarship verification kab hota hai
+random_casing,R9d15adff,S4b90926a,scholarships,devanagari,छात्रवृत्ति,छात्रवृत्ति,छात्रवृत्ति
+random_casing,Rec5d73f2,S24d02030,scholarships,devanagari,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए
+random_casing,R38a994f7,S91baf46f,scholarships,devanagari,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरशिप की अंतिम तारीख क्या है
+random_casing,R50a230af,Sae9e5518,scholarships,devanagari,खिलाड़ियों के लिए छात्रवृत्ति,खिलाड़ियों के लिए छात्रवृत्ति,खिलाड़ियों के लिए छात्रवृत्ति
+random_casing,R5e2ac190,S585f73ef,scholarships,devanagari,राज्य सरकार की छात्रवृत्ति योजना,राज्य सरकार की छात्रवृत्ति योजना,राज्य सरकार की छात्रवृत्ति योजना
+random_casing,Rb609dfec,Sd05717df,scholarships,devanagari,नई स्कॉलरशिप योजना की जानकारी,नई स्कॉलरशिप योजना की जानकारी,नई स्कॉलरशिप योजना की जानकारी
+random_casing,Redc2fb0f,Se7f652e3,out_of_scope,devanagari,आज का मौसम कैसा है,आज का मौसम कैसा है,आज का मौसम कैसा है
+random_casing,R1b0f3af9,S570805f9,out_of_scope,devanagari,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कौन हैं,सचिन तेंदुलकर कौन हैं
+random_casing,R68181b0f,S994dca16,out_of_scope,devanagari,मुझे कुछ पूछना है,मुझे कुछ पूछना है,मुझे कुछ पूछना है
+random_casing,R177edbdb,S076e7ef3,out_of_scope,devanagari,जानकारी चाहिए,जानकारी चाहिए,जानकारी चाहिए
+random_casing,R3643a01d,S43c8404f,out_of_scope,devanagari,हैलो,हैलो,हैलो
+random_casing,Ra72c5add,S98c67597,out_of_scope,devanagari,खेल का मैदान कहाँ है,खेल का मैदान कहाँ है,खेल का मैदान कहाँ है
+random_casing,R452ff0b9,Sc0bac34b,out_of_scope,devanagari,सुनिए,सुनिए,सुनिए
+random_casing,Rf5cf5de0,S0997ae65,out_of_scope,romanized,hello bhai,HelLO bHAI,hello bhai
+random_casing,Ra4de57ac,S79fe516d,out_of_scope,romanized,kya tum thak gaye,Kya Tum thak gAYE,kya tum thak gaye
+random_casing,R1042f2f2,S994e22c6,out_of_scope,romanized,bus pass kaise banta hai,Bus PAsS KaiSe BANta Hai,bus pass kaise banta hai
+random_casing,R61ba5b61,S5dfedbcd,out_of_scope,romanized,college ki bus ka route,coLLegE Ki BUs KA ROUTe,college ki bus ka route
+random_casing,R372ab5cb,S9268f1de,out_of_scope,romanized,campus mein doctor kab baithte hain,camPus mEIN DOctoR kAB BaIthtE HAiN,campus mein doctor kab baithte hain
+random_casing,R5e369c24,S2e610f0e,out_of_scope,romanized,stationery ki shop hai kya,STATIonery Ki Shop HAI kYa,stationery ki shop hai kya
+random_casing,Rbc6376d7,Sac19d15b,out_of_scope,romanized,parking ki suvidha hai kya,PArkIng KI sUvIdHA hAi Kya,parking ki suvidha hai kya
+random_casing,R3fbda1ba,S87aa4250,out_of_scope,romanized,college ki website kya hai,COlLEGe Ki wEbSitE kYa hAi,college ki website kya hai
+random_casing,R30b4c1e1,S78b1f50f,out_of_scope,romanized,canteen ka timing,CAnTeEN ka TIming,canteen ka timing
+random_casing,Rea7d7a36,S77450dec,out_of_scope,romanized,sensex kitna hai,SEnsEX kitNA hai,sensex kitna hai
+random_casing,R1180d2d2,Se83360c0,out_of_scope,romanized,mere girlfriend se jhagda ho gaya,MeRE GiRlFRiend sE jHAgda hO gayA,mere girlfriend se jhagda ho gaya
+random_casing,Re71b0501,S2a0b4fa6,out_of_scope,romanized,Delhi ka mausam,DELHi Ka MaUsaM,delhi ka mausam
+random_casing,Re65b4ea2,Sae5b234d,out_of_scope,romanized,ye kya hai,Ye Kya hAI,ye kya hai
+random_casing,R68cc66ba,S6eead187,out_of_scope,romanized,haan,HAaN,haan
+random_casing,Rc25f7662,S4f1af42d,out_of_scope,romanized,urgent hai,uRgeNT Hai,urgent hai
+random_casing,R60ffdd35,S21e2ddd6,out_of_scope,romanized,info,InfO,info
+combined_mild,R63c328d0,S9530cc33,admission,devanagari,बी.टेक में एडमिशन के लिए क्या योग्यता चाहिए,ब.टक में एडमिशन के लए क्य योग्यता चहए,ब टक में एडमिशन के लए क्य योग्यता चहए
+combined_mild,R33f4a2c4,S9ebd6eb7,admission,romanized,NRI quota hai kya,NRI quoTa hAI kya,nri quota hai kya
+combined_mild,R429bcf83,Saa73c18d,admission,romanized,M.Tech admission ke liye GATE zaroori hai kya,M.tefh ADmISsIOn KE lyE gte zRr hai JYa,mtefh admission ke lye gte zrr hai jya
+combined_mild,R8aa4933a,Sc0b95162,admission,romanized,original documents verification kab hoga,ORIGNIaL dCmntS vrfctn oaB HogA,orignial dcmnts vrfctn oab hoga
+combined_mild,R4131cab9,S462f3f97,admission,romanized,mid session admission possible hai kya,MID SeSSiON aDMiSSIoh pOSSIBle HAi Kya,mid session admissioh possible hai kya
+combined_mild,Rfb36f86c,Sebb343dd,admission,romanized,Do you accept direct admission under management quota?,Do oYu ACcpT DRct aDMISSIOn under manAgEENt aUota?,do oyu accpt drct admission under manageent auota
+combined_mild,R73d851b9,Se3d5825f,admission,romanized,admission test ka syllabus kya hai,ADmiSSiOn teSt Ka sYllabue Kya HAi,admission test ka syllabue kya hai
+combined_mild,R7b502e54,S0d54772a,admission,romanized,"hum dusre state se hain, domicile ka kya hoga","hum dusRe STAte se Hn, domIcilE Ka kYa hg",hum dusre state se hn domicile ka kya hg
+combined_mild,R6e1c6cd9,Se17c5c02,admission,romanized,How many rounds of counselling are there?,how MaNy rNds of cOunSELLInG qre THR?,how many rnds of counselling qre thr
+combined_mild,R441381bb,Sfde0e1c8,admission,romanized,bhai admission lena hai kya karna padega,BAHI admission lN hAI KYa karaN pADEGa,bahi admission ln hai kya karan padega
+combined_mild,R37b1e34d,Sadcb8295,admission,romanized,Which entrance exam is accepted for M.Sc?,WhIch EntrANCE EXam iS AcceptEd FOt k.sc?,which entrance exam is accepted fot ksc
+combined_mild,Re364914e,Se19fc58f,admission,romanized,admission ke liye bank account chahiye?,AdMIssIon Ke Liye HANk ACcT cHAhiYe?,admission ke liye hank acct chahiye
+combined_mild,Rde2d4235,S38cbbc6b,admission,romanized,admission session 2027-28 ka prospectus kahan milega,AdMIssIoN SessioN 2027-28 KA prOSpEcTUs kAhaN MILeGa,admission session num num ka prospectus kahan milega
+combined_mild,Rf4dda2c7,See619e71,admission,romanized,parents ka income proof zaroori hai admission mein?,LARenTS ka iNcOmE rOOf zARooRI Hwi AdMisSioN Mn?,larents ka income roof zaroori hwi admission mn
+combined_mild,Rb778e0e2,S0a7c0a08,admission,romanized,courses ki list bhej do,cOurseS ki lIST BhEh Do,courses ki list bheh do
+combined_mild,R6af57b93,S6630eda0,admission,romanized,sports quota se admission kaise milega,sPOrtS qT sE admiSSIon KAIse MLg,sports qt se admission kaise mlg
+combined_mild,R24ddc8c1,S6ab4cc79,admission,devanagari,कोई डिप्लोमा कोर्स भी है क्या,कई डिप्लोमा कर्स भी है क्य,कई डिप्लोमा कर्स भी है क्य
+combined_mild,Rd9dd20fa,S035c13b3,admission,romanized,BTech lateral entry ki seats,BTeCH LtRl EntrY Ki sTs,btech ltrl entry ki sts
+combined_mild,Rc671ad59,S739abb74,admission,devanagari,क्या एडमिशन के लिए इंटरव्यू देना होगा,क्य एडमिशन के लिए इंटरव्यू देना हग,क्य एडमिशन के लिए इंटरव्यू देना हग
+combined_mild,R96bdd2ec,Sf7bf4e36,admission,romanized,documents ki photocopy kitni lagegi,DCMNTS KI PhOtocoPy kitNi lAgegi,dcmnts ki photocopy kitni lagegi
+combined_mild,R7b0d32ca,S1a54d189,admission,devanagari,क्या मुझे प्रवेश परीक्षा से छूट मिलेगी,क्य मझ प्रवेश परीक्षा से छट मिलेगी,क्य मझ प्रवेश परीक्षा से छट मिलेगी
+combined_mild,R27b9b942,S19b99a07,admission,romanized,Do you offer integrated BTech-MTech?,dO yOU OFFR inTEgRATED BtEch-mTEch?,do you offr integrated btech mtech
+combined_mild,R47131cca,Scdfb6f55,admission,devanagari,"एडमिशन फॉर्म में गलती हो गई, कैसे सुधारें","एडमिशन फॉर्म मं गलीत हो गई, कस ुसधारें",एडमिशन फॉर्म मं गलीत हो गई कस ुसधारें
+combined_mild,R4bbc343f,S7eaa2fff,admission,devanagari,एडमिशन लेटर कब मिलेगा,एडमिशन लटर कब मिलेगा,एडमिशन लटर कब मिलेगा
+combined_mild,R8d7a823d,S30436792,fees,romanized,BTech ki fees kitni hai,TbcH Ki FEES itnI hAI,tbch ki fees itni hai
+combined_mild,R2fecad69,S9b969ca8,fees,romanized,Can I pay the fee through UPI?,can i paY tHE FeE ThRGH UP?,can i pay the fee thrgh up
+combined_mild,R181255ee,Sdaf9f41a,fees,romanized,mera refund kab tak aayega,meRa rFNd kab GAk aaYeGA,mera rfnd kab gak aayega
+combined_mild,Rec37e64e,Sc7a714ce,fees,romanized,hostel ki fees alag se deni hoti hai kya,hstl Ki Fs ALAg Se DNEi hOyi HaI lYa,hstl ki fs alag se dnei hoyi hai lya
+combined_mild,R05f56411,S64e35bfe,fees,romanized,backlog exam ka form fee kitna hai,BAcLKOg eXam kA foRm rEe Kitba hAi,baclkog exam ka form ree kitba hai
+combined_mild,Rf5f2084c,Se6907c3f,fees,romanized,Is there any fee waiver for girls?,iS ThErE Ahy feE WaIVeR fir GIrLs?,is there ahy fee waiver fir girls
+combined_mild,R535d0585,See79e4f8,fees,devanagari,कुल खर्च कितना आएगा चार साल का,कुल खर्च कितना आएग चार सल का,कुल खर्च कितना आएग चार सल का
+combined_mild,R9b9fdca6,S97effc13,fees,romanized,Is GST charged on tuition fees?,Is Gst cHrgD oN tuitION fS?,is gst chrgd on tuition fs
+combined_mild,R16d92a02,S060a1c51,fees,romanized,bus fee kitni hai,BUS fde Ktn hAj,bus fde ktn haj
+combined_mild,Rfd485e7b,Sd3dd1b55,fees,romanized,admission cancel karne par kitna paisa wapas milega,AdmisSioN cSnCL KArNE pAR ktN PAisw WAPa Mlg,admission csncl karne par ktn paisw wapa mlg
+combined_mild,Re68f1018,Sea46a0c4,fees,romanized,fees kitni,fees kiRNi,fees kirni
+combined_mild,Rce2f53b9,Sb791ddf4,fees,romanized,fees bharne ki date badh gayi?,fEES bhARNe KI dt bdh GAGI?,fees bharne ki dt bdh gagi
+combined_mild,R54129f09,S5aa9ca53,fees,romanized,fees mein se hostel ka paisa alag kaise dekhu,FEes mn Se UsTL ka PAIsA aLg KaIsE dkh,fees mn se ustl ka paisa alg kaise dkh
+combined_mild,R39529aa5,S179542d6,fees,romanized,fee payment ka deadline miss ho gaya,feE PyMNt ka DWDlN msS hO gY,fee pymnt ka dwdln mss ho gy
+combined_mild,R8478bbdd,S78b3a96e,fees,romanized,Which bank account should I transfer fees to?,wHich BNk acCOunT hLD i TrnSFr feeS To?,which bnk account hld i trnsfr fees to
+combined_mild,Rbf1af649,S8d11c75c,fees,romanized,fee deposit slip lost ho gayi,feE dpST SLIp LOs HO gAyi,fee dpst slip los ho gayi
+combined_mild,R41dd1ad8,Sbb7b8c66,fees,romanized,revaluation ke liye paise kitne dene honge,RevalUatION Ke LIYe PAiSE kTn dN hoNGe,revaluation ke liye paise ktn dn honge
+combined_mild,Rc5eb5950,Sca6845d3,fees,romanized,late fee waiver request kaise karein,LT FeE WvR REquesT KAISE Krn,lt fee wvr request kaise krn
+combined_mild,R2cd12a64,S7c3fcbdc,fees,romanized,is the fee same for all branches?,IS the feE SamE For ALL BRANChES?,is the fee same for all branches
+combined_mild,R94924acb,Scb36475b,fees,romanized,fees kam karwani hai kisse milu,fS Kam KArwANI haI KISsE jilU,fs kam karwani hai kisse jilu
+combined_mild,R5c883d50,Sbda6fb0b,fees,devanagari,ऑनलाइन फीस कैसे भरें,ऑनलइन फस कैसे भरं,ऑनलइन फस कैसे भरं
+combined_mild,R0e4c9202,S64e828c7,fees,devanagari,फीस माफी के लिए क्या करना होगा,फीस मफ के लिए क्या करना होगा,फीस मफ के लिए क्या करना होगा
+combined_mild,Rc73df9e4,Sba1ab3b2,fees,devanagari,पेमेंट हो गया लेकिन रसीद नहीं आई,पेमेंट हो गया लेकिन रसद नहं आई,पेमेंट हो गया लेकिन रसद नहं आई
+combined_mild,R2251f57c,Se56b8cef,fees,devanagari,मार्कशीट बनवाने का शुल्क कितना है,मार्कशीट बनवाने का शुल्क कतन है,मार्कशीट बनवाने का शुल्क कतन है
+combined_mild,R478c6993,Saaa82c65,fees,devanagari,छूट के बाद कुल फीस कितनी रहेगी,छूट के बद कल फीस कितनी रहग,छूट के बद कल फीस कितनी रहग
+combined_mild,Rf1ffbb19,Scd57a9d1,hostel,romanized,hostel mein visitors allowed hain?,hsTL MeIn VISitorS aLLWd Hn?,hstl mein visitors allwd hn
+combined_mild,R86002491,S6415456b,hostel,romanized,mess mein veg aur non-veg dono milta hai?,meSs mEiN vEG aIr NOn-vG DoNo MiLTa Hai?,mess mein veg air non vg dono milta hai
+combined_mild,R96a19eba,S19e18d77,hostel,romanized,Is there a gym in the hostel?,Is Thr A GyM In tHE HSTL?,is thr a gym in the hstl
+combined_mild,R1babdfdb,S70a9ddd3,hostel,romanized,late entry ke liye permission chahiye?,LaYe enTry Ke Ly pWRmsSN ChaHIyE?,laye entry ke ly pwrmssn chahiye
+combined_mild,Rcdc37931,Se14d31d9,hostel,romanized,gate band kab hota hai hostel ka,GAge baNd Kab HOtA YAi hosteL KA,gage band kab hota yai hostel ka
+combined_mild,R5551c834,S70837c91,hostel,romanized,bijli chali jaye to generator hai?,iJli cHL JAYE TO GeNERatoE haI?,ijli chl jaye to generatoe hai
+combined_mild,R303bfe72,Scadb4ab0,hostel,romanized,power backup hai kya hostel mein,poWer BaCKup haI Kys hoSeL mN,power backup hai kys hosel mn
+combined_mild,Rcb143f33,Sf3278ac5,hostel,romanized,hostel mein pani ki problem hai,HsTl MEi pN KI ProBLEN HAi,hstl mei pn ki problen hai
+combined_mild,R18047369,S293852a8,hostel,romanized,maintenance request kaise daalein hostel ke liye,MNTNnc reqEST ks dLN hOSTEL kE liy,mntnnc reqest ks dln hostel ke liy
+combined_mild,R9b82e5b2,S4c56df11,hostel,romanized,room size kitna hota hai,Rm siZE kOTNa OtA BAi,rm size kotna ota bai
+combined_mild,R68f9f086,S5883e647,hostel,romanized,"bed, mattress hostel provide karta hai ya khud laana hai","bD, maTtResS hOSTEl ProvIde KrR hAi YA kHuD Laana hai",bd mattress hostel provide krr hai ya khud laana hai
+combined_mild,R15ca7528,S5e373eae,hostel,romanized,hostel ka internet speed kaisa hai,HsTl kA INternet SPd ks hai,hstl ka internet spd ks hai
+combined_mild,R27b60668,S3fe37a3d,hostel,romanized,walking distance mein hai kya hostel,WLAkiNG dSTNf mEIn haI KyA Hostel,wlaking dstnf mein hai kya hostel
+combined_mild,R2ed1bb75,S7d9da4f9,hostel,devanagari,क्या लड़के लड़कियों के हॉस्टल में जा सकते हैं,क्य लड़क लड़कियों के हॉस्टल में जा सकेत हं,क्य लड़क लड़कियों के हॉस्टल में जा सकेत हं
+combined_mild,R27120013,Sd0ab95fd,hostel,romanized,smoking aur drinking hostel mein allowed hai?,SMOKinG Aur dRiNkINg HOsTEL mN alpOWEd hAi?,smoking aur drinking hostel mn alpowed hai
+combined_mild,R574a0e1e,Sb06c8e1d,hostel,romanized,hostel mein party ya function ho sakta hai?,HOsTeL Mein PdtY Ya FuNctIOn HO SAkTA H?,hostel mein pdty ya function ho sakta h
+combined_mild,Re9de77fe,S5b06429f,hostel,romanized,hostel application form kahan hai,HsTl ApplIcaTioN FrM kAHAN hai,hstl application frm kahan hai
+combined_mild,Ra28a1b4b,S9b6bcb21,hostel,romanized,hostel ka area kaisa hai,HStl KA aR KS Hai,hstl ka ar ks hai
+combined_mild,Rafc510b4,S7056ada4,hostel,romanized,accommodation available?,aCcOmModATion aVlBL?,accommodation avlbl
+combined_mild,Rf861e869,S3a0daf15,hostel,romanized,need a room,NeEd a Oom,need a oom
+combined_mild,R932a29cf,Sd13e1947,hostel,romanized,Rooms mein AC aur non-AC ka option milta hai?,RoOMS meIn AC aUR NoN-AC KA opTn MLT HAI?,rooms mein ac aur non ac ka optn mlt hai
+combined_mild,R00736c7c,Sae8cc1ca,hostel,devanagari,हॉस्टल में वाई-फाई मिलता है क्या,हॉस्टल में वाई-फाई िमलता है क्य,हॉस्टल में वाई फाई िमलता है क्य
+combined_mild,R27995cef,Sc3215b89,hostel,devanagari,हॉस्टल में खाना कैसा मिलता है,हॉस्टल में खन कस मिलता है,हॉस्टल में खन कस मिलता है
+combined_mild,Rbabc86aa,S8b74f734,hostel,devanagari,वार्डन से कैसे मिलें,वर्डन से कैसे मलं,वर्डन से कैसे मलं
+combined_mild,R2d69cd6d,Secb86b85,hostel,devanagari,क्या हॉस्टल में गर्म पानी आता है,क्य हॉस्टल मं गर्म पानी आता है,क्य हॉस्टल मं गर्म पानी आता है
+combined_mild,R57d4fcf6,S6a788d98,exams,devanagari,परीक्षा कब से शुरू हो रही है,परीक्षा कब से शर हो रही है,परीक्षा कब से शर हो रही है
+combined_mild,Rd42a7e73,S5273f8bc,exams,romanized,admit card kahan se download karein,ADMit CArD kHN Se DownLoad kAREiN,admit card khn se download karein
+combined_mild,R4e9b0330,S2860c597,exams,devanagari,एडमिट कार्ड में फोटो गलत है,एडमट कर्ड मं फोटो गलत है,एडमट कर्ड मं फोटो गलत है
+combined_mild,R96323bfa,Sb1199165,exams,romanized,Where can I check my result?,WERe can I chCk MY ResuLt?,were can i chck my result
+combined_mild,R2b52a1c3,S7bf8a288,exams,devanagari,रिजल्ट कब घोषित होगा,रिजल्ट कब घषत होगा,रिजल्ट कब घषत होगा
+combined_mild,Rd9b4429f,Seb3371f3,exams,romanized,fail hone par kya karna hoga,FAIl hOne PAR KYA krn Hg,fail hone par kya krn hg
+combined_mild,R7b9386da,Se4b9b995,exams,romanized,CSE 3rd sem ka syllabus,csE 3RD SeM Ka slYlbS,cse 3rd sem ka slylbs
+combined_mild,R5612a397,S5c561b6f,exams,romanized,paper kitne marks ka hota hai,APPr kTn MRKs ka hoTa HAI,appr ktn mrks ka hota hai
+combined_mild,Ra64d62d2,Sfdbcdf25,exams,romanized,viva ki date batao,Vv ki dt batAO,vv ki dt batao
+combined_mild,Rbdebcc8e,S6838e7e2,exams,romanized,"two exams on the same day hain, what to do","tWo exmS On The sAMr daY HAiM, WHAT to DO",two exms on the samr day haim what to do
+combined_mild,Rceedc076,S025752e6,exams,romanized,convocation kab hoga,CNvcTn kAB hga,cnvctn kab hga
+combined_mild,R435ca09b,S1b93b836,exams,romanized,result mein galti hai marks kam dikh rahe hain,rslt MN GLt hAU MaRks kam DKH rH HAIN,rslt mn glt hau marks kam dkh rh hain
+combined_mild,Re509e850,S5a6efc9b,exams,romanized,result pe objection kaise daalein,REsULT Pe ObjeCtioN ks DaAlEIN,result pe objection ks daalein
+combined_mild,Rf41f57c9,S9d148fb3,exams,romanized,aaj ka exam postpone ho gaya?,AaJ Ka EXAm PosTpOne Ho Gy?,aaj ka exam postpone ho gy
+combined_mild,Re668d28f,S2fea02e1,exams,romanized,ID card nahi hai exam ke liye to?,iD crd nAHi hIa Exm KE LIYe To?,id crd nahi hia exm ke liye to
+combined_mild,R9388e02a,S86fde2c2,exams,romanized,exam in Hindi medium allowed hai?,eaxM iN HINDI MedIuM aLlWd HaI?,eaxm in hindi medium allwd hai
+combined_mild,R5bb5de9b,S5d36bc06,exams,romanized,detained ho gaya to kya hota hai,DtND HO GY To jyA hOtA HaI,dtnd ho gy to jya hota hai
+combined_mild,Rfbf3201e,S8bc89139,exams,romanized,ATKT jaisa kuch hai kya,ATKt JS Khc hAI lYa,atkt js khc hai lya
+combined_mild,Rd83228b3,S48ed596b,exams,romanized,seminar presentation marks mein count hota hai?,SmnR PreSEntaTIOn Mrkx mN cOunf HoTa H?,smnr presentation mrkx mn counf hota h
+combined_mild,Rb839c9c5,S835ac827,exams,romanized,paper ke baare mein puchna tha,pPer Ke BAArE MN PcHn Tha,pper ke baare mn pchn tha
+combined_mild,Rb8a8fd23,S18db9b91,exams,romanized,result?,rslt?,rslt
+combined_mild,Rd9f61f52,S72775ca6,exams,romanized,"exam fee jama kar di, ab admit card kab milega","fxaM feE jAm KAR di, AB aDmit caR KaB Mlg",fxam fee jam kar di ab admit car kab mlg
+combined_mild,R11b2b3b8,S290006cd,exams,devanagari,परीक्षा केंद्र कहाँ बनाया गया है,परीक्षा कंद्र कहँ बनाया गय है,परीक्षा कंद्र कहँ बनाया गय है
+combined_mild,Rb5da8884,S46ed1f6c,exams,devanagari,मार्कशीट में नाम गलत छपा है,मार्कशीट मं नम लगत छपा है,मार्कशीट मं नम लगत छपा है
+combined_mild,Rf6fe1656,S045e86ef,exams,devanagari,परीक्षा में नकल करने पर क्या सजा मिलती है,परक्ष मं नकल करन पर क्य सजा मितली है,परक्ष मं नकल करन पर क्य सजा मितली है
+combined_mild,Rfa5f6137,S3f9d7656,placement,romanized,placement percentage kya hai,pLcmNt prCNTG yKA HaI,plcmnt prcntg yka hai
+combined_mild,R80b790cf,S0788f02f,placement,romanized,placement officer kaun hai,plACEMeNT oFFICeR KN HIA,placement officer kn hia
+combined_mild,Rbedfa824,S8f7e1a55,placement,devanagari,प्लेसमेंट के लिए रजिस्ट्रेशन कब होगा,प्लेसमेंट के लए रिजस्ट्रेशन कब हग,प्लेसमेंट के लए रिजस्ट्रेशन कब हग
+combined_mild,R327d0fa3,S5e34d846,placement,romanized,active backlog ke saath company mein apply kar sakte hain,ACtIve BaCKloG kE SaaTH CMpNY meIn aPplY kAr SAKTe HN,active backlog ke saath cmpny mein apply kar sakte hn
+combined_mild,Rb75963c8,S4e28caa5,placement,romanized,placement training kab se shuru hoti hai,plCmNr TRAIninG kab sE ShUrU Hoti HaI,plcmnr training kab se shuru hoti hai
+combined_mild,Radc9ffeb,S490f378d,placement,romanized,internship kab karni hoti hai,intErNShIp Kab KaRNi hotK hAI,internship kab karni hotk hai
+combined_mild,R99a22dda,S2bfd4914,placement,romanized,selection ke baad company wapas le sakti hai?,SlVTn kE bAAD cmPNY apAS lE SaKTi h?,slvtn ke baad cmpny apas le sakti h
+combined_mild,R9ac6d07a,S545e17c2,placement,romanized,joining date company deti hai ya college,jnng dt CoMpAyn Deti hai yA COLPEgE,jnng dt compayn deti hai ya colpege
+combined_mild,R38e43d2d,S8b86ef3b,placement,romanized,next campus drive kab hogi,nxt CmpS RDiVE kab hogI,nxt cmps rdive kab hogi
+combined_mild,Ra2efc336,S4ef325c4,placement,devanagari,कंपनी ड्राइव का शेड्यूल कहाँ मिलेगा,कंपन ड्ारइव का शड्यल कहाँ िमलेगा,कंपन ड्ारइव का शड्यल कहाँ िमलेगा
+combined_mild,Rf44d5359,S91cffaf3,placement,romanized,placement portal pe password reset,PLCMNT pRTl pE PassqORd RSET,plcmnt prtl pe passqord rset
+combined_mild,Re0c7b1fd,Sa3d7318e,placement,romanized,higher studies ke liye guidance milti hai kya,HGhr studieS Ke ly gDNC MLt HAJ KYA,hghr studies ke ly gdnc mlt haj kya
+combined_mild,R9eabf0d0,S74e15800,placement,romanized,dress code interview ke time,Drss Cd ntRVW Ke TlME,drss cd ntrvw ke tlme
+combined_mild,Ra9750d63,S81a57d1e,placement,romanized,placement mein relocation ka option?,plAcEmEnt eIN reLOCaTioN KA OPtN?,placement ein relocation ka optn
+combined_mild,R25404abf,S4858055c,placement,romanized,placement ke liye kya skills seekhni chahiye,pLaCemENt ke LY KYs skILLS SEEkHnI cHAHiYE,placement ke ly kys skills seekhni chahiye
+combined_mild,R92f18476,Se36c5dd3,placement,romanized,certifications se placement mein help milti hai?,CERtifIcatIONs Se PLCMNT MN HeLP miLtI Hai?,certifications se plcmnt mn help milti hai
+combined_mild,R3c9f8c4c,S5a8b4c80,placement,romanized,placement details,plcmnT dTLs,plcmnt dtls
+combined_mild,R306f66c8,S64e3566b,placement,devanagari,नौकरी,नौकरी,नौकरी
+combined_mild,Raa24e876,S0a0497d0,placement,romanized,placement cell ka time,PlcmfNt CLL KA tm,plcmfnt cll ka tm
+combined_mild,R2ef1abfc,Sed65562b,placement,romanized,cover letter ki zaroorat hai?,CoVer OeTTer ki zarIoraT H?,cover oetter ki zariorat h
+combined_mild,Rc672e704,S124769a5,placement,devanagari,एक छात्र को कितने ऑफर मिल सकते हैं,एक छत्र को कितेन ऑफर मल सकते हैं,एक छत्र को कितेन ऑफर मल सकते हैं
+combined_mild,R46056176,S04671c34,placement,devanagari,फ्रेशर की सैलरी कितनी होती है,फ्रेशर की सैली कितीन होती है,फ्रेशर की सैली कितीन होती है
+combined_mild,Rc2005a1a,Sd4bee1f3,scholarships,devanagari,एससी एसटी छात्रों के लिए छात्रवृत्ति,एसस एसटी छा्तरों के लए छात्रवृत्ति,एसस एसटी छा्तरों के लए छात्रवृत्ति
+combined_mild,R69bd1834,Sdbef9fcc,scholarships,romanized,minority scholarship ke liye eligibility,MinoriTY SChoLArsHiP KE LIYe eliGiBiLiTY,minority scholarship ke liye eligibility
+combined_mild,Rc50d7c0d,Sce4acc77,scholarships,romanized,girls ke liye koi scholarship hai,gIRlS ke LiyE koi SCHKrshp HaI,girls ke liye koi schkrshp hai
+combined_mild,Ra07074e2,S8d371681,scholarships,romanized,scholarship portal login nahi ho raha,SChlrShP prtl lGN AHi Ho RWH,schlrshp prtl lgn ahi ho rwh
+combined_mild,R604e41bb,S9cd94433,scholarships,romanized,income limit kitni hai scholarship ke liye,InCOnE LMT kItni hAI sChlrsnP Ke lY,incone lmt kitni hai schlrsnp ke ly
+combined_mild,Rda971682,S28781959,scholarships,romanized,scholarship kitne saal tak milti hai,schlrsHP KITnE saaL taK MLT HAI,schlrshp kitne saal tak mlt hai
+combined_mild,R40c4d82e,S9e566e59,scholarships,romanized,scholarship status kaise check karein,sCHolARsHIP STaTUS KS CHEck KRN,scholarship status ks check krn
+combined_mild,R05f43b18,Sc5bf335a,scholarships,romanized,scholarship disbursement kab hoga,SchoLarshIL DIsburSeMeNt kAb goga,scholarshil disbursement kab goga
+combined_mild,R3a40f98b,S663b9d2b,scholarships,romanized,scholarship paisa account mein nahi aaya,sCHlrsHp Ps acCnt meIN NAhI ays,schlrshp ps accnt mein nahi ays
+combined_mild,R477d3d15,Sf2389d0f,scholarships,romanized,scholarship ki rashi kitni hai,sChOlARsHiP Ki RAShI KtN HaI,scholarship ki rashi ktn hai
+combined_mild,Rbba76549,S913a9918,scholarships,romanized,scholarship ka paisa college ko jata hai ya mere account mein,scHoLArSHIP Ka aPs CLLg kO Ajta HaI Ya meRE CcounT mn,scholarship ka aps cllg ko ajta hai ya mere ccount mn
+combined_mild,R496f6d5d,S7040ba4b,scholarships,romanized,UGC NET fellowship ke liye college ki taraf se help,UgC HeT fEllOwShIp KE LIyE CLlG KI TrF sE hElP,ugc het fellowship ke liye cllg ki trf se help
+combined_mild,Rc2f3d014,S596b3cf3,scholarships,romanized,college scholarship ke liye alag form hai?,ClLg SCHLRSHp kE LYe alaG foRM HaI?,cllg schlrshp ke lye alag form hai
+combined_mild,R2c657204,Sbaa7af00,scholarships,romanized,12th mein 90 percent aaye to scholarship?,12tH MEn 90 pERCENt AahE To ScHoLaRSHiP?,12th men num percent aahe to scholarship
+combined_mild,Ra1da3033,S2f40522a,scholarships,romanized,CGPA gir gaya to scholarship band ho jayegi?,cgP gur gaYa tO scHOlArsHip BaNd ho jyAEgI?,cgp gur gaya to scholarship band ho jyaegi
+combined_mild,R42e9ef62,Scdbb2a97,scholarships,romanized,loan ka form kahan bharein,loAn KA FoRm KHn BhaReN,loan ka form khn bharen
+combined_mild,R2c12dbe0,S3aa7a18f,scholarships,romanized,construction worker ke bachchon ke liye yojana,cOnStrUCTIon wrKd Ke baCHcHon ke lY YjN,construction wrkd ke bachchon ke ly yjn
+combined_mild,R7dc0bbcb,Se03457c3,scholarships,romanized,scholarship verification kab hota hai,schOLarShiP VerIFICATiON KaB HoTa GAI,scholarship verification kab hota gai
+combined_mild,R9d15adff,S4b90926a,scholarships,devanagari,छात्रवृत्ति,छत्रवृत्त,छत्रवृत्त
+combined_mild,Rec5d73f2,S24d02030,scholarships,devanagari,मेरिट स्कॉलरशिप के लिए कितने अंक चाहिए,मेरिट स्कॉरलशिप के लए ितने अंक चाहिए,मेरिट स्कॉरलशिप के लए ितने अंक चाहिए
+combined_mild,R38a994f7,S91baf46f,scholarships,devanagari,स्कॉलरशिप की अंतिम तारीख क्या है,स्कॉलरशिप की अंतिम तारीख क्य है,स्कॉलरशिप की अंतिम तारीख क्य है
+combined_mild,R50a230af,Sae9e5518,scholarships,devanagari,खिलाड़ियों के लिए छात्रवृत्ति,खिलाड़ियों के लए छत्रवृत्त,खिलाड़ियों के लए छत्रवृत्त
+combined_mild,R5e2ac190,S585f73ef,scholarships,devanagari,राज्य सरकार की छात्रवृत्ति योजना,राज्य सरकर की छत्रवृत्त ोयजना,राज्य सरकर की छत्रवृत्त ोयजना
+combined_mild,Rb609dfec,Sd05717df,scholarships,devanagari,नई स्कॉलरशिप योजना की जानकारी,नई स्ॉकलरशिप यजन की जकर,नई स्ॉकलरशिप यजन की जकर
+combined_mild,Redc2fb0f,Se7f652e3,out_of_scope,devanagari,आज का मौसम कैसा है,आज का मसम कैसा है,आज का मसम कैसा है
+combined_mild,R1b0f3af9,S570805f9,out_of_scope,devanagari,सचिन तेंदुलकर कौन हैं,सचन तंदलरक कौन हैं,सचन तंदलरक कौन हैं
+combined_mild,R68181b0f,S994dca16,out_of_scope,devanagari,मुझे कुछ पूछना है,मझ कछ पूछना है,मझ कछ पूछना है
+combined_mild,R177edbdb,S076e7ef3,out_of_scope,devanagari,जानकारी चाहिए,जनकर चहए,जनकर चहए
+combined_mild,R3643a01d,S43c8404f,out_of_scope,devanagari,हैलो,हल,हल
+combined_mild,Ra72c5add,S98c67597,out_of_scope,devanagari,खेल का मैदान कहाँ है,खेल का मदन कहाँ है,खेल का मदन कहाँ है
+combined_mild,R452ff0b9,Sc0bac34b,out_of_scope,devanagari,सुनिए,सुनिए,सुनिए
+combined_mild,Rf5cf5de0,S0997ae65,out_of_scope,romanized,hello bhai,HeLLO bH,hello bh
+combined_mild,Ra4de57ac,S79fe516d,out_of_scope,romanized,kya tum thak gaye,kHa gum thaK gAYe,kha gum thak gaye
+combined_mild,R1042f2f2,S994e22c6,out_of_scope,romanized,bus pass kaise banta hai,Bus PasS kS BNt hAi,bus pass ks bnt hai
+combined_mild,R61ba5b61,S5dfedbcd,out_of_scope,romanized,college ki bus ka route,clLG ki bUS ka ort,cllg ki bus ka ort
+combined_mild,R372ab5cb,S9268f1de,out_of_scope,romanized,campus mein doctor kab baithte hain,CAMPUS MENi DoCtor kAB BAitHTe HN,campus meni doctor kab baithte hn
+combined_mild,R5e369c24,S2e610f0e,out_of_scope,romanized,stationery ki shop hai kya,STtnRY kI SOp hAi kYa,sttnry ki sop hai kya
+combined_mild,Rbc6376d7,Sac19d15b,out_of_scope,romanized,parking ki suvidha hai kya,pARKiNg KI SuVIDHA haI kYa,parking ki suvidha hai kya
+combined_mild,R3fbda1ba,S87aa4250,out_of_scope,romanized,college ki website kya hai,coLlEgE kI WebSITe kYa hAI,college ki website kya hai
+combined_mild,R30b4c1e1,S78b1f50f,out_of_scope,romanized,canteen ka timing,CaNTeEN kA TImIng,canteen ka timing
+combined_mild,Rea7d7a36,S77450dec,out_of_scope,romanized,sensex kitna hai,sNsX KITnA haI,snsx kitna hai
+combined_mild,R1180d2d2,Se83360c0,out_of_scope,romanized,mere girlfriend se jhagda ho gaya,eMre GrLFrnd SE jhGD ho gAYA,emre grlfrnd se jhgd ho gaya
+combined_mild,Re71b0501,S2a0b4fa6,out_of_scope,romanized,Delhi ka mausam,DLH KA MAUsam,dlh ka mausam
+combined_mild,Re65b4ea2,Sae5b234d,out_of_scope,romanized,ye kya hai,YE KYa hAI,ye kya hai
+combined_mild,R68cc66ba,S6eead187,out_of_scope,romanized,haan,HAAN,haan
+combined_mild,Rc25f7662,S4f1af42d,out_of_scope,romanized,urgent hai,UrgnT HQi,urgnt hqi
+combined_mild,R60ffdd35,S21e2ddd6,out_of_scope,romanized,info,iNfO,info

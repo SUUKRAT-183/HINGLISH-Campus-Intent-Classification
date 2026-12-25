@@ -1,0 +1,48 @@
+{
+  "env": "python 3.13.9 numpy 2.3.5 1 CPU",
+  "selection_rule": "DNN-Best = highest 3-seed mean final-epoch val macro-F1 across Stage 4/5 candidates (Task 7 winner: 0.7894 vs Stage 4 Momentum 0.7874 vs Task 8 combined 0.7835)",
+  "train_rows": 2809,
+  "train_seeds": 797,
+  "val_rows": 601,
+  "val_seeds": 168,
+  "test_rows": 601,
+  "test_seeds": 168,
+  "test_clean_rows": 168,
+  "test_variant_share": 0.7204658901830283,
+  "test_label_rows": {
+    "fees": 92,
+    "hostel": 91,
+    "exams": 91,
+    "scholarships": 87,
+    "admission": 84,
+    "placement": 82,
+    "out_of_scope": 74
+  },
+  "test_label_clean": {
+    "fees": 25,
+    "hostel": 25,
+    "exams": 25,
+    "admission": 24,
+    "scholarships": 24,
+    "out_of_scope": 23,
+    "placement": 22
+  },
+  "test_script_rows": {
+    "romanized": 509,
+    "devanagari": 92
+  },
+  "test_script_clean": {
+    "romanized": 126,
+    "devanagari": 42
+  },
+  "test_mix_rows": {
+    "code_mixed": 474,
+    "hindi": 75,
+    "english": 52
+  },
+  "test_mix_clean": {
+    "code_mixed": 123,
+    "hindi": 28,
+    "english": 17
+  }
+}

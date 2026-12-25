@@ -1,0 +1,82 @@
+{
+  "full_char_vocab": 13113,
+  "full_devanagari_features": 3421,
+  "full_devanagari_share": 0.26088614352169603,
+  "chi2_k": 2000,
+  "chi2_devanagari_features": 159,
+  "chi2_devanagari_share": 0.0795,
+  "devanagari_features_dropped_pct": 0.9535223618824905,
+  "clean_test_nnz": {
+    "romanized": {
+      "n": 126,
+      "full_nnz_mean": 88.05555555555556,
+      "chi2_nnz_mean": 40.37301587301587,
+      "chi2_all_zero_rows": 0
+    },
+    "devanagari": {
+      "n": 42,
+      "full_nnz_mean": 68.07142857142857,
+      "chi2_nnz_mean": 9.404761904761905,
+      "chi2_all_zero_rows": 7
+    }
+  },
+  "split_difficulty_clean": {
+    "train": {
+      "n_seeds": 797,
+      "tricky_y": 80,
+      "flagged": 9,
+      "devanagari": 174,
+      "code_mixed": 593
+    },
+    "val": {
+      "n_seeds": 168,
+      "tricky_y": 22,
+      "flagged": 3,
+      "devanagari": 38,
+      "code_mixed": 125,
+      "max_cos_mean": 0.48550741510593876,
+      "max_cos_median": 0.4745775617410563,
+      "max_cos_p95": 0.7100719007685513,
+      "has_oov_share": 0.6488095238095238,
+      "mean_oov_tokens": 0.9107142857142857
+    },
+    "test": {
+      "n_seeds": 168,
+      "tricky_y": 16,
+      "flagged": 1,
+      "devanagari": 42,
+      "code_mixed": 123,
+      "max_cos_mean": 0.5118372239467691,
+      "max_cos_median": 0.4905228526135199,
+      "max_cos_p95": 0.7781901337359982,
+      "has_oov_share": 0.5535714285714286,
+      "mean_oov_tokens": 0.8392857142857143
+    }
+  },
+  "clean_script_accuracy": {
+    "SVM": {
+      "romanized": 0.873015873015873,
+      "devanagari": 0.9285714285714286
+    },
+    "Logistic Regression": {
+      "romanized": 0.8809523809523809,
+      "devanagari": 0.9285714285714286
+    },
+    "Random Forest": {
+      "romanized": 0.8333333333333334,
+      "devanagari": 0.8333333333333334
+    },
+    "Naive Bayes": {
+      "romanized": 0.8253968253968254,
+      "devanagari": 0.7857142857142857
+    },
+    "DNN-Best": {
+      "romanized": 0.8571428571428571,
+      "devanagari": 0.6190476190476191
+    },
+    "DNN-Adam-Reg (supp.)": {
+      "romanized": 0.8492063492063492,
+      "devanagari": 0.6666666666666666
+    }
+  }
+}

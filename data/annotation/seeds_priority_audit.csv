@@ -1,0 +1,167 @@
+row_id,seed_id,audit_reasons
+Rf8b64910,Sca60ce58,marked_tricky
+Rb7a9a0e2,S163f49b0,marked_tricky
+Rfb36f86c,Sebb343dd,marked_tricky
+R87b11032,Scf5a5611,very_short_in_scope
+Ra96e2b28,S4e3db34d,very_short_in_scope
+R72c85dfe,Sc6f6db4d,money_cue_not_fees; flag_multi_intent
+R5dc76509,S141e9c88,flag_multi_intent
+R746ad7b6,S263ecd45,campus_other_cue_not_oos
+R9bbcf254,S05cab121,very_short_in_scope
+Rd52fe656,S54b9c415,marked_tricky
+R13ac13f5,Sb7a323be,marked_tricky
+Ra1bc8293,S153cf777,marked_tricky
+R3bda0f79,S563a4081,scholarship_cue_not_scholarships; marked_tricky
+Rdaa3285a,S9df991e9,campus_other_cue_not_oos
+Rf4dda2c7,See619e71,marked_tricky
+R8a07627f,S128e9ca4,marked_tricky
+Re6b0433a,Scb5995e7,marked_tricky
+R1ea78f99,Sfaaafe1a,marked_tricky
+Rec37e64e,Sc7a714ce,marked_tricky
+R33758ae2,S4f4e5641,marked_tricky
+R77e1df6a,Sa223dc77,marked_tricky
+Rf8f73b21,Scfbaff38,marked_tricky
+R05f56411,S64e35bfe,marked_tricky
+Rf5f2084c,Se6907c3f,marked_tricky
+R58a8c0ef,S8ae26754,marked_tricky
+R9dfbb32b,S74475da5,campus_other_cue_not_oos; marked_tricky
+Re893f9fb,S646733dc,marked_tricky
+R16d92a02,S060a1c51,campus_other_cue_not_oos; marked_tricky
+R287b6b5f,S5f981e0c,marked_tricky
+R77fbddf3,Se02b2d90,marked_tricky
+Rfd485e7b,Sd3dd1b55,marked_tricky
+R9f180939,S6a131226,marked_tricky
+R178e82cf,S33b0048c,marked_tricky
+R8d7cb771,Sc1f18683,marked_tricky
+Rab49fecc,S6fc8b270,marked_tricky
+Re68f1018,Sea46a0c4,very_short_in_scope
+Rf318ae60,S60b9d484,very_short_in_scope
+R5f4ae4a3,Sde404782,very_short_in_scope
+R3e45c563,S8ad2e31f,marked_tricky
+R3915c554,Sb6928b73,marked_tricky
+Rf05631bb,S585255f3,marked_tricky
+R54129f09,S5aa9ca53,marked_tricky
+R7a1e129e,Sa91a25d4,marked_tricky
+Rff134d79,S363ef0f5,marked_tricky
+R55487cc4,S2afd72b6,marked_tricky
+R1459e49c,Sfca5dd03,marked_tricky
+Rbe0b0177,S401979cd,marked_tricky
+R53392ce5,Sbbeba6f8,marked_tricky
+R70bce19f,Sa51e6511,marked_tricky
+R9fbf3af5,S73588962,campus_other_cue_not_oos; marked_tricky
+Rc253aa5b,S4a678873,marked_tricky
+Ra9e1103f,Sec279d3f,marked_tricky
+Rbd493abf,Sfe6e731d,marked_tricky
+R41dd1ad8,Sbb7b8c66,marked_tricky
+R22bdac9a,Sceba1fba,marked_tricky
+R65b7d01c,Safcf0583,marked_tricky
+R2fb308be,Sb6dc241d,marked_tricky
+R98cc0d01,Sd18f4b98,very_short_in_scope
+R011cc706,S885ae750,marked_tricky
+R47495837,Sc1f4f263,marked_tricky
+R71ed557b,Sf780ce51,marked_tricky
+Ra8378ae5,Sd831cb03,marked_tricky
+R90feac03,S219ff160,marked_tricky
+R239feac6,S61bb7fe9,marked_tricky
+R39e6a216,S2ad35ca5,marked_tricky
+Rbf69cfb0,Sc1ab4fd1,marked_tricky
+R20a41807,S44ece876,marked_tricky
+R03fe79c8,Sb1776334,marked_tricky
+R29b36ba5,S3ab816c1,marked_tricky
+R16e857c2,S3ca244c4,flag_multi_intent
+R3b413ceb,S19f6d50c,flag_multi_intent
+R9bfd83d0,S0645f245,marked_tricky
+Ra3364996,S6e58affc,marked_tricky; very_short_in_scope
+R7c1f9062,S613c2990,marked_tricky
+R41085087,S37ed2d0a,marked_tricky
+Rdd08da1e,Sede45c41,flag_multi_intent
+R09dfe27a,S3dba78fb,marked_tricky
+R95834754,S689b8e73,marked_tricky
+R05ea4d12,Se66ab327,marked_tricky
+R0e4c9202,S64e828c7,marked_tricky
+Re7c19cbf,S7294e96b,marked_tricky
+R44325125,Sde5ca84c,campus_other_cue_not_oos; marked_tricky
+R2251f57c,Se56b8cef,marked_tricky
+R1115d256,S0713f07b,money_cue_not_fees
+R96a19eba,S19e18d77,campus_other_cue_not_oos
+Rb4737169,Sa4413e47,campus_other_cue_not_oos
+Rfc8f8ca4,S63f1b42f,marked_tricky
+Rbd79804a,Sfa134a52,marked_tricky; flag_ambiguous
+Ra474f2e1,S40aa84b4,campus_other_cue_not_oos
+Re04803b5,S82067378,scholarship_cue_not_scholarships
+R2eb80732,Sc670266e,marked_tricky; flag_ambiguous
+Rafc510b4,S7056ada4,very_short_in_scope
+R348ce8cf,S95c2180e,marked_tricky
+Rd5ecbb3c,S4aa46a3c,campus_other_cue_not_oos
+R7890a154,S0a625e2d,flag_multi_intent
+R07b9c9c3,S8b9dc1d8,marked_tricky
+R41efd352,Sd6388c42,marked_tricky
+R09e21850,S22d50827,marked_tricky
+R79b8dbb1,Sfe5973d7,campus_other_cue_not_oos; marked_tricky
+R7bdc8441,Sc3f5a904,marked_tricky
+R168e2fc5,Seda73842,marked_tricky
+Rf1ec2c25,S080b4757,marked_tricky
+Rceedc076,S025752e6,marked_tricky
+Rbf3fbe7a,Se946780e,marked_tricky
+R73206934,S86756b0b,marked_tricky
+R0bbf618a,S975114bc,marked_tricky
+Rb8a8fd23,S18db9b91,very_short_in_scope
+R1ab0d600,S6851817f,very_short_in_scope
+R2058a829,S3cd4e156,very_short_in_scope
+R94c54c6a,S06fd8d9a,very_short_in_scope
+R15c54351,Sa9eff859,very_short_in_scope
+R594f554d,Sbe35eab3,flag_multi_intent
+Rd9f61f52,S72775ca6,money_cue_not_fees; flag_multi_intent
+R120b73ea,S9fe2c6e5,very_short_in_scope
+Rff28c273,S022079e6,campus_other_cue_not_oos
+Rd87654ce,Sdac9dc8d,marked_tricky
+R59464c82,Sf50018ba,marked_tricky
+R566e013d,S36611bae,scholarship_cue_not_scholarships
+R99a22dda,S2bfd4914,money_cue_not_fees
+R701ae551,Se1cda934,campus_other_cue_not_oos
+Re6196ef7,S49af57e8,marked_tricky
+Refeadfba,S466ef5f1,marked_tricky
+Re0c7b1fd,Sa3d7318e,marked_tricky
+Raac738f7,S487ff288,marked_tricky
+R99af3ae9,Sa9acdb5d,marked_tricky
+R56ab3c84,Se97d8d9d,marked_tricky
+Rffac76f6,S55c1b72d,marked_tricky
+R92f18476,Se36c5dd3,marked_tricky
+R3c9f8c4c,S5a8b4c80,very_short_in_scope
+R3b1ccedb,S2d773b29,very_short_in_scope
+Rc1d15e21,Sef86914e,very_short_in_scope
+R306f66c8,S64e3566b,very_short_in_scope
+R0990b05f,S5eb9e117,flag_multi_intent
+R456a0b4d,Sef7e2c0d,scholarship_cue_not_scholarships; marked_tricky
+Rdef07ad6,Seca35723,marked_tricky
+R3a40f98b,S663b9d2b,money_cue_in_scholarship
+Rbba76549,S913a9918,money_cue_in_scholarship; marked_tricky
+R63cd852c,S023ba0e1,money_cue_in_scholarship; marked_tricky
+R0f5a75e0,Sc06bb179,marked_tricky
+Ra8cf10d0,S8314b1e3,marked_tricky
+Rf4f68e79,Sc4e0f429,marked_tricky
+Rdda3628d,S19248971,marked_tricky
+R9013bb12,Se3cd359a,marked_tricky
+R9ae1ff40,S0d1cc4f0,marked_tricky
+R646c010d,S632b4e47,money_cue_in_scholarship
+R1e891597,S7e4c3375,marked_tricky
+R9269b946,S7df83ec9,marked_tricky
+Rabb3900f,Sbfefea18,marked_tricky
+Redb8fc1e,S482394bd,marked_tricky
+R42e9ef62,Scdbb2a97,marked_tricky
+R4ef991d8,S50d9e5e7,marked_tricky
+R7acce905,S00f6f1ec,money_cue_in_scholarship; marked_tricky
+Rfe94a0a9,S24631308,money_cue_in_scholarship
+Rf72c48ac,S3025c521,very_short_in_scope
+R74d55e9e,Sec8ae9c5,very_short_in_scope
+R9d15adff,S4b90926a,very_short_in_scope
+R4dc91779,Sa5561aad,very_short_in_scope
+R2cb3e2c5,S40a6f723,flag_multi_intent
+Re2b2c406,S5eae262f,flag_multi_intent
+Rdf8a1bfb,S8fde4b25,marked_tricky
+R80f95bcf,S5e2a712d,money_cue_in_scholarship; marked_tricky
+R56e586ce,S77bd6b16,marked_tricky
+Rc46c3ec0,Sc681b752,money_cue_in_scholarship; marked_tricky
+Reb1eaee2,S6d602480,marked_tricky
+Rd28408a6,Se025bddb,marked_tricky
+R6cf84918,Sbdb6cd0f,marked_tricky

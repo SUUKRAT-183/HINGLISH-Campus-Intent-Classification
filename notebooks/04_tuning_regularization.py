@@ -1,7 +1,7 @@
 # %% [markdown]
 # # Notebook 04: hyper-parameter tuning (Task 7) and regularisation (Task 8)
-# **Status of this notebook (end of Task 7 packaging).** Part A (Task 7, own random search + confirmation + one-factor-at-a-time study) is complete and executed here.
-# **Part B (Task 8: L1, L2, inverted dropout, early stopping) is NOT in this notebook yet**; its code (`src/reg_experiments.py`) exists and a partial sweep is stored in `results/regularization/`, but it has not been analysed, tested or documented.
+# Part A covers Task 7 (custom random search, confirmation on 3 seeds, and one-factor-at-a-time study).
+# Part B covers Task 8 (L1, L2, inverted dropout, early stopping, and combined recipe from scratch against the Stage-4 Adam baseline).
 #
 # Rules that apply throughout: the **test split is never loaded** (`dnn_experiments.load_xy()` only builds train and validation matrices; `tests/test_tuning.py` asserts this); the tuner below is our own code (no sklearn search class); vectorizer and Chi2 selector are fitted on train only (Stage 2/4 pipeline, unchanged).
 # Caveats: the data are synthetic (LLM-drafted seeds + program-generated variants), the labels are unverified drafting labels, and the validation set has 601 rows (168 seeds), so a macro-F1 difference below about 0.06 is within sampling noise even when the seed-to-seed spread is much smaller.
@@ -114,9 +114,78 @@ R.fig_curves(); display(Image("../results/figures/14_tuning_curves.png"))
 
 # %% [markdown]
 # ## A6. Files produced by Task 7
-# `src/dnn_tuning.py` (tuner, CLI: `python dnn_tuning.py search --n 40 | confirm --k 5 | ofat | status`), `src/tuning_report.py` (tables and figures from saved results), `tests/test_tuning.py` (21 tests),
+# `src/dnn_tuning.py` (tuner, CLI: `python dnn_tuning.py search --n 40 | confirm --k 5 | ofat | status`), `src/tuning_report.py` (tables and figures from saved results), `tests/test_tuning.py`,
 # `results/tuning/` : `search_config.json`, `search_trials.csv` (+ `search_hist.csv`), `search_summary.json`, `search_marginals.csv`, `confirm_runs.csv` (+ `confirm_hist.csv`), `confirm_summary.csv`, `best_config.json`, `ofat_runs.csv` (+ `ofat_hist.csv`), `ofat_summary.csv`;
 # figures `12_tuning_random_search.png`, `13_tuning_ofat.png`, `14_tuning_curves.png`.
-#
-# ## Part B (Task 8): not yet in this notebook
-# To be added after `results/regularization/` is completed and analysed (L1, L2, inverted dropout, early stopping vs the Stage 4 Adam baseline, learning curves for over- and under-fitting).
+
+# %% [markdown]
+# ## Part B - Task 8: Regularisation from scratch (L1, L2, inverted dropout, early stopping)
+# Validation data only; the test split is not loaded here. Every technique uses the Stage-4 setup (`2000-64-32-7`, ReLU, He init, Adam lr `0.001`, batch `32`, up to `50` epochs, seeds `42/43/44`). The notebook loads the 54 saved runs in `results/regularization/` (51 sweep + 3 combined).
+
+# %% [markdown]
+# ### B0. Experiment runner (verbatim `src/reg_experiments.py`)
+
+# %%
+# %% [include] ../src/reg_experiments.py
+
+# %% [markdown]
+# ### B1. Regularisation implementation in `src/dnn.py` and sanity checks
+
+# %%
+import inspect
+import dnn as _dnn
+import reg_report as RR
+
+for fn in (_dnn.DNN.sample_masks, _dnn.DNN.penalty, _dnn.DNN.loss_and_grads):
+    print(inspect.getsource(fn))
+
+# Quick gradient check with L1 + L2 + inverted dropout (float64)
+_rng = np.random.default_rng(0)
+_X = _rng.standard_normal((8, 6))
+_y = _rng.integers(0, 3, 8)
+_net = _dnn.DNN(6, 3, (5, 4), "tanh", "xavier", l1=0.01, l2=0.02, dropout=0.3, seed=1, dtype=np.float64)
+_masks = _net.sample_masks(len(_y), np.random.default_rng(5))
+_gc = _dnn.gradient_check(_net, _X, _y, masks=_masks, train=True)
+print(f"L1+L2+dropout gradient check max relative error: {max(r[1] for r in _gc):.2e}")
+
+_runs = pd.read_csv("../results/regularization/reg_runs.csv")
+_same_arch = _runs[_runs.family != "underfit_ref"]
+_init_ok = bool((_same_arch.groupby("seed").init_hash.nunique() == 1).all())
+print(f"init_hash_equal across baseline/regularised runs per seed: {_init_ok} ({len(_runs)} runs, {int(_runs.diverged.sum())} diverged)")
+
+# %% [markdown]
+# ### B2. Summary table, paired differences, and grouped bootstrap
+
+# %%
+_hist = pd.read_csv("../results/regularization/reg_hist.csv")
+_reg_sum = pd.read_csv("../results/regularization/reg_summary.csv")
+_reg_pair = pd.read_csv("../results/regularization/reg_paired.csv")
+_reg_boot = pd.read_csv("../results/regularization/reg_bootstrap.csv")
+_reg_sel = json.load(open("../results/regularization/reg_selected.json"))
+
+print("Selected settings (lowest mean val loss, ties -> fewest updates):")
+print(json.dumps(_reg_sel["selected"], indent=1))
+print("\nSummary (mean over seeds 42/43/44):")
+_show = ["family", "setting", "final_train_macro_f1_mean", "final_val_macro_f1_mean", "final_val_macro_f1_std",
+         "final_val_loss_mean", "gen_gap_f1_mean", "epochs_run_mean", "n_updates_mean", "train_time_s_mean",
+         "w_l2_norm_mean", "w_frac_abs_lt_1e-3_mean"]
+print(_reg_sum[_show].round(4).to_string(index=False))
+print("\nGrouped paired bootstrap vs baseline (168 val seed groups, 4,000 resamples):")
+print(_reg_boot.round(4).to_string(index=False))
+
+# %% [markdown]
+# ### B3. Learning curves, strength sweeps, before/after comparison, and training cost
+
+# %%
+for _fig in ["15_reg_learning_curves.png", "16_reg_strength_sweeps.png", "17_reg_before_after.png", "18_reg_time.png"]:
+    display(Image(f"../results/figures/{_fig}"))
+
+# %% [markdown]
+# ### B4. Takeaways and caveats (validation only)
+# * **Overfitting baseline:** train macro-F1 reaches `0.972` vs val `0.749` (gap `0.223`), and val loss bottoms at `0.651` (epoch 5) before rising to `1.169` at epoch 50.
+# * **Underfitting reference (`hidden=(2,)`):** capped at train F1 `0.844` / val F1 `0.668`, with loss still falling at epoch 50.
+# * **L2 (`1e-3`) and L1 (`1e-3`):** cut final val loss to `0.695` and `0.730` respectively (`l2=1e-2` underfits at `0.737` F1). At `l1=1e-3`, ~95% of weights satisfy `|w| < 1e-3` vs `0.7%` at baseline (Adam keeps tiny non-zero weights rather than exact zeros).
+# * **Dropout:** no gain at `p=0.1..0.5` on this small network and 50-epoch budget (`0.747-0.755` val F1), and it slows updates slightly due to mask sampling.
+# * **Early stopping (`patience=3/5/10`):** all three patiences restore the exact same epoch-4/5 checkpoint (`val loss 0.651`, `val F1 0.783`) with `675/851/1,291` updates vs `4,400`. Tie-break selects `patience=3`.
+# * **Combined (`L2=1e-3 + p=0.1 + patience=3`):** `val loss 0.637`, `val F1 0.783`, indistinguishable from early stopping alone.
+# * **Noise caveat:** paired bootstrap CIs exclude 0 only narrowly for L2 and combined. None of these settings (`<=0.783`) separates clearly from Stage-4 Momentum (`0.787`), the Task-7 winner (`0.789`), or the SVM (`0.796`) on 168 validation seed groups.
