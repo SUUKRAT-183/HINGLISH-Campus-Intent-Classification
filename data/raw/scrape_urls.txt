@@ -1,14 +1,14 @@
 # One public FAQ page per line. Check each site's terms (footer) before running. robots.txt is checked automatically.
-# --- admissions / fees (these worked in your first run) ---
+# --- admissions / fees  ---
 https://jcboseustadm.samarth.edu.in/index.php/faq/index
 https://www.bmu.edu.in/social/faqs-about-b-tech-admissions-in-bml-munjal-university
 https://www.jiit.ac.in/admissions_2026/
-# --- hostel / mess / general student services (worked) ---
+# --- hostel / mess / general student services ---
 https://students.iitmandi.ac.in/deanstudents/FAQs.php
 https://www.aiims.edu/index.php/en/hostel_accomodation_faqs
 https://lavasa.christuniversity.in/center/O/HOSTEL/faqs
 https://wilsoncollege.edu/facilities/mackichan_hall_boys_hostel.html
-# --- exams / results (worked) ---
+# --- exams / results  ---
 https://www.jmi.ac.in/ACADEMICS/Examinations/Frequently-Asked-Questions-(Faqs)
 https://www.himtu.ac.in/hi/node/580
 https://www.yenepoya.edu.in/faq.php
@@ -18,7 +18,7 @@ https://crescent.education/faq-placement/
 https://iitbhu.ac.in/cf/tpc/faqs
 https://www.jmc.ac.in/placements/faq
 https://brahmavalley.edu.in/faq
-# --- NEW: scholarships / financial aid (first three are US universities; same intent, different country) ---
+# --- NEW: scholarships / financial aid ---
 https://iccr.gov.in/scholarship-faqs
 https://academics.iitd.ac.in/elementor-1842/
 https://myscheme.gov.in/schemes/csss-cus
