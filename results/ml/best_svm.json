@@ -13,10 +13,10 @@
  "cv_macro_f1_std": 0.026201393880626277,
  "cv_accuracy_mean": 0.8195098846522502,
  "cv_train_macro_f1_mean": 1.0,
- "search_wall_s": 183.60277587399992,
- "train_fit_s": 2.8321614265441895,
+ "search_wall_s": 188.48824860004243,
+ "train_fit_s": 2.5252749919891357,
  "default_val_macro_f1": 0.8138202760728929,
- "default_train_fit_s": 4.038473222999983,
+ "default_train_fit_s": 3.654110200004652,
  "seed": 42,
  "val_accuracy": 0.800332778702163,
  "val_macro_f1": 0.7962016562880707,
@@ -27,6 +27,6 @@
  "val_recall_macro": 0.7949943904197413,
  "val_clean_macro_f1": 0.7792372808061033,
  "val_clean_accuracy": 0.7797619047619048,
- "inference_s_val": 0.3999260510000795,
- "inference_ms_per_query": 0.6654343610650241
+ "inference_s_val": 0.5307421999750659,
+ "inference_ms_per_query": 0.8830985024543525
 }
