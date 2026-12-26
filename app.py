@@ -441,7 +441,7 @@ def main():
     st.set_page_config(page_title="Hinglish Campus Intent Classifier", layout="wide")
     st.title("Hinglish Campus Helpdesk Intent Classification")
     st.caption("UCS551 Mini Project — Devanagari, Romanized, English, and code-mixed queries (7 intents). "
-               "Data is synthetic (SRC07 + SRC06) with unverified drafting labels.")
+               "Data is synthetic (SRC07 + SRC06) with drafting labels (166 of 1,133 seeds human-reviewed, the rest AI-checked).")
 
     bundle = load_bundle()
 
