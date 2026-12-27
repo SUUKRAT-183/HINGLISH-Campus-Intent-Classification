@@ -2,7 +2,7 @@
 # # Notebook 03: scratch DNN (Task 5) and optimiser comparison (Task 6)
 # **Scope of this notebook (Stage 4).** (1) The complete NumPy-only implementation is defined *in this notebook* (Part A optimisers, Part B network); the cells are byte-identical to `src/optimizers.py` and `src/dnn.py` (a pytest checks this) and those two files import only `numpy` and the standard library (a second pytest scans their imports and fails on TensorFlow, Keras, PyTorch, JAX, autograd, sklearn or `MLPClassifier`). (2) Correctness checks: numerical gradient check and optimiser unit tests. (3) A controlled comparison of six optimisers: same architecture, same initial weights, same shuffling seeds, same partitions.
 # Stage 5 (hyper-parameter search, L1/L2/dropout/early-stopping experiments) and Stage 6 (test evaluation) come later. **The test split is not used here**: `dnn_experiments.load_xy()` only builds train and validation matrices.
-# Caveats that apply to everything below: the data is synthetic (LLM-drafted seeds + program-generated variants) and the labels are drafting labels (166 of 1,133 seeds human-reviewed, the rest AI-checked); the validation set has 601 rows (168 seeds), so macro-F1 carries a 95% CI of about +-0.06 (Stage 3); small gaps are noise.
+# Caveats that apply to everything below: the data is synthetic (LLM-drafted seeds + program-generated variants) and the labels are drafting labels (166 of 1,133 seeds human-reviewed, the rest checked against the annotation guide); the validation set has 601 rows (168 seeds), so macro-F1 carries a 95% CI of about +-0.06 (Stage 3); small gaps are noise.
 
 # %% [include] ../src/optimizers.py
 
